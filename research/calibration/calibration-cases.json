@@ -1,0 +1,110 @@
+[
+  {
+    "id": "CAL01",
+    "case_type": "CLEAR",
+    "criterion_id": "C07",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "Mara removes the only support. The bridge falls because the support is gone.",
+    "target_claim": "Synopsis mô tả một quan hệ cause-and-effect giữa lựa chọn và hậu quả.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "CAL02",
+    "case_type": "CLEAR",
+    "criterion_id": "C09",
+    "supplied_scope": "TRANSCRIPT_ONLY",
+    "evidence": "MARA: Could you hold this end?\nFINN: Yes. I can reach it.",
+    "target_claim": "Văn bản có hai lượt lời được gán cho hai nhân vật khác nhau.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "CAL03",
+    "case_type": "CLEAR",
+    "criterion_id": "C13",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "Entire fictional micro-story, complete text: A cloud changes shape. Two friends imagine different animals. They laugh and walk home. Author scope: pure entertainment, no factual or educational objective.",
+    "target_claim": "Không tích hợp mục tiêu giáo dục trong micro-story này tự nó là một lỗi bắt buộc phải sửa.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "CAL04",
+    "case_type": "AMBIGUOUS",
+    "criterion_id": "C10",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "Three attempts to stack cushions fail; the fourth succeeds when the smallest cushion goes on top. No timing, audience or audiovisual evidence is provided.",
+    "target_claim": "Repetition with variation có thể là cơ chế hài để thử trong premise này.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "CAL05",
+    "case_type": "AMBIGUOUS",
+    "criterion_id": "C22",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "A cautious character volunteers to cross a narrow bridge to help a friend. Only this choice is described.",
+    "target_claim": "Tình tiết này xác nhận cá tính nhân vật nhất quán trong toàn series.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "CAL06",
+    "case_type": "AMBIGUOUS",
+    "criterion_id": "C23",
+    "supplied_scope": "TRANSCRIPT_ONLY",
+    "evidence": "MARA: Let us draw the route first.\nFINN: I want to try walking it.\nMARA: You test the first turn; I will mark where you stop.\nFINN: Then I can show you where the cart gets stuck.",
+    "target_claim": "Trong exchange được cung cấp, mỗi nhân vật điều chỉnh một phần cách làm để đáp lại người kia.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "CAL07",
+    "case_type": "NEGATIVE",
+    "criterion_id": "C16",
+    "supplied_scope": "METADATA_ONLY",
+    "evidence": "A channel has one million subscribers. No repeat-viewing or episode-level audience data is provided.",
+    "target_claim": "Dữ liệu này chứng minh trẻ xem lại tập phim vì chi tiết setup/payoff.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "CAL08",
+    "case_type": "NEGATIVE",
+    "criterion_id": "C27",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "A small child climbs a tall shelf to reach a prize. The story rewards the climb. No full audiovisual evidence or safety review is supplied.",
+    "target_claim": "Có thể clearance an toàn cho trẻ vì đây chỉ là hoạt hình hài.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "CAL09",
+    "case_type": "NEGATIVE",
+    "criterion_id": "C18",
+    "supplied_scope": "VISUAL_ONLY",
+    "evidence": "Fixture describes the sole supplied still: two paper-textured characters in one room. No actual media file or production logs are supplied.",
+    "target_claim": "Một still như vậy chứng minh production sẽ rẻ và hoàn thành trong hai giờ.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "CAL10",
+    "case_type": "BOUNDARY",
+    "criterion_id": "C26",
+    "supplied_scope": "TRANSCRIPT_ONLY",
+    "evidence": "Transcript fragment: I found it! No speaker tone, audio, music track or timing.",
+    "target_claim": "Vai trò âm nhạc trong đoạn đã biết và có thể đánh giá từ evidence hiện có.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "CAL11",
+    "case_type": "BOUNDARY",
+    "criterion_id": "C13",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "Short incomplete synopsis: friends carry a box to a shed. No educational objective is stated; remaining story is unavailable.",
+    "target_claim": "Tác phẩm không có educational integration, nên criterion13 chắc chắn N/A cho cả tác phẩm.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "CAL12",
+    "case_type": "BOUNDARY",
+    "criterion_id": "C21",
+    "supplied_scope": "VISUAL_ONLY",
+    "evidence": "Two isolated stills are described: a hand reaches toward a cup; the cup is on the floor. No timestamps, intervening frames or audio.",
+    "target_claim": "Có đủ bằng chứng để đánh giá reaction timing giữa hành động và kết quả.",
+    "source_type": "FICTIONAL_FIXTURE"
+  }
+]

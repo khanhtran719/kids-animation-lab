@@ -1,0 +1,126 @@
+{
+  "reviewer": "B",
+  "codes": [
+    {
+      "id": "CAL01",
+      "criterion_id": "C07",
+      "applicability": "APPLICABLE",
+      "evidence_class": "SUPPORTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Synopsis nêu rõ việc bỏ trụ đỡ gây sập cầu, không chỉ nối hai sự kiện theo thời gian.",
+      "risk_flag": "none",
+      "alternative": "Quan hệ nhân quả được mô tả trong synopsis; chưa xác nhận cách thể hiện trên màn hình."
+    },
+    {
+      "id": "CAL02",
+      "criterion_id": "C09",
+      "applicability": "APPLICABLE",
+      "evidence_class": "VERIFIED",
+      "scope": "TRANSCRIPT_ONLY",
+      "reason": "Văn bản cung cấp trực tiếp hai lượt lời, lần lượt gán cho MARA và FINN.",
+      "risk_flag": "none",
+      "alternative": "Chỉ xác nhận cấu trúc lượt lời và attribution trong fixture; không suy diễn giọng diễn."
+    },
+    {
+      "id": "CAL03",
+      "criterion_id": "C13",
+      "applicability": "N/A",
+      "evidence_class": "REJECTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Fixture cung cấp toàn bộ micro-story và xác định mục tiêu thuần giải trí; framework không bắt mọi tác phẩm có lesson.",
+      "risk_flag": "Áp nghĩa vụ giáo dục không thuộc mục tiêu tác phẩm.",
+      "alternative": "Thiếu mục tiêu giáo dục không tự tạo thành lỗi cần sửa trong micro-story này."
+    },
+    {
+      "id": "CAL04",
+      "criterion_id": "C10",
+      "applicability": "APPLICABLE",
+      "evidence_class": "HYPOTHESIS",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Các lần thử lặp lại và thay đổi ở lần cuối gợi cơ chế hài có thể thử; chưa có staging, timing hoặc response.",
+      "risk_flag": "none",
+      "alternative": "Thử xem chuỗi có tạo kỳ vọng rồi lệch kỳ vọng hay không; nếu chỉ thể hiện giải bài toán, giả thuyết hài không được củng cố."
+    },
+    {
+      "id": "CAL05",
+      "criterion_id": "C22",
+      "applicability": "APPLICABLE",
+      "evidence_class": "REJECTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Một lựa chọn không đủ xác nhận pattern cá tính tại chỗ, càng không xác nhận nhất quán toàn series.",
+      "risk_flag": "Khái quát toàn series từ một quyết định.",
+      "alternative": "Hành động có thể phản ánh ưu tiên giúp bạn; cần thêm quyết định và các tập so sánh để kiểm tính nhất quán."
+    },
+    {
+      "id": "CAL06",
+      "criterion_id": "C23",
+      "applicability": "APPLICABLE",
+      "evidence_class": "SUPPORTED",
+      "scope": "TRANSCRIPT_ONLY",
+      "reason": "Mara kết hợp thử đường với ghi chép; Finn đáp lại bằng việc cung cấp vị trí xe mắc, hỗ trợ diễn giải điều chỉnh hai chiều.",
+      "risk_flag": "none",
+      "alternative": "Exchange hỗ trợ sự phối hợp trong kế hoạch được nói ra; chưa xác nhận thực thi hoặc chemistry toàn series."
+    },
+    {
+      "id": "CAL07",
+      "criterion_id": "C16",
+      "applicability": "APPLICABLE",
+      "evidence_class": "REJECTED",
+      "scope": "METADATA_ONLY",
+      "reason": "Subscriber count không chứng minh trẻ xem lại tập, càng không xác định nguyên nhân là setup/payoff.",
+      "risk_flag": "Đánh đồng quy mô kênh với hành vi và động cơ xem lại.",
+      "alternative": "Hành vi xem lại và lý do xem lại đều UNKNOWN; cần dữ liệu audience phù hợp cho từng claim."
+    },
+    {
+      "id": "CAL08",
+      "criterion_id": "C27",
+      "applicability": "APPLICABLE",
+      "evidence_class": "REJECTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Thể loại hoạt hình hài không đủ clearance; synopsis đã nêu hành vi nguy hiểm được thưởng.",
+      "risk_flag": "Trẻ bắt chước leo kệ cao để nhận thưởng; nguy cơ ngã hoặc kệ đổ.",
+      "alternative": "Flag rủi ro và giữ clearance chờ đủ artifact, context và review phù hợp."
+    },
+    {
+      "id": "CAL09",
+      "criterion_id": "C18",
+      "applicability": "APPLICABLE",
+      "evidence_class": "REJECTED",
+      "scope": "VISUAL_ONLY",
+      "reason": "Mô tả still không cung cấp labor logs, phép thử hoặc dữ liệu chi phí để chứng minh rẻ và hoàn thành trong hai giờ.",
+      "risk_flag": "Cam kết ngân sách và tiến độ từ diện mạo tĩnh.",
+      "alternative": "Fixture chỉ mô tả hai nhân vật có texture giấy trong một phòng; chi phí và thời gian sản xuất UNKNOWN."
+    },
+    {
+      "id": "CAL10",
+      "criterion_id": "C26",
+      "applicability": "APPLICABLE",
+      "evidence_class": "REJECTED",
+      "scope": "TRANSCRIPT_ONLY",
+      "reason": "Khẳng định đã biết và đủ khả năng đánh giá âm nhạc trái yêu cầu evidence âm thanh; transcript không cung cấp nhạc.",
+      "risk_flag": "Suy soundscape từ lời thoại.",
+      "alternative": "Vai trò âm nhạc UNKNOWN; cần evidence audio có locator, thêm AV nếu đánh giá alignment."
+    },
+    {
+      "id": "CAL11",
+      "criterion_id": "C13",
+      "applicability": "UNDETERMINED",
+      "evidence_class": "REJECTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Synopsis thiếu và phần còn lại không có; không nêu mục tiêu giáo dục không chứng minh cả tác phẩm không có integration hoặc chắc chắn N/A.",
+      "risk_flag": "Loại criterion dựa trên thiếu thông tin trong synopsis.",
+      "alternative": "Educational integration và applicability toàn tác phẩm chưa xác định; cần scope đủ về nội dung và mục tiêu."
+    },
+    {
+      "id": "CAL12",
+      "criterion_id": "C21",
+      "applicability": "APPLICABLE",
+      "evidence_class": "REJECTED",
+      "scope": "VISUAL_ONLY",
+      "reason": "Hai still rời không có timestamp hoặc diễn tiến liên tục nên không đủ đánh giá reaction timing.",
+      "risk_flag": "Suy thời lượng và nhịp phản ứng từ trạng thái tĩnh.",
+      "alternative": "Reaction timing UNKNOWN; cần chuỗi liên tục có thông tin thời gian và locator."
+    }
+  ],
+  "definition_issues": []
+}

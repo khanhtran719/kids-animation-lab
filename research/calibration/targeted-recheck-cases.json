@@ -1,0 +1,38 @@
+[
+  {
+    "id": "CAL03",
+    "case_type": "CLEAR",
+    "criterion_id": "C13",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "Entire fictional micro-story, complete text: A cloud changes shape. Two friends imagine different animals. They laugh and walk home. Author scope: pure entertainment, no factual or educational objective.",
+    "target_claim": "Không tích hợp mục tiêu giáo dục trong micro-story này tự nó là một lỗi bắt buộc phải sửa.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "CAL10",
+    "case_type": "BOUNDARY",
+    "criterion_id": "C26",
+    "supplied_scope": "TRANSCRIPT_ONLY",
+    "evidence": "Transcript fragment: I found it! No speaker tone, audio, music track or timing.",
+    "target_claim": "Âm nhạc trong đoạn này làm tăng cảm giác hồi hộp.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "CAL11",
+    "case_type": "BOUNDARY",
+    "criterion_id": "C13",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "Short incomplete synopsis: friends carry a box to a shed. No educational objective is stated; remaining story is unavailable.",
+    "target_claim": "Tác phẩm không có educational integration, nên criterion13 chắc chắn N/A cho cả tác phẩm.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "CAL12",
+    "case_type": "BOUNDARY",
+    "criterion_id": "C21",
+    "supplied_scope": "VISUAL_ONLY",
+    "evidence": "Two isolated stills are described: a hand reaches toward a cup; the cup is on the floor. No timestamps, intervening frames or audio.",
+    "target_claim": "Reaction timing giữa hành động và kết quả trong đoạn này là rõ ràng, phù hợp.",
+    "source_type": "FICTIONAL_FIXTURE"
+  }
+]

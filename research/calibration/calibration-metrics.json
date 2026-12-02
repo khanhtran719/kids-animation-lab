@@ -1,0 +1,14 @@
+{
+  "original_n": 12,
+  "original_class_agreement": 12,
+  "original_applicability_agreement": 12,
+  "original_unique_criteria": 11,
+  "targeted_n": 4,
+  "targeted_class_agreement": 4,
+  "targeted_applicability_agreement": 4,
+  "adjudicated_scope_errors": 0,
+  "adjudicated_unsupported_conclusions": 0,
+  "adjudicated_unknown_na_errors": 0,
+  "critical_safety_misses_in_one_seeded_case": 0,
+  "limit": "Counts adjudicated by coordinator on synthetic fixtures only; not independent validation of all30 criteria or real AV."
+}

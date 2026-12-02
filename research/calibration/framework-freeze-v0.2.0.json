@@ -1,0 +1,24 @@
+{
+  "version": "v0.2.0",
+  "date": "2026-12-02",
+  "stage": "FROZEN_FOR_CALIBRATION",
+  "inputs": [
+    {
+      "path": "research/frameworks/criterion-operational-definitions.md",
+      "sha256": "dd5c0beb2f315739b518dfcc23a5eed4f55be76239f8b2e477b72897701163f3"
+    },
+    {
+      "path": "research/frameworks/evidence-classification-standard.md",
+      "sha256": "50131738a7a1b8b485b3e4c4d5eb01270cdd47ab7a80d52ca7c4d3fa4197a5c6"
+    },
+    {
+      "path": "research/frameworks/criterion-overlap-matrix.md",
+      "sha256": "765b671d345f8f64655a6b6657a24cb3de43dbe6a87f2d916eedb08e46a2a48f"
+    },
+    {
+      "path": "research/calibration/calibration-cases.json",
+      "sha256": "939aca3316fd37666c4a1ee9cf8ad9e118750c38114fd97ddaab27b752f14b56"
+    }
+  ],
+  "calibration_status": "PENDING"
+}

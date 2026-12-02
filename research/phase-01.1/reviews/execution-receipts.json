@@ -1,0 +1,107 @@
+[
+  {
+    "task_id": "P011-MATERIAL",
+    "role_instructions": "qa_engineer",
+    "model_requested": "gpt-6.1-sol",
+    "effort_requested": "medium",
+    "model_runtime_attested": null,
+    "thread_id": "01a234f9-181c-7d62-a7ec-ca08e943ae11",
+    "turn_completed": true,
+    "usage": {
+      "input_tokens": 34669,
+      "cached_input_tokens": 7168,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 2250,
+      "reasoning_output_tokens": 217
+    },
+    "input_sha256": "c1470d0783be9d339d13e48bd68db0f7ebb903a199cf6a315203bf11b4289ae0",
+    "output_sha256": "ec49b30da4c4d9bb16f682db975fda43222f523d4f97ee0d460c0b0d4f705787",
+    "output_artifact": "reviews/material-recheck-independent.md",
+    "independence": "Fresh ephemeral CLI context; same common inputs for calibration; no peer outputs; role instructions differ. AI execution, not human review.",
+    "raw_log_storage": "Uncommitted temporary local files; hashes retained, environment/private details excluded."
+  },
+  {
+    "task_id": "P011-CAL-A",
+    "role_instructions": "research_assistant",
+    "model_requested": "gpt-6-luna",
+    "effort_requested": "high",
+    "model_runtime_attested": null,
+    "thread_id": "01a234fd-98af-7062-b938-905ef50abb84",
+    "turn_completed": true,
+    "usage": {
+      "input_tokens": 32700,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1686,
+      "reasoning_output_tokens": 617
+    },
+    "input_sha256": "9fa292bfaee888473eb41bef50a88b149db5cb141bee188dc661aea143653b43",
+    "output_sha256": "7269dd1110e93a9c4d1f49c4d6a32ceb4cb228de9de85248846d8fb6ca5a9644",
+    "output_artifact": "../calibration/reviewer-A-v0.2.0.json",
+    "independence": "Fresh ephemeral CLI context; same common inputs for calibration; no peer outputs; role instructions differ. AI execution, not human review.",
+    "raw_log_storage": "Uncommitted temporary local files; hashes retained, environment/private details excluded."
+  },
+  {
+    "task_id": "P011-CAL-A-TARGETED",
+    "role_instructions": "research_assistant",
+    "model_requested": "gpt-6-luna",
+    "effort_requested": "high",
+    "model_runtime_attested": null,
+    "thread_id": "01a23501-49eb-71c3-8f86-4bf1e5ea5387",
+    "turn_completed": true,
+    "usage": {
+      "input_tokens": 25067,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1201,
+      "reasoning_output_tokens": 704
+    },
+    "input_sha256": "9b54dc5816caa3304811cb7176bd787f53efd1b2befb185a25e1c67adf654af0",
+    "output_sha256": "e24a62be661dd242895996994716eb3dd3522e50285563bec637f97a2254182c",
+    "output_artifact": "../calibration/reviewer-A-v0.2.1.json",
+    "independence": "Fresh ephemeral CLI context; same common inputs for calibration; no peer outputs; role instructions differ. AI execution, not human review.",
+    "raw_log_storage": "Uncommitted temporary local files; hashes retained, environment/private details excluded."
+  },
+  {
+    "task_id": "P011-CAL-B",
+    "role_instructions": "qa_engineer",
+    "model_requested": "gpt-6.1-sol",
+    "effort_requested": "medium",
+    "model_runtime_attested": null,
+    "thread_id": "01a234fd-98af-7ae3-8ef7-508f15884103",
+    "turn_completed": true,
+    "usage": {
+      "input_tokens": 33415,
+      "cached_input_tokens": 7168,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1713,
+      "reasoning_output_tokens": 158
+    },
+    "input_sha256": "20d36d69c6ee133918ffd181ada280cf35f7fce212c5c13824cb9622be086a82",
+    "output_sha256": "b9d2c1c6d971eb3ac11cf2569bf50e4aefd4ffbf1296567965c868f228b65b60",
+    "output_artifact": "../calibration/reviewer-B-v0.2.0.json",
+    "independence": "Fresh ephemeral CLI context; same common inputs for calibration; no peer outputs; role instructions differ. AI execution, not human review.",
+    "raw_log_storage": "Uncommitted temporary local files; hashes retained, environment/private details excluded."
+  },
+  {
+    "task_id": "P011-CAL-B-TARGETED",
+    "role_instructions": "qa_engineer",
+    "model_requested": "gpt-6.1-sol",
+    "effort_requested": "medium",
+    "model_runtime_attested": null,
+    "thread_id": "01a23501-49eb-7343-abd0-00c2d6086e4e",
+    "turn_completed": true,
+    "usage": {
+      "input_tokens": 25782,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 748,
+      "reasoning_output_tokens": 197
+    },
+    "input_sha256": "8fdd2898af9c5dd96cc5d20c7ec6eeb49b76d2a110e451d33dd1f9fe1903971c",
+    "output_sha256": "e7096a80d690b4794299ddaf9976edc4dcecc8effa8a659c60cbacd6818f09c1",
+    "output_artifact": "../calibration/reviewer-B-v0.2.1.json",
+    "independence": "Fresh ephemeral CLI context; same common inputs for calibration; no peer outputs; role instructions differ. AI execution, not human review.",
+    "raw_log_storage": "Uncommitted temporary local files; hashes retained, environment/private details excluded."
+  }
+]

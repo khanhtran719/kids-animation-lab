@@ -1,0 +1,42 @@
+{
+  "version": "v0.2.1",
+  "date": "2026-12-02",
+  "stage": "FROZEN_FOR_SCOPED_TEXT_RESEARCH",
+  "calibration_status": "PARTIAL_SCOPE_COMPLETE",
+  "inputs": [
+    {
+      "path": "research/frameworks/framework-version-mapping.md",
+      "sha256": "c4d859a167bf0fc8408d9ceec6198a6fd93147e7303f3f2b254d63170c7f1c60"
+    },
+    {
+      "path": "research/frameworks/criterion-operational-definitions.md",
+      "sha256": "dd5c0beb2f315739b518dfcc23a5eed4f55be76239f8b2e477b72897701163f3"
+    },
+    {
+      "path": "research/frameworks/animation-corpus-framework-v0.2.md",
+      "sha256": "bd0d38721b82969c6e5ca05ed58a1de93cace2205ae9537829487040f5ba99cb"
+    },
+    {
+      "path": "research/frameworks/evidence-classification-standard.md",
+      "sha256": "3b92415e3cfaf8f6511c02ac24fb540fd501b68b9039d589e5e32f4f19f50023"
+    },
+    {
+      "path": "research/frameworks/criterion-overlap-matrix.md",
+      "sha256": "765b671d345f8f64655a6b6657a24cb3de43dbe6a87f2d916eedb08e46a2a48f"
+    },
+    {
+      "path": "research/calibration/calibration-cases.json",
+      "sha256": "939aca3316fd37666c4a1ee9cf8ad9e118750c38114fd97ddaab27b752f14b56"
+    },
+    {
+      "path": "research/calibration/targeted-recheck-cases.json",
+      "sha256": "d78699d4040d300d146848d3174760b4ff86ae30854034d2b5861f834016f623"
+    }
+  ],
+  "limits": [
+    "11/30 criterion IDs in synthetic fixtures",
+    "No real AV coding calibration",
+    "No human expert or audience validation"
+  ],
+  "parent_freeze": "framework-freeze-v0.2.0.json"
+}
