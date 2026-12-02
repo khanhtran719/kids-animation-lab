@@ -1,6 +1,6 @@
 # Continuity, ambiguities và adaptation-level safety
 
-Ngày 03/12/2026. Coordinator self-review trên exact adaptation1.0.1; chưa render/quan sát trẻ.
+Ngày 03/12/2026. Coordinator self-review trên exact adaptation1.0.2; chưa render/quan sát trẻ.
 
 |Beats|State/ownership|Dependency / review|
 |---|---|---|

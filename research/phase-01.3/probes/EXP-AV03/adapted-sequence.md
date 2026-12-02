@@ -1,6 +1,6 @@
 # EXP-AV03 — A Long Way in Blue — finding the way into a sea
 
-Adaptation revision 1.0.1; source C05 tại commit 96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c. Đây là screen-oriented creative text đề xuất; source canon không đổi. Timing là estimate, không frame lock. [Lineage](source-reference.json), [beat/performance/storyboard map](beat-map.json), [classifications](creative-intent.md).
+Adaptation revision 1.0.2; source C05 tại commit 96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c. Đây là screen-oriented creative text đề xuất; source canon không đổi. Timing là estimate, không frame lock. [Lineage](source-reference.json), [beat/performance/storyboard map](beat-map.json), [classifications](creative-intent.md).
 
 ## Reading context
 

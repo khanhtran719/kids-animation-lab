@@ -1,0 +1,129 @@
+{
+  "task_id": "R13-RECHECK",
+  "package_commit": "83fcafbe9c99ae124766c061548d294876f682d9",
+  "packet_characters": 125926,
+  "packet_sha256": "58434463d672712abec68092210ba1334bcc3ce61db779f61c5d9b986173eff9",
+  "included_files": [
+    {
+      "path": "research/phase-01.2/ai-text-round-02/edited-stories/C05.md",
+      "sha256": "8e266145e2019a5fa83e78c3ac3e43b940ec73966b4f055a40ec3d9056b67692"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/adapted-sequence.md",
+      "sha256": "437b6e64e7bb743abac9bab33af977555f4a019e0ddbdc7441762bce594a5816"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/creative-intent.md",
+      "sha256": "720aa7be5d429d373c89b9232eea91e3377cc0bf0725487c9edd3cb6470bffb8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/production-requirements.md",
+      "sha256": "0ba14e381d30a6b13b8c71168d1dced2fae199818aff7395bd919f29bb0157b9"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/continuity-and-safety.md",
+      "sha256": "d938645a7688e3497a472748ad8031abea4ea228048fbbd6316241120569101a"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/experiment-protocol.md",
+      "sha256": "5623c2ba4e20d61ffcaf57e8784fec554b67a36e9c78e1523ffd1987c3d13ac2"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/handoff-manifest.json",
+      "sha256": "c3a7c285c040db294e9230a5294399789c6afba1c23cf8079d7947d002da3be7"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/adapted-sequence.md",
+      "sha256": "4abc3826bf9d36020349e58acbeaec9b4669bb573764025f3e2cb8fc42e58e24"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/creative-intent.md",
+      "sha256": "ef25bba188f242050d168c9a02f5fb3a268b2d72858273f2d0052e8f2bed3c9d"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/production-requirements.md",
+      "sha256": "78fc9346221c9b9b484f7ffc9e62f76ed319cd54cf64d4187ce37fedb2a3bb8a"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/continuity-and-safety.md",
+      "sha256": "9987aa65adb191ee78d73a638045f1f159e21715120e3ba66df4e8875cdfcd33"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/experiment-protocol.md",
+      "sha256": "82ca3fdc50f7145ff6885dcf11a528cda0a40da8c03ed1e09aea9b00f6097434"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/handoff-manifest.json",
+      "sha256": "f72264348ddc8f5c40c0f9a05f592c325619ed578a402f14183510e11a056d11"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/adapted-sequence.md",
+      "sha256": "f5307ab1de28c9e026cae10bc14717075a0a770e8ba901686d1f1bbfc26e1f28"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/beat-map.json",
+      "sha256": "d20dd3eff745246c11b05df83a529ad92c83aba4ac362712d1a99d84d41255a4"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/continuity-and-safety.md",
+      "sha256": "3e21d2468a8b2304294ea9759c96f9bcaf92f6bb13ee40fec64e7a54b47ac9b2"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/creative-intent.md",
+      "sha256": "a8ca37d6d05a9ca9ce08ecd46ddb722dd1478e343e67fb01b6aaa4452b4854c7"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/experiment-protocol.md",
+      "sha256": "4ccaff7e1669e2fc0db5ed925cb077aa324dc7df0236297889f00d3b1cef1e8e"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/handoff-manifest.json",
+      "sha256": "fe9e59c4fd7fcc3fa9653bae3e64d47c40469d2795319e3d6f3731abaa7f6869"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/performance-and-storyboard.md",
+      "sha256": "19dc54109953bb1b7045711b364abbf67a8cd198ff6055974fab0f88e6ed0df1"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/production-requirements.md",
+      "sha256": "ee1e5277ea1a741b0b1334a663aad750ff2c3a51e87847366951c20d872478d2"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/world-mechanic-specification.md",
+      "sha256": "1e40b0d8366b0740a401df7c52750952971a3e7f994a5f695bc86dc31aa7a774"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/world-state-transitions.json",
+      "sha256": "cee7dd50cfd5f9054482e58d9146c0e65b91e8d745959018127ee97f98540370"
+    },
+    {
+      "path": "research/phase-01.3/handoff-contract-v0.1.md",
+      "sha256": "a338626ec6353591e1fbd07201b78423d650784d29a7cf67822d865a34cc20ba"
+    },
+    {
+      "path": "research/phase-01.3/handoff-contract.schema.json",
+      "sha256": "9cca32959ec41b5074f70db94a854cb2a67cd652b2685cb0d78ef8b533317de4"
+    },
+    {
+      "path": "research/phase-01.3/phase-01.3.2-production-brief.md",
+      "sha256": "f8a7a00b98452d4c428f72aea2771a5a07830fc96a3629e8c4e355885f7aef19"
+    },
+    {
+      "path": "research/phase-01.3/audiovisual-review-rubric.md",
+      "sha256": "0c14795f9a36e423c2a752e44dd4a14c966404b04b230240e0d7fa7b099854fe"
+    },
+    {
+      "path": "research/phase-01.3/production-feedback-contract.md",
+      "sha256": "19c1b93be319902284a67005f3ac5a5c6c5c1414f2e454a8911d934e679735e6"
+    },
+    {
+      "path": "research/phase-01.3/papercraft-capability-audit.md",
+      "sha256": "410a00a99493d01a934d5faefef5db0462ff0ad57682a5f9c73af949891e935c"
+    },
+    {
+      "path": "research/phase-01.3/reviews/revision-record.json",
+      "sha256": "1dccf558f99ba7f6f7161214d30dc3fd9489e6601311f3600a1be6f80c14ef97"
+    }
+  ],
+  "coverage": "AV03 1.0.1 correction recheck + standalone brief/gate coverage; unchanged AV01/02 cross-check, not fresh full AV review"
+}

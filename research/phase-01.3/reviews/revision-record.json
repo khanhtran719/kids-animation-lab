@@ -24,6 +24,21 @@
       "impact": "Add OCEAN_ENTERED; W7 completes dive, W8 environmental response only. Screen sequence W7/W8 unchanged."
     }
   ],
-  "recheck_status": "PENDING",
-  "human_acceptance": "PENDING"
+  "recheck_status": "R13-F01/F02 RESOLVED_IN_TEXT by R13-RECHECK on 1.0.1; see follow-up for F04",
+  "human_acceptance": "PENDING",
+  "follow_up": {
+    "from_revision": "1.0.1",
+    "to_revision": "1.0.2",
+    "finding": "R13-F04",
+    "classification": "REGISTER CLARIFICATION",
+    "diagram_before": "SCARF_BLUE --> CROSSING: scarf overlaps margin and touches painted blue",
+    "diagram_after": [
+      "SCARF_BLUE --> SCARF_BLUE: W6 route ready; scarf touches painted blue, whale stays on scarf",
+      "SCARF_BLUE --> CROSSING: W7 whale nose enters painted wave; tail remains wool"
+    ],
+    "W_T5_event_before": "Etta overlaps margin; waits for contact",
+    "W_T5_event_after": "W6 scarf overlaps margin and touches painted wave; route ready, whale remains on scarf",
+    "impact": "Disambiguate route-ready prerequisite from whale action; no screen action, timing, dialogue, source or world-rule change. All adaptation-version metadata aligned to1.0.2.",
+    "recheck_status": "PENDING"
+  }
 }

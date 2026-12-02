@@ -12,7 +12,7 @@
   ],
   "reading_context": "Full story read; C01 includes P03 setup and P13–P14 exit safeguard, C06 requires prior-context card, C05 includes P02–P06 visual opening context",
   "approval": "ADAPTATION_AUTHORIZED_BY_USER; PRODUCTION_AND_HUMAN_ACCEPTANCE_PENDING",
-  "adaptation_revision": "1.0.1",
+  "adaptation_revision": "1.0.2",
   "sequence_scope": "C05 P07–P12 primary; visual opening from P02–P06; no P13–P14 ending",
   "necessary_context": "Không context card. Opening W1 dùng trạng thái đã có P02–P06: tiny whale trong blue sock và open book gần đó. Không thêm quy tắc cấm Etta di chuyển sách; river là lựa chọn chơi của Etta, không khoảng cách bắt buộc.",
   "known_limitations": "No AV or human validation. Exact source is immutable; staging details classified separately in creative-intent and continuity/safety documents."

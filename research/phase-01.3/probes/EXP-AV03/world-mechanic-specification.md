@@ -18,7 +18,8 @@ stateDiagram-v2
  SOCK_BLUE --> SOCK_BLUE: white wool boundary
  SOCK_BLUE --> SCARF_BLUE: blue scarf touches stripe
  SCARF_BLUE --> SCARF_BLUE: white page margin blocks
- SCARF_BLUE --> CROSSING: scarf overlaps margin and touches painted blue
+ SCARF_BLUE --> SCARF_BLUE: W6 route ready; scarf touches painted blue, whale stays on scarf
+ SCARF_BLUE --> CROSSING: W7 whale nose enters painted wave; tail remains wool
  CROSSING --> OCEAN_ENTERED: W7 same whale completes dive
  OCEAN_ENTERED --> OCEAN_ALIVE: W8 waves and ship respond
 ```

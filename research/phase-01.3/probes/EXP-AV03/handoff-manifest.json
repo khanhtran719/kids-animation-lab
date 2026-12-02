@@ -1,5 +1,5 @@
 {
-  "package_id": "EXP-AV03-HANDOFF-1.0.1",
+  "package_id": "EXP-AV03-HANDOFF-1.0.2",
   "schema_version": "0.1",
   "experiment_id": "EXP-AV03",
   "source": {
@@ -11,9 +11,9 @@
     "sha256": "8e266145e2019a5fa83e78c3ac3e43b940ec73966b4f055a40ec3d9056b67692"
   },
   "adaptation": {
-    "revision": "1.0.1",
+    "revision": "1.0.2",
     "path": "research/phase-01.3/probes/EXP-AV03/adapted-sequence.md",
-    "sha256": "f5307ab1de28c9e026cae10bc14717075a0a770e8ba901686d1f1bbfc26e1f28"
+    "sha256": "85d12870e25788f6cedfca5a1524c7e88252254206310f69d7a319a07c0f45d3"
   },
   "target_production_profile": {
     "repository": "https://github.com/khanhtran719/papercraft-studio",
@@ -46,11 +46,11 @@
   },
   "continuity_requirements": {
     "path": "research/phase-01.3/probes/EXP-AV03/continuity-and-safety.md",
-    "sha256": "3e21d2468a8b2304294ea9759c96f9bcaf92f6bb13ee40fec64e7a54b47ac9b2"
+    "sha256": "6c24183be57e98a5a3d2087196eb0e63d70f2a09d6e180f85cbaa80b34fe5e7a"
   },
   "safety_requirements": {
     "path": "research/phase-01.3/probes/EXP-AV03/continuity-and-safety.md",
-    "sha256": "3e21d2468a8b2304294ea9759c96f9bcaf92f6bb13ee40fec64e7a54b47ac9b2"
+    "sha256": "6c24183be57e98a5a3d2087196eb0e63d70f2a09d6e180f85cbaa80b34fe5e7a"
   },
   "technical_uncertainties": [
     "Surface transfer/material/scale identity chưa matching proof",
@@ -59,7 +59,7 @@
   ],
   "acceptance_criteria": {
     "path": "research/phase-01.3/probes/EXP-AV03/experiment-protocol.md",
-    "sha256": "4ccaff7e1669e2fc0db5ed925cb077aa324dc7df0236297889f00d3b1cef1e8e"
+    "sha256": "52b34a1146ac93297d4ffac425a41915dfb2fc91cdc2652d6594e6c1a778c4b4"
   },
   "approval_status": {
     "adaptation_authoring": "AUTHORIZED",
@@ -70,27 +70,27 @@
   "artifacts": [
     {
       "path": "research/phase-01.3/probes/EXP-AV03/README.md",
-      "sha256": "74bb8a66f211a7f6f073a776d3bb60a49317780a8b957a156524d070c16e3513"
+      "sha256": "6234af8c2adf0c3ff4e55642dd504b3ebfe0122b92091c0e309dd7cc1d1fe3bd"
     },
     {
       "path": "research/phase-01.3/probes/EXP-AV03/adapted-sequence.md",
-      "sha256": "f5307ab1de28c9e026cae10bc14717075a0a770e8ba901686d1f1bbfc26e1f28"
+      "sha256": "85d12870e25788f6cedfca5a1524c7e88252254206310f69d7a319a07c0f45d3"
     },
     {
       "path": "research/phase-01.3/probes/EXP-AV03/beat-map.json",
-      "sha256": "d20dd3eff745246c11b05df83a529ad92c83aba4ac362712d1a99d84d41255a4"
+      "sha256": "e6cf5888e4a14e2e2ca2e19692f926854c47e39c857df9ac55f82a86ab125702"
     },
     {
       "path": "research/phase-01.3/probes/EXP-AV03/continuity-and-safety.md",
-      "sha256": "3e21d2468a8b2304294ea9759c96f9bcaf92f6bb13ee40fec64e7a54b47ac9b2"
+      "sha256": "6c24183be57e98a5a3d2087196eb0e63d70f2a09d6e180f85cbaa80b34fe5e7a"
     },
     {
       "path": "research/phase-01.3/probes/EXP-AV03/creative-intent.md",
-      "sha256": "a8ca37d6d05a9ca9ce08ecd46ddb722dd1478e343e67fb01b6aaa4452b4854c7"
+      "sha256": "b694f586b6174c93c440a303c52200346ac2d58da0171b0db8cd32cd913f3309"
     },
     {
       "path": "research/phase-01.3/probes/EXP-AV03/experiment-protocol.md",
-      "sha256": "4ccaff7e1669e2fc0db5ed925cb077aa324dc7df0236297889f00d3b1cef1e8e"
+      "sha256": "52b34a1146ac93297d4ffac425a41915dfb2fc91cdc2652d6594e6c1a778c4b4"
     },
     {
       "path": "research/phase-01.3/probes/EXP-AV03/performance-and-storyboard.md",
@@ -106,21 +106,21 @@
     },
     {
       "path": "research/phase-01.3/probes/EXP-AV03/source-reference.json",
-      "sha256": "06e84b1fe8cda789bff9f784a3a0600236cd7d104379c0d58f59b4cad061f09b"
+      "sha256": "40d0a24c6fcc77650defd5170feb75cc24e41c197b4aa4964c332b5c2a98a2ab"
     },
     {
       "path": "research/phase-01.3/probes/EXP-AV03/world-mechanic-specification.md",
-      "sha256": "1e40b0d8366b0740a401df7c52750952971a3e7f994a5f695bc86dc31aa7a774"
+      "sha256": "8d582ba242c1016afbd070f5bad1e3709d7331f5da2ed9d5a412a1d35c3d01f9"
     },
     {
       "path": "research/phase-01.3/probes/EXP-AV03/world-state-transitions.json",
-      "sha256": "cee7dd50cfd5f9054482e58d9146c0e65b91e8d745959018127ee97f98540370"
+      "sha256": "77187e629c93cdce7a3df0efa5e095aea3f30014aa0aa664361c3406b87570c2"
     }
   ],
   "shared_artifacts": [
     {
       "path": "research/phase-01.3/handoff-contract-v0.1.md",
-      "sha256": "a338626ec6353591e1fbd07201b78423d650784d29a7cf67822d865a34cc20ba"
+      "sha256": "f8cb78c2d7d2507955801863f33ca726687c9fc6e9a925acbc8412bf1c41bd34"
     },
     {
       "path": "research/phase-01.3/handoff-contract.schema.json",

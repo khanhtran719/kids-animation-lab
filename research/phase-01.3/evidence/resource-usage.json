@@ -9,11 +9,11 @@
     "timeout_seconds": 900,
     "soft_output_tokens": 4500
   },
-  "attempts": 2,
-  "completed_executions": 1,
-  "accepted_independent_outputs": 1,
+  "attempts": 3,
+  "completed_executions": 2,
+  "accepted_independent_outputs": 2,
   "failed_attempts": 1,
-  "aggregate_packet_characters": 277570,
+  "aggregate_packet_characters": 403496,
   "runtime_usage_by_attempt": [
     {
       "task_id": "R13-HANDOFF",
@@ -34,12 +34,26 @@
         }
       ],
       "soft_output_overrun": true
+    },
+    {
+      "task_id": "R13-RECHECK",
+      "attempt": 1,
+      "usage": [
+        {
+          "input_tokens": 63930,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 13439,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "soft_output_overrun": true
     }
   ],
   "remaining": {
-    "launch_attempts": 3,
-    "completed_executions": 2,
-    "aggregate_packet_characters": 222430
+    "launch_attempts": 2,
+    "completed_executions": 1,
+    "aggregate_packet_characters": 96504
   },
   "limits": [
     "Requested model/effort are not model attestation.",

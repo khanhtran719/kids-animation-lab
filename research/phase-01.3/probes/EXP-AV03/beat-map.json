@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
   "sequence_id": "EXP-AV03-SEQ01",
-  "adaptation_revision": "1.0.1",
+  "adaptation_revision": "1.0.2",
   "source_sha256": "8e266145e2019a5fa83e78c3ac3e43b940ec73966b4f055a40ec3d9056b67692",
   "sequence_scope": "C05 P07–P12 primary; visual opening from P02–P06; no P13–P14 ending",
   "necessary_context": "Không context card. Opening W1 dùng trạng thái đã có P02–P06: tiny whale trong blue sock và open book gần đó. Không thêm quy tắc cấm Etta di chuyển sách; river là lựa chọn chơi của Etta, không khoảng cách bắt buộc.",

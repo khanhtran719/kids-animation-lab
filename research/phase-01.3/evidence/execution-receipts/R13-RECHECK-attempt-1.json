@@ -1,0 +1,53 @@
+{
+  "task_id": "R13-RECHECK",
+  "attempt": 1,
+  "start_utc": "2026-12-02T17:55:34.534617+00:00",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "attested_model": null,
+  "packet_path": "evidence/review-packets/R13-RECHECK.txt",
+  "packet_sha256": "58434463d672712abec68092210ba1334bcc3ce61db779f61c5d9b986173eff9",
+  "packet_characters": 125926,
+  "timeout_seconds": 900,
+  "execution": "fresh ephemeral CLI; packet stdin; empty task directory; read-only; no tools/delegation instructed",
+  "output_soft_limit_tokens": 4500,
+  "exit_code": 0,
+  "end_utc": "2026-12-02T17:57:36.859663+00:00",
+  "elapsed_seconds": 122.324,
+  "completion_event": true,
+  "event_types": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "thread_ids": [
+    "01a237e5-c556-79a1-bd53-8051d4095e1d"
+  ],
+  "usage": [
+    {
+      "input_tokens": 63930,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13439,
+      "reasoning_output_tokens": 0
+    }
+  ],
+  "item_types": [
+    "reasoning",
+    "agent_message"
+  ],
+  "agent_message_count": 1,
+  "output_sha256": "365e1094ac8c2723c883fb00e008791296a3f2d23f6f2fbdf2f241910a353903",
+  "output_matches_last_agent_message": true,
+  "raw_event_sha256": "5b382f5f444bf4a4e3b91407c171172ec3668cf55ef91be611ce8d3ce3cf1bf8",
+  "raw_stderr_sha256": "bf2a500a5cb8ab6e2fca6804aa0a83ae6b8fe783822d0ec6d9acb9688c3fdf09",
+  "service_errors": [],
+  "wall_interval_seconds": 122.325046,
+  "clock_limit": "Wall timestamp interval and process-monotonic elapsed may differ; neither is active labor or billing.",
+  "independent_output_accepted": true,
+  "payload_path": "reviews/R13-RECHECK.json",
+  "payload_sha256": "096f16594ca61f2838d2d5e27b5c77993c85d4ca44eca124bf17afbdbd1e538f",
+  "payload_extraction": "last_message",
+  "soft_output_overrun": true
+}

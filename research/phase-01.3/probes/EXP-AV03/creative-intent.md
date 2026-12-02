@@ -16,4 +16,4 @@ Ngày 03/12/2026. K04/P04 discovery→choice, K05/P05 world constraint, K07/P07 
 
 W-AMB01 quy tắc tổng quát còn unspecified: source cho đúng blue wool/paint hoạt động, red ribbon/white margin không. Không tự mở rộng mọi màu xanh thành nước hoặc thêm requirement wetness. W-AMB02 material representation/scale chưa xác định; production alternatives phải giữ identity và cause. Không có material change approved; thay rule hoặc bỏ ocean payoff phải HOLD và xin user trước production.
 
-R13-F01: head-lift dựa P06; việc nén nó vào visual opening và gaze follow là ADAPTATION INTERPRETATION có source lineage P03–P06, không invented motivation. Không thêm thoại, đổi world rule, duration estimate hoặc payoff. Bản1.0.1 đồng bộ cue có sẵn trong beat intent với screen text và acceptance coverage.
+R13-F01: head-lift dựa P06; việc nén nó vào visual opening và gaze follow là ADAPTATION INTERPRETATION có source lineage P03–P06, không invented motivation. Không thêm thoại, đổi world rule, duration estimate hoặc payoff. Bản1.0.2 đồng bộ cue có sẵn trong beat intent với screen text và acceptance coverage.

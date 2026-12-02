@@ -116,7 +116,7 @@
   "shared_artifacts": [
     {
       "path": "research/phase-01.3/handoff-contract-v0.1.md",
-      "sha256": "a338626ec6353591e1fbd07201b78423d650784d29a7cf67822d865a34cc20ba"
+      "sha256": "f8cb78c2d7d2507955801863f33ca726687c9fc6e9a925acbc8412bf1c41bd34"
     },
     {
       "path": "research/phase-01.3/handoff-contract.schema.json",

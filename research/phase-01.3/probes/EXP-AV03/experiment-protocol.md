@@ -1,6 +1,6 @@
 # EXP-AV03 — protocol proposal v0.1
 
-Ngày 03/12/2026. **NOT_RUN / HUMAN_APPROVAL_PENDING.** Source/adaptation hashes ở handoff-manifest; full source ở source-reference. Research question: Wonder qua một quy luật được khám phá và một thế giới trong sách trở nên sống động. Liệu sequence chuyển tải đúng action/information/choice với performance thực, không narration bù? Hypothesis: adaptation1.0.1 có thể làm được trong scope và budget; chưa outcome evidence.
+Ngày 03/12/2026. **NOT_RUN / HUMAN_APPROVAL_PENDING.** Source/adaptation hashes ở handoff-manifest; full source ở source-reference. Research question: Wonder qua một quy luật được khám phá và một thế giới trong sách trở nên sống động. Liệu sequence chuyển tải đúng action/information/choice với performance thực, không narration bù? Hypothesis: adaptation1.0.2 có thể làm được trong scope và budget; chưa outcome evidence.
 
 ## Scope, conditions và outputs
 

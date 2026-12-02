@@ -48,7 +48,7 @@
       "source": "P11",
       "from_state": "SCARF_BLUE",
       "to_state": "SCARF_BLUE",
-      "event": "Etta overlaps margin; waits for contact"
+      "event": "W6 scarf overlaps margin and touches painted wave; route ready, whale remains on scarf"
     },
     {
       "id": "W-T6",
