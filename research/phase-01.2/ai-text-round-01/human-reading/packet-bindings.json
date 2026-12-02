@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-02",
+  "status": "PREPARED_NOT_SENT",
+  "records": [
+    {
+      "reader_id": "R1",
+      "path": "human-reading/R1-reading-packet.md",
+      "order": [
+        "S02",
+        "S07",
+        "S01",
+        "S08",
+        "S05",
+        "S04",
+        "S06",
+        "S03"
+      ],
+      "sha256": "878bb93e4ef1863b5802ac610e68ae302790b84528bf63861f114932c2c862e0",
+      "story_version": "v1",
+      "story_texts_byte_identical_to_frozen_sections": true
+    },
+    {
+      "reader_id": "R2",
+      "path": "human-reading/R2-reading-packet.md",
+      "order": [
+        "S03",
+        "S06",
+        "S04",
+        "S05",
+        "S08",
+        "S01",
+        "S07",
+        "S02"
+      ],
+      "sha256": "592a8c5b8748b3b852288ced49a0bc60c5c9775d0122fe18428489da47d24bd3",
+      "story_version": "v1",
+      "story_texts_byte_identical_to_frozen_sections": true
+    }
+  ],
+  "limits": "No human response collected. This is a plain editorial feedback packet, not the previous calibrated v2 human experiment."
+}

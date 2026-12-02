@@ -1,0 +1,18 @@
+{
+  "stage": "BEFORE_VARIANTS",
+  "date": "2026-12-02",
+  "records": [
+    {
+      "path": "research/phase-01.2/ai-text-round-01/protocol.md",
+      "sha256": "3151dfd7cd7b760956e241f6d617242a2d745bd780a176a8a0f7f0be00e24bd2"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/inputs.md",
+      "sha256": "faa217132e13a4b4c49790a422e21532d7cb1c88313dbfeed446eda4f2bce0e5"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/shared-drafts.json",
+      "sha256": "207bc2f2f383f8ca5bb69a79542b5feed80952d33ecfa7ea8178a50301a70a89"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-02",
+  "status": "PREPARED_NOT_SENT",
+  "records": [
+    {
+      "reader_id": "R1",
+      "path": "human-reading/R1-reading-packet-v2.md",
+      "order": [
+        "S02",
+        "S07",
+        "S01",
+        "S08",
+        "S05",
+        "S04",
+        "S06",
+        "S03"
+      ],
+      "sha256": "b3dea8e49a7b625c5fee6c958f7e0897046b20bc031cb49771648be401e821c5",
+      "story_version": "v2",
+      "story_texts_byte_identical_to_frozen_sections": true
+    },
+    {
+      "reader_id": "R2",
+      "path": "human-reading/R2-reading-packet-v2.md",
+      "order": [
+        "S03",
+        "S06",
+        "S04",
+        "S05",
+        "S08",
+        "S01",
+        "S07",
+        "S02"
+      ],
+      "sha256": "fb57f6006c273348189cad6bca7db82d5b21144a4aead0b5d6f2b1d6ce27cc53",
+      "story_version": "v2",
+      "story_texts_byte_identical_to_frozen_sections": true
+    }
+  ],
+  "limitations": "Author revised after one independent AI review of v1. No independent recheck of revised text; no human responses. Same-title comparison is visible, not double-blind. Packets do not include AI opinions or hidden conditions."
+}

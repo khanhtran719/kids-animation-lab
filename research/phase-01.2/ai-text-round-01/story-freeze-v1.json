@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-02",
+  "author": "coordinator; one session; no per-variant labor measurement",
+  "version": "v1",
+  "creation_order": [
+    "S01",
+    "S06",
+    "S04",
+    "S07",
+    "S02",
+    "S05",
+    "S03",
+    "S08"
+  ],
+  "records": [
+    {
+      "id": "S01",
+      "title": "The Hat in the Picture",
+      "words": 267,
+      "paragraphs": 9,
+      "text_sha256": "3b6f951f804839be6e55a898b951ca68a703d2ec8291585447e95ffd197e2898"
+    },
+    {
+      "id": "S06",
+      "title": "The Hat in the Picture",
+      "words": 273,
+      "paragraphs": 9,
+      "text_sha256": "6eaf6373d7a953c943b7c8f016f793ddcc9279366e13a23eef7276528610b1b9"
+    },
+    {
+      "id": "S04",
+      "title": "One More Cloud",
+      "words": 288,
+      "paragraphs": 9,
+      "text_sha256": "f0e043d89d3d311ec44d71e7347066364c47055f70ae5503efceea6ffbe4eb0f"
+    },
+    {
+      "id": "S07",
+      "title": "One More Cloud",
+      "words": 284,
+      "paragraphs": 9,
+      "text_sha256": "ce72e48c1a6cafc5478e19d28f5c9721c68296737aca5aeeb8eb89576f8dce52"
+    },
+    {
+      "id": "S02",
+      "title": "After You!",
+      "words": 276,
+      "paragraphs": 13,
+      "text_sha256": "9389ebdcd1a068e7018b73c047762dbb39c43fce31c64ae6b774f3673d114d63"
+    },
+    {
+      "id": "S05",
+      "title": "After You!",
+      "words": 272,
+      "paragraphs": 13,
+      "text_sha256": "8f7a4a2c3c6e43f11137bb4dafa9fc5d9d411d545aa6b7c6541301ec3cd40e46"
+    },
+    {
+      "id": "S03",
+      "title": "The Quiet Cheer",
+      "words": 256,
+      "paragraphs": 13,
+      "text_sha256": "293760aa329ac4860b1a26b0854460724326ebd6b3c94fffb516067ced48cd5b"
+    },
+    {
+      "id": "S08",
+      "title": "The Quiet Cheer",
+      "words": 278,
+      "paragraphs": 13,
+      "text_sha256": "1a1898987c827ae3e5d27045bba92476dd37ec618b9a81e9c0bbd748fe342435"
+    }
+  ],
+  "exp002_action_paragraphs_identical_to_shared_drafts": true,
+  "file_sha256": "e675447572e76a6b4cba3e2bdbacfb6619bba4808d5595789d0989451e06033b",
+  "status": "FROZEN_FOR_INITIAL_REVIEW",
+  "limits": "Original fictional text; counts and hashes checked, no quality or child outcome assertion"
+}

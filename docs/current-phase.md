@@ -2,7 +2,7 @@
 
 Ngày: 02/12/2026 ICT. Phase 01.1 bàn giao **PARTIAL**, chờ người dùng review. Phase 00.1 đã được người dùng chấp nhận có điều kiện; điều này thay thế các dòng lịch sử “chưa cho phép30tiêu chí/chưa bắt đầu Phase01” trong phạm vi research đã giao, không sửa lịch sử.
 
-[Executive summary](../research/phase-01.1/phase-01.1-executive-summary.md), [17 câu trả lời](../research/phase-01.1/phase-01.1-final-report.md), [acceptance](../research/phase-01.1/phase-01.1-acceptance-report.md), [knowledge](../knowledge/knowledge-index.md) và [corpus](../research/corpus/README.md) là entrypoints. Full AV chưa có; framework freeze chỉ cho scoped text research. Phase 01.2 đã được yêu cầu tiếp tục nhưng mới chuẩn bị readiness; stimulus generation và experiments chưa chạy, xem cập nhật cuối trang. Không có quyền production hoặc sửa Papercraft từ bàn giao này.
+[Executive summary](../research/phase-01.1/phase-01.1-executive-summary.md), [17 câu trả lời](../research/phase-01.1/phase-01.1-final-report.md), [acceptance](../research/phase-01.1/phase-01.1-acceptance-report.md), [knowledge](../knowledge/knowledge-index.md) và [corpus](../research/corpus/README.md) là entrypoints. Full AV chưa có; framework freeze chỉ cho scoped text research. Phase 01.2 đã viết tám bản truyện và có một AI review độc lập của v1; bản sửa v2 chưa được independent recheck. Vòng text hiện PARTIAL, human review chưa chạy; xem cập nhật cuối trang. Không có quyền production hoặc sửa Papercraft từ bàn giao này.
 
 ## Bổ sung theo yêu cầu tiếp tục — 02/12/2026
 
@@ -45,3 +45,13 @@ Người dùng đã yêu cầu “Oke triển khai đi” sau phần bàn giao/s
 Đã chuẩn bị [hướng dẫn và biểu mẫu trống](../research/phase-01.2/readiness/reader-guide.md), cùng [tám fixtures có sẵn để alignment](../research/phase-01.2/readiness/calibration-inputs.json). Đây không phải tám variants thử nghiệm; chưa có người nhận packet, coding, calibration mới hoặc human feedback. Phase 01.1 vẫn PARTIAL; **generation NOT_RUN / EXP004 NOT_RUN / EXP002 NOT_RUN**. Không viết pilot, chọn series, sửa upstream hoặc chạy production.
 
 Các phần cũ trên trang là trạng thái tại từng lần bàn giao; manifest lịch sử giữ nguyên. Chỉ dẫn triển khai cho phép tiến tới vòng v2 trong phạm vi đã đề xuất, không miễn staffing/safety/rights prerequisites và không đồng nghĩa nghiệm thu toàn bộ research.
+
+## Viết truyện và AI review trước người thật — 02/12/2026
+
+Người dùng đổi trình tự bằng chỉ dẫn “bạn viết truyện đi rồi bạn review bằng session độc lập trước rồi tôi sẽ nhờ người review lại”. [Protocol vòng text 01](../research/phase-01.2/ai-text-round-01/protocol.md) ghi quyền viết tám micro-stories và review AI trước; không còn dùng human staffing làm điều kiện chặn authoring vòng này. Proposal/readiness trước đó là snapshots, không được báo là human experiment đã hoàn tất.
+
+Đã có [tám bản v2](../research/phase-01.2/ai-text-round-01/stories-v2.md) trên bốn truyện, 251–288 từ/bản, audience brief 5–7/hiểu English sinh hoạt. [Review nguyên văn](../research/phase-01.2/ai-text-round-01/reviews/P012-AI-ENGLISH-v1.md) là một execution mới thực sự, đánh giá cả tám bản v1. V1 được giữ nguyên; coordinator sửa clarity, wording và một sắc thái xin phép ở v2. V2 chưa independent recheck; không suy child/audience/AV outcome từ text.
+
+[Bàn giao và deviations](../research/phase-01.2/ai-text-round-01/results-and-handoff.md): đã hết cap năm launch attempts, chỉ một trong hai initial reviewers hoàn tất; các lần khác bị sandbox hoặc lỗi dịch vụ 429. Reviewer cốt truyện riêng chưa có output. Sửa action giống nhau trong từng language pair v2 nhưng ba blocks khác common seed gốc; không gọi là chỉ đổi thoại đúng nguyên protocol. [Receipts](../research/phase-01.2/ai-text-round-01/reviews/execution-receipts.json) ghi actual attempts/usage và không attested model.
+
+Đã chuẩn bị [packet R1](../research/phase-01.2/ai-text-round-01/human-reading/R1-reading-packet-v2.md) và [packet R2](../research/phase-01.2/ai-text-round-01/human-reading/R2-reading-packet-v2.md) chứa đúng v2, không kèm AI ratings/mapping; chưa gửi hoặc nhận feedback. Đây là human editorial feedback dự kiến sau AI, không v2 calibrated human experiment. **TEXT_AUTHORING DONE / INDEPENDENT_AI_REVIEW PARTIAL (1/2) / V2_RECHECK NOT_RUN / HUMAN_REVIEW PENDING / HUMAN_ACCEPTANCE PENDING.** Không bắt đầu production hoặc tự mở thêm review budget. Phase 01.1 vẫn PARTIAL.

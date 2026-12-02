@@ -2,7 +2,7 @@
 
 ## Phạm vi
 
-Đọc [current phase](docs/current-phase.md) trước công việc. Phase 01.1 là research; không viết pilot scripts, chọn series chính thức, tạo production agents/skills/runtime, sửa Papercraft hay chạy Phase 01.2. Không sửa `research/phase-00/` hoặc `research/phase-00.1/`. Không sửa/commit hai upstream repositories.
+Đọc [current phase](docs/current-phase.md) trước công việc. Phase 01.1 còn PARTIAL. Theo chỉ dẫn ngày 02/12/2026, được viết mẫu truyện ngắn Phase 01.2 và review bằng các phiên AI độc lập trước, người thật review sau; xem protocol hiện hành tại current phase. Không coi AI review là human/audience validation. Chưa viết pilot scripts, chọn series chính thức, tạo production agents/skills/runtime hoặc sửa Papercraft. Không sửa `research/phase-00/` hoặc `research/phase-00.1/`. Không sửa/commit hai upstream repositories.
 
 ## Research integrity
 

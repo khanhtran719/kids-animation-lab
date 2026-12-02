@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-02",
+  "validator": "coordinator structural checks; not independent editorial review",
+  "baseline_head": "da0f8362a60256ca3a9774bbc2120cae1c768d56",
+  "checks": {
+    "baseline_preservation": {
+      "tracked_files": 198,
+      "allowed_changed": [
+        "AGENTS.md",
+        "docs/current-phase.md"
+      ],
+      "unchanged": 196,
+      "phase_00_and_00_1_unchanged": true,
+      "all_other_historical_tracked_files_unchanged": true
+    },
+    "pre_authoring_inputs_frozen": "PASS",
+    "story_freezes_hashes_counts": "PASS: 8 per version; 200–350 words each",
+    "action_invariants": {
+      "v1_matches_seed": true,
+      "v2_identical_within_pairs": true,
+      "v2_differs_from_seed": [
+        [
+          "B2",
+          "P03"
+        ],
+        [
+          "B2",
+          "P11"
+        ],
+        [
+          "D2",
+          "P05"
+        ]
+      ]
+    },
+    "human_packets": "PASS: exact source paragraphs, different orders, no AI findings/condition labels; prepared only",
+    "execution_receipts": "PASS: one completed v1 review, five attempts, hashes bound, resource limits represented; no v2 recheck",
+    "review_inputs_match_v1": "PASS",
+    "privacy_and_format": "PASS: no private absolute paths, obvious API-key strings, raw log files, or trailing whitespace in changed/new text; not an exhaustive secret audit",
+    "local_links": {
+      "checked": 53,
+      "missing": 0
+    },
+    "tracked_diff_whitespace": "PASS"
+  },
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "e57e1d2184deb799caecd0090e3b7aff381397df4d53e149a08e5b00d87bb0df"
+    },
+    {
+      "path": "docs/current-phase.md",
+      "sha256": "fd4524a150c605d57a3f813d06e0a7299fbcf2f5eff0d3d107fe586cfb1de980"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/README.md",
+      "sha256": "59bcedb5991140894f2403c547157777c5d37482a903cdddaf76d1bb2c40cc8a"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/human-reading/R1-reading-packet-v2.md",
+      "sha256": "b3dea8e49a7b625c5fee6c958f7e0897046b20bc031cb49771648be401e821c5"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/human-reading/R1-reading-packet.md",
+      "sha256": "878bb93e4ef1863b5802ac610e68ae302790b84528bf63861f114932c2c862e0"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/human-reading/R2-reading-packet-v2.md",
+      "sha256": "fb57f6006c273348189cad6bca7db82d5b21144a4aead0b5d6f2b1d6ce27cc53"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/human-reading/R2-reading-packet.md",
+      "sha256": "592a8c5b8748b3b852288ced49a0bc60c5c9775d0122fe18428489da47d24bd3"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/human-reading/packet-bindings-v2.json",
+      "sha256": "d565b1f4e5ba64e2e0b3c7ac113062ba62e262613fe3b6bde1f1e509df4d420f"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/human-reading/packet-bindings.json",
+      "sha256": "a992afd0227204c080ffe2d88894a90af97b26f52025ffb05ba18ec09cded787"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/input-freeze.json",
+      "sha256": "98d6a0950f1d565a4b86029b15e1449f84f031d3811bf1cd1a306d37d256d1b9"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/inputs.md",
+      "sha256": "faa217132e13a4b4c49790a422e21532d7cb1c88313dbfeed446eda4f2bce0e5"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/protocol.md",
+      "sha256": "3151dfd7cd7b760956e241f6d617242a2d745bd780a176a8a0f7f0be00e24bd2"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/results-and-handoff.md",
+      "sha256": "1008295f02f2c458d944936aba6174263958519c05eeb95704dee49fd5370475"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/reviews/P012-AI-ENGLISH-v1.md",
+      "sha256": "f4c486b25775a9319814400ef9709bdd2186640939160d0cf7b0ddc4393bb594"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/reviews/execution-receipts.json",
+      "sha256": "e1b5312a81376dff84b94e5d2bffe6b61c73f4d8f1785ffe97250f68228288cc"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/reviews/packets/P012-AI-ENGLISH.txt",
+      "sha256": "7ff5b5c4902003396cf6dc29bc910ae8bc646ce8755353ae93a07160f126ed9d"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/reviews/packets/P012-AI-STORY.txt",
+      "sha256": "9ea6a351fb8a24f0c55b02a00289c94f54dcb22e09b4ef2867ed04f036ea9a1d"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/revision-log.json",
+      "sha256": "b9a4b5c3fa12aeeee0b158331f709589b6359cd6618800e6627acd03b3863c32"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/shared-drafts.json",
+      "sha256": "207bc2f2f383f8ca5bb69a79542b5feed80952d33ecfa7ea8178a50301a70a89"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/stories-v1.md",
+      "sha256": "e675447572e76a6b4cba3e2bdbacfb6619bba4808d5595789d0989451e06033b"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/stories-v2.md",
+      "sha256": "ab67a6cd14e95f11e280eebf3f359d3442e427d551127fd964f739ceddc4ea99"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/story-freeze-v1.json",
+      "sha256": "da7c31a938d8feecc60953bd42cc1df80bc30125b187f6dbb8858d7b8fb3d575"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/story-freeze-v2.json",
+      "sha256": "ced51c5eeaead502321b5bbf09bfa057c6ae86c9aa7c4d4a04723016591cbddb"
+    }
+  ],
+  "limits": "Checks bind text and receipts; do not establish child suitability, correctness of AI judgments, legal clearance, production readiness or human acceptance. Upstream repositories were not accessed or modified in this continuation. No software behavior changes; no application tests run."
+}

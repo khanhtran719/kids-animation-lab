@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-02",
+  "records": [
+    {
+      "attempt": 1,
+      "task_id": "P012-AI-STORY",
+      "start_utc": "2026-12-02T07:43:08.775508+00:00",
+      "requested_model": "gpt-6.1-sol",
+      "requested_effort": "high",
+      "packet_characters": 15643,
+      "input_sha256": "9ea6a351fb8a24f0c55b02a00289c94f54dcb22e09b4ef2867ed04f036ea9a1d",
+      "timeout_seconds": 900,
+      "execution_mode": "fresh ephemeral CLI, inner sandbox read-only, packet-only instruction",
+      "exit_code": 1,
+      "end_utc": "2026-12-02T07:43:09.177122+00:00",
+      "elapsed_seconds": 0.401,
+      "event_types": [],
+      "completion_event": false,
+      "thread_ids": [],
+      "usage": [],
+      "observed_item_types": [],
+      "attested_model": null,
+      "raw_event_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_stderr_sha256": "ae36883e9d9cbaa9a01d74d5a2aa3bd915f540cebadcf9fb336d53d31cfc659e",
+      "input_path": "reviews/packets/P012-AI-STORY.txt",
+      "status": "FAILED_BEFORE_REVIEW",
+      "failure_reason": "Sandbox prevented app-server initialization: Operation not permitted",
+      "output_path": null
+    },
+    {
+      "attempt": 2,
+      "task_id": "P012-AI-STORY",
+      "start_utc": "2026-12-02T07:43:39.677213+00:00",
+      "requested_model": "gpt-6.1-sol",
+      "requested_effort": "high",
+      "packet_characters": 15643,
+      "input_sha256": "9ea6a351fb8a24f0c55b02a00289c94f54dcb22e09b4ef2867ed04f036ea9a1d",
+      "timeout_seconds": 900,
+      "execution_mode": "fresh ephemeral CLI, inner sandbox read-only, packet-only instruction",
+      "exit_code": 1,
+      "end_utc": "2026-12-02T07:44:20.480134+00:00",
+      "elapsed_seconds": 40.802,
+      "event_types": [
+        "thread.started",
+        "turn.started",
+        "error",
+        "turn.failed"
+      ],
+      "completion_event": false,
+      "thread_ids": [
+        "01a235b5-8c07-76a1-a980-be5d2ffa22f8"
+      ],
+      "usage": [],
+      "observed_item_types": [],
+      "attested_model": null,
+      "raw_event_sha256": "04b7c5eac1afc6b7b2abcc315ecc7692f510113704fb1a3662aaddbe07c28bd2",
+      "raw_stderr_sha256": "578f7949b00283232a03faa5b05febb9712d2d092b8440bba4b5c8c70e5541c3",
+      "input_path": "reviews/packets/P012-AI-STORY.txt",
+      "status": "FAILED_BEFORE_REVIEW",
+      "failure_reason": "429 Too Many Requests; turn.failed after automatic service retries",
+      "output_path": null
+    },
+    {
+      "attempt": 3,
+      "task_id": "P012-AI-ENGLISH",
+      "start_utc": "2026-12-02T07:43:48.217081+00:00",
+      "requested_model": "gpt-6.1-sol",
+      "requested_effort": "high",
+      "packet_characters": 15765,
+      "input_sha256": "7ff5b5c4902003396cf6dc29bc910ae8bc646ce8755353ae93a07160f126ed9d",
+      "timeout_seconds": 900,
+      "execution_mode": "fresh ephemeral CLI, inner sandbox read-only, packet-only instruction",
+      "exit_code": 1,
+      "end_utc": "2026-12-02T07:44:22.193329+00:00",
+      "elapsed_seconds": 33.976,
+      "event_types": [
+        "thread.started",
+        "turn.started",
+        "error",
+        "turn.failed"
+      ],
+      "completion_event": false,
+      "thread_ids": [
+        "01a235b5-ac6d-7e90-b804-a2025f187bfa"
+      ],
+      "usage": [],
+      "observed_item_types": [],
+      "attested_model": null,
+      "raw_event_sha256": "f04f441eff00d3947c7ace6f0f42ab4d2e0a3331501f108e41abc06683f46578",
+      "raw_stderr_sha256": "1c94ce0cce1de9653784e20ccab1c3e85929b00239de3fbbe2527be7000eff7d",
+      "input_path": "reviews/packets/P012-AI-ENGLISH.txt",
+      "status": "FAILED_BEFORE_REVIEW",
+      "failure_reason": "429 Too Many Requests; turn.failed after automatic service retries",
+      "output_path": null
+    },
+    {
+      "attempt": 4,
+      "task_id": "P012-AI-STORY",
+      "start_utc": "2026-12-02T07:46:08.929669+00:00",
+      "requested_model": "gpt-6.1-sol",
+      "requested_effort": "high",
+      "packet_characters": 15643,
+      "input_sha256": "9ea6a351fb8a24f0c55b02a00289c94f54dcb22e09b4ef2867ed04f036ea9a1d",
+      "timeout_seconds": 900,
+      "execution_mode": "fresh ephemeral CLI, inner sandbox read-only, packet-only instruction",
+      "exit_code": 1,
+      "end_utc": "2026-12-02T07:46:24.914792+00:00",
+      "elapsed_seconds": 15.985,
+      "event_types": [
+        "thread.started",
+        "turn.started",
+        "error",
+        "turn.failed"
+      ],
+      "completion_event": false,
+      "thread_ids": [
+        "01a235b7-d323-79d3-a408-6164c05666c1"
+      ],
+      "usage": [],
+      "observed_item_types": [],
+      "attested_model": null,
+      "raw_event_sha256": "cc7efe123a36f451a3d81da23fd2f8b1a083f3da58e299b2ef7b1d6677acbffc",
+      "raw_stderr_sha256": "f4022979fdc507d0e78bcb98ef381d8d5b0b1555e90be9535f2f9040df9d3abe",
+      "input_path": "reviews/packets/P012-AI-STORY.txt",
+      "status": "FAILED_BEFORE_REVIEW",
+      "failure_reason": "429 Too Many Requests; turn.failed after automatic service retries",
+      "output_path": null
+    },
+    {
+      "attempt": 5,
+      "task_id": "P012-AI-ENGLISH",
+      "start_utc": "2026-12-02T07:48:39.368253+00:00",
+      "requested_model": "gpt-6.1-sol",
+      "requested_effort": "high",
+      "packet_characters": 15765,
+      "input_sha256": "7ff5b5c4902003396cf6dc29bc910ae8bc646ce8755353ae93a07160f126ed9d",
+      "timeout_seconds": 900,
+      "execution_mode": "fresh ephemeral CLI, inner sandbox read-only, packet-only instruction",
+      "exit_code": 0,
+      "end_utc": "2026-12-02T07:51:06.271994+00:00",
+      "elapsed_seconds": 146.902,
+      "event_types": [
+        "thread.started",
+        "turn.started",
+        "item.completed",
+        "turn.completed"
+      ],
+      "completion_event": true,
+      "thread_ids": [
+        "01a235ba-1eb9-7832-b781-c8ffd7769c19"
+      ],
+      "usage": [
+        {
+          "input_tokens": 31005,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 7556,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "observed_item_types": [
+        "reasoning",
+        "agent_message"
+      ],
+      "attested_model": null,
+      "output_sha256": "f4c486b25775a9319814400ef9709bdd2186640939160d0cf7b0ddc4393bb594",
+      "raw_event_sha256": "02e8bd880d8c9ae5d849f6bb45b36cf8b94dcf43c6055fe6f7bd2399f2669fb9",
+      "raw_stderr_sha256": "d6e34515d55530ba9d3a76024611a24e8cab1f08319ee1bbbdcbf4e4b3a65ad8",
+      "input_path": "reviews/packets/P012-AI-ENGLISH.txt",
+      "status": "COMPLETED",
+      "failure_reason": null,
+      "output_path": "reviews/P012-AI-ENGLISH-v1.md"
+    }
+  ],
+  "launch_attempts": 5,
+  "completed_reviews": 1,
+  "planned_initial_reviews": 2,
+  "aggregate_packet_characters": 78459,
+  "limits": {
+    "launch_attempts_max": 5,
+    "completed_reviews_max": 3,
+    "packet_characters_max_each": 45000,
+    "packet_characters_max_total": 150000,
+    "timeout_seconds_each": 900,
+    "requested_output_tokens_each": 3500,
+    "output_token_limit_enforced": false
+  },
+  "billing": "UNKNOWN",
+  "active_labor": "UNKNOWN",
+  "usage_scope": "Only the completed execution reported token usage; failed-run usage and billing are unknown. Input usage includes runtime overhead, not just the supplied packet.",
+  "independence_scope": "Fresh CLI executions in separate empty temporary working directories, new thread IDs; no resumed conversation, author preferences, condition mapping or peer output in packets. Completed execution exported only reasoning and agent_message item types, no tool-use items. Runtime system/global context is not represented by packet hashes.",
+  "model_attestation": "Requested model and effort recorded; event stream did not attest actual model. Do not infer attestation from success.",
+  "resource_disposition": "STOP: five-launch cap reached. No P012-AI-STORY review completed; no fresh revised-text recheck launched.",
+  "raw_logs": "Retained only in temporary storage; not included in repository."
+}

@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-02",
+  "version": "v2",
+  "status": "AUTHOR_REVISED_NOT_INDEPENDENTLY_RECHECKED",
+  "records": [
+    {
+      "id": "S01",
+      "title": "The Hat in the Picture",
+      "words": 266,
+      "paragraphs": 9,
+      "text_sha256": "4f526a2bd738613841a56b9af1b52de6ae9f782a32fc0b819d689441ee10c1fe"
+    },
+    {
+      "id": "S06",
+      "title": "The Hat in the Picture",
+      "words": 271,
+      "paragraphs": 9,
+      "text_sha256": "64d7a5dea2c1f924fb734275c96f5bb651e5252ef33a7bc8cb26cb6664998893"
+    },
+    {
+      "id": "S04",
+      "title": "One More Cloud",
+      "words": 288,
+      "paragraphs": 9,
+      "text_sha256": "f0e043d89d3d311ec44d71e7347066364c47055f70ae5503efceea6ffbe4eb0f"
+    },
+    {
+      "id": "S07",
+      "title": "One More Cloud",
+      "words": 285,
+      "paragraphs": 9,
+      "text_sha256": "e239049432b61a2f7dbbd201d4a40d90ff4ebdb069af588d0b898a905c87a5c1"
+    },
+    {
+      "id": "S02",
+      "title": "After You!",
+      "words": 278,
+      "paragraphs": 13,
+      "text_sha256": "f486f6bf1f5e63a80568eba4205303ac8822ebb1d65c2d7f20cdf60bb7978e7b"
+    },
+    {
+      "id": "S05",
+      "title": "After You!",
+      "words": 274,
+      "paragraphs": 13,
+      "text_sha256": "61ec46c8c588dc36a6b11166ed27c921c82ce45135d63bf8091a810412b2ec26"
+    },
+    {
+      "id": "S03",
+      "title": "The Quiet Cheer",
+      "words": 251,
+      "paragraphs": 13,
+      "text_sha256": "c4692a020004365fce6c544260ddfd3c5ac473cedf643f24c7000a707f86671d"
+    },
+    {
+      "id": "S08",
+      "title": "The Quiet Cheer",
+      "words": 275,
+      "paragraphs": 13,
+      "text_sha256": "75e8e7df3c084a89daa1f279a271f9a20fea7febd707247b47c481872a5f45de"
+    }
+  ],
+  "file_sha256": "ab67a6cd14e95f11e280eebf3f359d3442e427d551127fd964f739ceddc4ea99",
+  "exp002_action_paragraphs_identical_within_each_v2_pair": true,
+  "exp002_action_paragraphs_identical_to_original_shared_seed": false,
+  "changed_action_blocks": [
+    {
+      "pair": [
+        "S02",
+        "S05"
+      ],
+      "paragraph": "P03"
+    },
+    {
+      "pair": [
+        "S02",
+        "S05"
+      ],
+      "paragraph": "P11"
+    },
+    {
+      "pair": [
+        "S03",
+        "S08"
+      ],
+      "paragraph": "P05"
+    }
+  ],
+  "limits": "Version 1 independent review is not a review of version 2. The shared-seed constraint deviates in three action blocks, identically within their pairs; original seeds and v1 preserved."
+}

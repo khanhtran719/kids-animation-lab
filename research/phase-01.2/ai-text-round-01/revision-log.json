@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-02",
+  "from": "v1",
+  "to": "v2",
+  "author": "coordinator",
+  "source_review": "reviews/P012-AI-ENGLISH-v1.md",
+  "changes": [
+    {
+      "story_id": "S01",
+      "paragraph": "P03",
+      "original": "the whole head",
+      "revised": "their head",
+      "reason": "English reviewer: natural possessive"
+    },
+    {
+      "story_id": "S01",
+      "paragraph": "P03",
+      "original": "without moving the head",
+      "revised": "without moving their head",
+      "reason": "Coordinator consistency with same paragraph; not a separate independent finding"
+    },
+    {
+      "story_id": "S01",
+      "paragraph": "P05",
+      "original": "lowered the head",
+      "revised": "lowered their head",
+      "reason": "Coordinator consistency with reviewer’s possessive finding"
+    },
+    {
+      "story_id": "S01",
+      "paragraph": "P06",
+      "original": "the back of the head",
+      "revised": "the back of their head",
+      "reason": "English reviewer: natural possessive"
+    },
+    {
+      "story_id": "S06",
+      "paragraph": "P01",
+      "original": "onto the head",
+      "revised": "onto their head",
+      "reason": "English reviewer: natural possessive"
+    },
+    {
+      "story_id": "S06",
+      "paragraph": "P04",
+      "original": "They ended up looking straight at each other under a perfectly ordinary table-height hat.",
+      "revised": "For a moment, they could see each other beneath the brim.",
+      "reason": "English reviewer: remove undefined table-height staging"
+    },
+    {
+      "story_id": "S06",
+      "paragraph": "P08",
+      "original": "lowered the arm and inspected it",
+      "revised": "lowered their arm and inspected the portrait",
+      "reason": "English reviewer: resolve ambiguous it and natural possessive"
+    },
+    {
+      "story_id": "S07",
+      "paragraph": "P02",
+      "original": "Tess moved the blue pencil’s empty place closer to the box.",
+      "revised": "Tess moved the pencil box closer to the gap in the row.",
+      "reason": "English reviewer MAJOR: the box, not empty space, moves; author confirms intended tidying cue"
+    },
+    {
+      "story_id": "S02",
+      "paragraph": "P03",
+      "original": "Neither had seen the hedgehog yet.",
+      "revised": "Neither had looked through the viewing hole yet.",
+      "reason": "English reviewer: distinguish construction from viewing through the hole"
+    },
+    {
+      "story_id": "S02",
+      "paragraph": "P11",
+      "original": "At last, both friends had seen their little scene.",
+      "revised": "At last, both friends had looked through the hole.",
+      "reason": "English reviewer: consistent scope of looking; same action repair in both alternatives"
+    },
+    {
+      "story_id": "S05",
+      "paragraph": "P03",
+      "original": "Neither had seen the hedgehog yet.",
+      "revised": "Neither had looked through the viewing hole yet.",
+      "reason": "English reviewer: distinguish construction from viewing through the hole"
+    },
+    {
+      "story_id": "S05",
+      "paragraph": "P11",
+      "original": "At last, both friends had seen their little scene.",
+      "revised": "At last, both friends had looked through the hole.",
+      "reason": "English reviewer: consistent scope of looking; same action repair in both alternatives"
+    },
+    {
+      "story_id": "S03",
+      "paragraph": "P05",
+      "original": "Nia reached towards the empty seat beside the dancing space.",
+      "revised": "Nia gestured towards Sol’s chair.",
+      "reason": "English reviewer: make invitation gesture legible; same action repair in both alternatives"
+    },
+    {
+      "story_id": "S08",
+      "paragraph": "P05",
+      "original": "Nia reached towards the empty seat beside the dancing space.",
+      "revised": "Nia gestured towards Sol’s chair.",
+      "reason": "English reviewer: make invitation gesture legible; same action repair in both alternatives"
+    },
+    {
+      "story_id": "S08",
+      "paragraph": "P12",
+      "original": "“May I do it again? You can clap a little louder now,” said Nia.",
+      "revised": "“I’d like to do it again. Could you clap a little louder this time?” asked Nia.",
+      "reason": "Coordinator accepts reviewer’s pragmatic distinction: Nia chooses to dance and negotiates cheering instead of asking permission to dance"
+    }
+  ],
+  "independent_recheck": "NOT_RUN: five-launch cap reached"
+}
