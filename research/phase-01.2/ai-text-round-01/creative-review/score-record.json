@@ -1,0 +1,341 @@
+{
+  "date": "2026-12-02",
+  "weights": {
+    "A": 12,
+    "E": 15,
+    "I": 15,
+    "V": 10,
+    "O": 12,
+    "H": 10,
+    "M": 8,
+    "L": 8
+  },
+  "coverage_weight": 90,
+  "total_possible_weight": 100,
+  "source_a": "review-executions/CR01-CREATIVE.md",
+  "source_b": "review-executions/CR01-CRAFT.md",
+  "extraction": "A frozen JSON; B frozen table transcribed and arithmetic checked; raw scores unchanged",
+  "not_a_consensus_score": true,
+  "rows": [
+    {
+      "reviewer": "CR01-CREATIVE",
+      "scores": {
+        "id": "S01",
+        "A": 4,
+        "E": 4,
+        "I": 3,
+        "V": 3,
+        "O": 4,
+        "H": 4,
+        "M": 3,
+        "L": 4,
+        "U": null,
+        "P": null
+      },
+      "weighted_subtotal": 65.4,
+      "denominator": 90,
+      "reported_subtotal": 65.4,
+      "arithmetic_match": true
+    },
+    {
+      "reviewer": "CR01-CRAFT",
+      "scores": {
+        "id": "S01",
+        "A": 3,
+        "E": 4,
+        "I": 3,
+        "V": 4,
+        "O": 4,
+        "H": 4,
+        "M": 3,
+        "L": 4,
+        "U": null,
+        "P": null
+      },
+      "weighted_subtotal": 65.0,
+      "denominator": 90,
+      "reported_subtotal": 65,
+      "arithmetic_match": true
+    },
+    {
+      "reviewer": "CR01-CREATIVE",
+      "scores": {
+        "id": "S02",
+        "A": 4,
+        "E": 4,
+        "I": 3,
+        "V": 3,
+        "O": 4,
+        "H": 5,
+        "M": 3,
+        "L": 4,
+        "U": null,
+        "P": null
+      },
+      "weighted_subtotal": 67.4,
+      "denominator": 90,
+      "reported_subtotal": 67.4,
+      "arithmetic_match": true
+    },
+    {
+      "reviewer": "CR01-CRAFT",
+      "scores": {
+        "id": "S02",
+        "A": 4,
+        "E": 4,
+        "I": 3,
+        "V": 3,
+        "O": 4,
+        "H": 4,
+        "M": 3,
+        "L": 4,
+        "U": null,
+        "P": null
+      },
+      "weighted_subtotal": 65.4,
+      "denominator": 90,
+      "reported_subtotal": 65.4,
+      "arithmetic_match": true
+    },
+    {
+      "reviewer": "CR01-CREATIVE",
+      "scores": {
+        "id": "S03",
+        "A": 4,
+        "E": 4,
+        "I": 4,
+        "V": 4,
+        "O": 4,
+        "H": 4,
+        "M": 4,
+        "L": 4,
+        "U": null,
+        "P": null
+      },
+      "weighted_subtotal": 72.0,
+      "denominator": 90,
+      "reported_subtotal": 72,
+      "arithmetic_match": true
+    },
+    {
+      "reviewer": "CR01-CRAFT",
+      "scores": {
+        "id": "S03",
+        "A": 4,
+        "E": 3,
+        "I": 4,
+        "V": 3,
+        "O": 3,
+        "H": 3,
+        "M": 4,
+        "L": 4,
+        "U": null,
+        "P": null
+      },
+      "weighted_subtotal": 62.6,
+      "denominator": 90,
+      "reported_subtotal": 62.6,
+      "arithmetic_match": true
+    },
+    {
+      "reviewer": "CR01-CREATIVE",
+      "scores": {
+        "id": "S04",
+        "A": 4,
+        "E": 4,
+        "I": 4,
+        "V": 4,
+        "O": 4,
+        "H": 4,
+        "M": 4,
+        "L": 4,
+        "U": null,
+        "P": null
+      },
+      "weighted_subtotal": 72.0,
+      "denominator": 90,
+      "reported_subtotal": 72,
+      "arithmetic_match": true
+    },
+    {
+      "reviewer": "CR01-CRAFT",
+      "scores": {
+        "id": "S04",
+        "A": 4,
+        "E": 3,
+        "I": 4,
+        "V": 3,
+        "O": 3,
+        "H": 3,
+        "M": 4,
+        "L": 4,
+        "U": null,
+        "P": null
+      },
+      "weighted_subtotal": 62.6,
+      "denominator": 90,
+      "reported_subtotal": 62.6,
+      "arithmetic_match": true
+    },
+    {
+      "reviewer": "CR01-CREATIVE",
+      "scores": {
+        "id": "S05",
+        "A": 4,
+        "E": 4,
+        "I": 3,
+        "V": 3,
+        "O": 4,
+        "H": 5,
+        "M": 3,
+        "L": 4,
+        "U": null,
+        "P": null
+      },
+      "weighted_subtotal": 67.4,
+      "denominator": 90,
+      "reported_subtotal": 67.4,
+      "arithmetic_match": true
+    },
+    {
+      "reviewer": "CR01-CRAFT",
+      "scores": {
+        "id": "S05",
+        "A": 3,
+        "E": 4,
+        "I": 3,
+        "V": 2,
+        "O": 4,
+        "H": 4,
+        "M": 3,
+        "L": 4,
+        "U": null,
+        "P": null
+      },
+      "weighted_subtotal": 61.0,
+      "denominator": 90,
+      "reported_subtotal": 61,
+      "arithmetic_match": true
+    },
+    {
+      "reviewer": "CR01-CREATIVE",
+      "scores": {
+        "id": "S06",
+        "A": 5,
+        "E": 4,
+        "I": 5,
+        "V": 4,
+        "O": 4,
+        "H": 5,
+        "M": 4,
+        "L": 4,
+        "U": null,
+        "P": null
+      },
+      "weighted_subtotal": 79.4,
+      "denominator": 90,
+      "reported_subtotal": 79.4,
+      "arithmetic_match": true
+    },
+    {
+      "reviewer": "CR01-CRAFT",
+      "scores": {
+        "id": "S06",
+        "A": 4,
+        "E": 4,
+        "I": 4,
+        "V": 4,
+        "O": 4,
+        "H": 4,
+        "M": 4,
+        "L": 4,
+        "U": null,
+        "P": null
+      },
+      "weighted_subtotal": 72.0,
+      "denominator": 90,
+      "reported_subtotal": 72,
+      "arithmetic_match": true
+    },
+    {
+      "reviewer": "CR01-CREATIVE",
+      "scores": {
+        "id": "S07",
+        "A": 4,
+        "E": 3,
+        "I": 3,
+        "V": 3,
+        "O": 4,
+        "H": 3,
+        "M": 3,
+        "L": 4,
+        "U": null,
+        "P": null
+      },
+      "weighted_subtotal": 60.4,
+      "denominator": 90,
+      "reported_subtotal": 60.4,
+      "arithmetic_match": true
+    },
+    {
+      "reviewer": "CR01-CRAFT",
+      "scores": {
+        "id": "S07",
+        "A": 4,
+        "E": 3,
+        "I": 4,
+        "V": 4,
+        "O": 4,
+        "H": 3,
+        "M": 4,
+        "L": 4,
+        "U": null,
+        "P": null
+      },
+      "weighted_subtotal": 67.0,
+      "denominator": 90,
+      "reported_subtotal": 67,
+      "arithmetic_match": true
+    },
+    {
+      "reviewer": "CR01-CREATIVE",
+      "scores": {
+        "id": "S08",
+        "A": 4,
+        "E": 4,
+        "I": 4,
+        "V": 3,
+        "O": 4,
+        "H": 4,
+        "M": 4,
+        "L": 4,
+        "U": null,
+        "P": null
+      },
+      "weighted_subtotal": 70.0,
+      "denominator": 90,
+      "reported_subtotal": 70,
+      "arithmetic_match": true
+    },
+    {
+      "reviewer": "CR01-CRAFT",
+      "scores": {
+        "id": "S08",
+        "A": 4,
+        "E": 3,
+        "I": 4,
+        "V": 3,
+        "O": 3,
+        "H": 3,
+        "M": 4,
+        "L": 4,
+        "U": null,
+        "P": null
+      },
+      "weighted_subtotal": 62.6,
+      "denominator": 90,
+      "reported_subtotal": 62.6,
+      "arithmetic_match": true
+    }
+  ]
+}

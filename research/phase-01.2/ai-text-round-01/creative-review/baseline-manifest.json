@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-02",
+  "source_head": "15495a5aa9639deef702f7fc418a764c58c928aa",
+  "working_tree_at_start": "CLEAN",
+  "source_revision": "v2 author-revised; this new review makes no prior-review quality assumption",
+  "packet_equality": "same exact titles and paragraphs for all eight stories; different order",
+  "r1_order": [
+    "S02",
+    "S07",
+    "S01",
+    "S08",
+    "S05",
+    "S04",
+    "S06",
+    "S03"
+  ],
+  "r2_order": [
+    "S03",
+    "S06",
+    "S04",
+    "S05",
+    "S08",
+    "S01",
+    "S07",
+    "S02"
+  ],
+  "sources": [
+    {
+      "path": "research/phase-01.2/ai-text-round-01/human-reading/R1-reading-packet-v2.md",
+      "sha256": "b3dea8e49a7b625c5fee6c958f7e0897046b20bc031cb49771648be401e821c5"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/human-reading/R2-reading-packet-v2.md",
+      "sha256": "fb57f6006c273348189cad6bca7db82d5b21144a4aead0b5d6f2b1d6ce27cc53"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/stories-v2.md",
+      "sha256": "ab67a6cd14e95f11e280eebf3f359d3442e427d551127fd964f739ceddc4ea99"
+    }
+  ],
+  "frozen_copy": {
+    "path": "baseline-stories.md",
+    "sha256": "ec6a66651d34803183e5e051a9584f6b0c2ec0516ab915e2903c8d03f2a7790b"
+  },
+  "stories": [
+    {
+      "id": "S01",
+      "title": "The Hat in the Picture",
+      "paragraph_count": 9,
+      "text_sha256": "4f526a2bd738613841a56b9af1b52de6ae9f782a32fc0b819d689441ee10c1fe"
+    },
+    {
+      "id": "S02",
+      "title": "After You!",
+      "paragraph_count": 13,
+      "text_sha256": "f486f6bf1f5e63a80568eba4205303ac8822ebb1d65c2d7f20cdf60bb7978e7b"
+    },
+    {
+      "id": "S03",
+      "title": "The Quiet Cheer",
+      "paragraph_count": 13,
+      "text_sha256": "c4692a020004365fce6c544260ddfd3c5ac473cedf643f24c7000a707f86671d"
+    },
+    {
+      "id": "S04",
+      "title": "One More Cloud",
+      "paragraph_count": 9,
+      "text_sha256": "f0e043d89d3d311ec44d71e7347066364c47055f70ae5503efceea6ffbe4eb0f"
+    },
+    {
+      "id": "S05",
+      "title": "After You!",
+      "paragraph_count": 13,
+      "text_sha256": "61ec46c8c588dc36a6b11166ed27c921c82ce45135d63bf8091a810412b2ec26"
+    },
+    {
+      "id": "S06",
+      "title": "The Hat in the Picture",
+      "paragraph_count": 9,
+      "text_sha256": "64d7a5dea2c1f924fb734275c96f5bb651e5252ef33a7bc8cb26cb6664998893"
+    },
+    {
+      "id": "S07",
+      "title": "One More Cloud",
+      "paragraph_count": 9,
+      "text_sha256": "e239049432b61a2f7dbbd201d4a40d90ff4ebdb069af588d0b898a905c87a5c1"
+    },
+    {
+      "id": "S08",
+      "title": "The Quiet Cheer",
+      "paragraph_count": 13,
+      "text_sha256": "75e8e7df3c084a89daa1f279a271f9a20fea7febd707247b47c481872a5f45de"
+    }
+  ],
+  "coordinator_exposure": "Coordinator authored earlier texts and retains mapping/prior review in conversation. Cannot claim blinded or independent coordinator assessment. New initial reviewer packets exclude mapping, prior reviews and D01–D04.",
+  "scope": "ORIGINAL_FICTIONAL_TEXT; not audiovisual observation or child response"
+}

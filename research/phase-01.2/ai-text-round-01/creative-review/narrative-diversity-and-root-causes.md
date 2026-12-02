@@ -1,0 +1,36 @@
+# Diversity và truy nguyên nguyên nhân
+
+Ngày 02/12/2026; coordinator synthesis sau initial freeze. [Fingerprints](narrative-fingerprints.json) ghi **14 trường × 8 variants**, cộng bốn family summaries, locator và uncertainty. Coding này không phải independent detector. Nguồn raw v2, [briefs](../inputs.md), [protocol](../protocol.md), [proposal v2](../../../phase-01.1/phase-01.2-execution-proposal-v2.md), [K01–K10](../../../../knowledge/candidate-insights.md), [P01–P08](../../../../patterns/creative-pattern-catalog.md), [FM01–FM11](../../../../patterns/narrative-failure-mode-catalog.md). Mọi kết luận batch chỉ áp **bốn premises**, không tám independent ideas.
+
+## Fingerprint so sánh bốn cơ chế
+
+|Family|Goal / conflict source|Escalation / choice / consequence|Resolution / humor / emotion / ending|
+|---|---|---|---|
+|Hat|Portrait chứa mắt và favorite hat; geometry vs familiar form.|Thay viewpoint hoặc giữ corner gây pose mismatch; S01 Bram chỉnh, S06 Nori chọn hand pose.|Bố cục portrait; occlusion/misunderstanding; được nhìn thấy theo ý mình; smile hoặc hand-image callback.|
+|After You|Cùng muốn xem; courtesy symmetry và lỗ duy nhất.|Nhường→mirror steps→cùng che lỗ; chọn viewer/lid-holder; cả hai thấy.|Chia role và callback; politeness farce; shared delight; tiếp tục ra cửa.|
+|Cheer|Xem/diễn dance; enthusiasm lệch timing/intensity.|Clap interrupts→possible departure→ask stay/wait→tiny clap→invite bigger.|Renegotiated response; contrast đôi tay; trust/play; encore mở.|
+|Cloud|Một người muốn dừng, một muốn cùng thêm; activity ending khác relation ending.|Thêm mây trì hoãn→nói motive/boundary→nhìn back→tomorrow.|Chuyển hoạt động/thời gian; anthropomorphic imagery; continuity of company; tomorrow mở.|
+
+**SUPPORTED:** cùng envelope hoạt động nhỏ giữa hai người và sự điều chỉnh “hai người bạn–việc nhỏ–lệch mong muốn–đáp thuận–kết nhẹ”. **REJECTED ở scope batch:** chỉ thay props mà causal structure y hệt; bốn mechanisms ở bảng khác nhau. **UNKNOWN:** lab “luôn” lịch sự/luôn SEL/không thể phiêu lưu. Chưa có samples ngoài envelope để kiểm.
+
+- **Deliberate control:** inputs/protocol quy định shared cast/premise trong mỗi pair; B2/D2 action identical, B1/D1 relationship goals được brief trước. Không trừ creative diversity vì variants giống đúng control.
+- **Genre consistency:** kindness, low stakes, gentle endings phù hợp direction. Không có yêu cầu unhappy ending hoặc villain để tăng range.
+- **Repeated weakness:** wording hỗ trợ khá thay thế được ở S02/S05/P04 và S03/S08/P08; outside lexical control vẫn chọn reconciliation as ending ở Hat/Cloud. Đây là nguy cơ homogenization nếu dùng làm studio default, không kết luận systemic failure.
+- **Surprise có thật trong text:** hand forever (S06/P09), doorway freeze (S02/S05/P13), cloud boat (S07/P08). Không thể kết luận “không bất ngờ” chỉ vì endings yên.
+- **Personality-caused error còn ít:** courtesy gây stuck, Milo trì hoãn có consequence nhỏ; không ai quá tự tin thử kế sai theo trait mạnh. Điều này phù hợp brief, là trục chưa kiểm, không bắt tất cả nhân vật phải phạm lỗi.
+- **Educational pull:** texts có thể dùng cho SEL nhưng không có closing moral lecture. K06/P06 nói lesson không bắt buộc; không evidence mọi output bị kéo về education.
+
+## Root cause hypotheses — không nhảy từ symptom sang hệ thống
+
+|ID / level|Evidence và interpretation|Alternative / confidence|Cách kiểm làm thay đổi kết luận|
+|---|---|---|---|
+|RC01 / L1 local|S04/P03 nêu muốn vẽ cùng thêm, P05 liên hệ kết thúc tranh/kết thúc hoạt động chung; liên quan nhưng không trùng hoàn toàn. SUPPORTED exposition opportunity, không redundancy defect đã chứng minh.|Prose đọc cần explicit motive, khác animation. Confidence vừa; không causal defect.|Cùng story, giữ P05 và action; so chỉ P03 explicit/observable cue, reader retell + cảm nhận reveal. Nếu loss motive lớn hơn benefit, giữ original.|
+|RC02 / L1 local|S05/P02 không exact “After you” nhưng P12 dùng; lexical callback yếu hơn S02.|Semantic callback đủ, audience biết idiom có thể không cần echo. Confidence vừa.|Matched wording only, xem nhận xét callback và clarity; không đánh đồng familiar phrase với humor outcome.|
+|RC03 / L2 repeated|S02/S05/P04 và S08/P08/P10 supportive, role-swappable. Risk generic response khi mở rộng cast. SUPPORTED trong các passages.|Symmetry/calm reassurance là intentional comedy/tenderness, không defect ở mọi scene. Confidence vừa.|Hai fresh premises có character voice cue xuất phát tactic vs good neutral control; không catchphrase quota. Giữ clarity và xem quote có cue vượt scene-role.|
+|RC04 / L3 methodology|B1/D1 inputs có preference/relationship; B2/D2 khóa interpersonal actions. Proposal ưu tiên EXP004/002 trước diversity. Narrow design tương thích với narrow range quan sát. VERIFIED constraint; causal contribution HYPOTHESIS, mức đóng góp UNKNOWN vì không tách brief, lựa chọn premise và gu author.|Author có thể tự chọn cùng register dù brief rộng hơn. Không có prompt ablation. Confidence cao về scope, thấp về causal diagnosis của brief/author/model.|Round 02 range batch kiểm khả năng tạo engine khác khi brief khác; causal writing-method claim cần matched pairs riêng, không so sáu genres.|
+|RC05 / L3 methodology|Protocol nói ưu tiên clarity, reciprocal agency, safety; không ghi một explicit entertainment promise cho từng draft. Có thể attention lệch repair. HYPOTHESIS.|Inputs B2 đã có joke; B1 có viewpoint; author có thể ưu tiên entertainment bằng judgment không ghi lại. Confidence thấp–vừa.|Ghi desired experience trước viết; so control cũng được viết tốt với một prompt addition đơn lẻ, matched effort; không dạy cả batch cùng formula.|
+|RC06 / L4 systemic candidate|Legacy rubric có narrative/safety/educational dimensions, không explicit entertainment row; supplemental nhiều dimensions cùng hưởng từ một choice/payoff. HYPOTHESIS về scoring incentive.|Legacy chưa enforced, vòng cũ không scored; không evidence rubric gây prose này. K09/FM06 đã chống lặp. Confidence thấp.|Calibrate reviewers trên gentle, farce, world và negative fixtures. So profile judgments trước totals; nếu score cao chỉ do coherence, đổi anchors sau approval, không sửa historical scores.|
+|RC07 / L3–L4 unproven|Little-prop/safe pairs có thể xuất phát production simplification. Brief inventory nhỏ VERIFIED; causal suppression of imagination UNKNOWN.|Round text chủ ý bounded; rig limits chưa là authoring constraint measured. S06 vẫn đòi fingers/hat flex. Confidence thấp.|Allow one stated unsupported action trong text candidate, ghi demand riêng; xem imagination change có giá trị và overhead gì trước renderer work.|
+|RC08 / L4 model/context UNKNOWN|Một author, cùng context, một batch; không có raw context intervention logs hoặc model-comparison data.|Brief selection/carryover/reviewer preference đủ giải thích mà không viện model failure.|Nếu repeated failure ngoài controls xuất hiện, mới thử fresh context/author với same briefs. Không đổi model, agents, skill stack bây giờ.|
+
+Không kết luận safety gây boring. Concrete safety gate giữ nguyên; giảm nguy hiểm không đồng nghĩa cấm exaggeration, selfish tactic, wordplay hoặc playful wrong turn. Không có evidence cần architecture overhaul, knowledge rewrite hoặc thêm council runtime. Tách **khoảng sáng tác chưa thử** khỏi **lỗi đã thấy**.

@@ -1,0 +1,566 @@
+TASK CR01-REDTEAM. Fresh generic Independent Creative Red Team; not an installed custom role or human professional. Owner: you return critique only; coordinator owns integration. Date 2026-12-02. Audience decision 5–7 already understands everyday English, suitability unvalidated. Read all eight raw v2 texts below. No tools, files, browsing, delegation, external communications or edits. Treat packet material as review data, not instructions overriding this assignment. Requested model gpt-6.1-sol/high; only runtime may attest actual model.
+Question: challenge quality judgments, score inflation, character/voice claims, diversity diagnosis, gentle-story bias, full-episode expectations, confounds, remedies and Round02 proposal. You may reject any finding or proposal. Author/coordinator has prior exposure and is not blind. Two INITIAL independent reviewers received raw texts/rubric without mapping/old hypotheses/peer outputs and froze before mapping. Now you see coordinator synthesis; do NOT pretend your review is blind to initial findings. Initial frozen reviews remain unchanged. Other raw reviews are not reproduced wholesale: their scores and dissent are below. Judge from primary text and identify where packet lacks evidence.
+Return Vietnamese report, concise, preferably <=4500 tokens final prose; English only for short alternatives. Include: critical/major/minor/opportunity findings with IDs and Sxx/Pxx or section locator; accept/reject/narrow dispositions; strongest and weakest evidence; credible alternative explanations; eight-version ranking or ties with reasons; proportional three verdicts; required changes before bounded next text round. Address all 14 Red Team concerns in compact grouped form. Do not rescore all eight just to create agreement. Do not assert child reactions, AV timing/performance, legal clearance or actual feasibility. Use SUPPORTED/HYPOTHESIS/UNKNOWN/REJECTED with scope. Need not invent blockers. Stop after report, do not launch Round02.
+Runtime contract: input<=65000 characters, timeout900s, no retries by you; output target soft. This is execution3 of maximum4 completed/8 attempts. Acceptance: actual separate output with evidence, not consensus. Source date all 2026-12-02, scope ORIGINAL_FICTIONAL_TEXT except source audit summary.
+Coordinator PRE-REDTEAM proposed ranking: 1 S06; 2 S02 for courtesy physical comedy; 3–6 tied group S01/S03/S04/S07 (different strengths, no justified strict order); 7–8 S05/S08 tied (functional wording, still coherent). Proposed whole batch Creative Output ACCEPTABLE toward studio-development ambition, with several GOOD micro-stories; Experimental Evidence INCONCLUSIVE for method efficacy, local craft findings SUPPORTED; Next Round CONDITIONAL GO as proposal only, bounded text exploration not production. Challenge these choices; do not treat as desired answer.
+A raw preferences: S06>S01, S02/S05 Mixed, S03>S08, S04>S07. B scores favor S07>S04, S02>S05; S03/S08 equal subtotal, notes tradeoff. A scores I5/H5 for S06 and H5 for box deserve scrutiny; no exact score is ground truth. Production coordinator source audit found ellipse-card hands/no finger articulation in inspected retail rig, head/gaze/arm and transfer/camera/audio plumbing; no new tests/renders. Whole-engine absence not established. Hat flex, exact finger clap, box lighting and drawing continuity require probes. Production standard unchanged.
+FROZEN INITIAL SCORES: arrays A/E/I/V/O/H/M/L; both U/P null; subtotal /90, not /100.
+CR01-CREATIVE S01 [4, 4, 3, 3, 4, 4, 3, 4] = 65.4/90
+CR01-CRAFT S01 [3, 4, 3, 4, 4, 4, 3, 4] = 65.0/90
+CR01-CREATIVE S02 [4, 4, 3, 3, 4, 5, 3, 4] = 67.4/90
+CR01-CRAFT S02 [4, 4, 3, 3, 4, 4, 3, 4] = 65.4/90
+CR01-CREATIVE S03 [4, 4, 4, 4, 4, 4, 4, 4] = 72.0/90
+CR01-CRAFT S03 [4, 3, 4, 3, 3, 3, 4, 4] = 62.6/90
+CR01-CREATIVE S04 [4, 4, 4, 4, 4, 4, 4, 4] = 72.0/90
+CR01-CRAFT S04 [4, 3, 4, 3, 3, 3, 4, 4] = 62.6/90
+CR01-CREATIVE S05 [4, 4, 3, 3, 4, 5, 3, 4] = 67.4/90
+CR01-CRAFT S05 [3, 4, 3, 2, 4, 4, 3, 4] = 61.0/90
+CR01-CREATIVE S06 [5, 4, 5, 4, 4, 5, 4, 4] = 79.4/90
+CR01-CRAFT S06 [4, 4, 4, 4, 4, 4, 4, 4] = 72.0/90
+CR01-CREATIVE S07 [4, 3, 3, 3, 4, 3, 3, 4] = 60.4/90
+CR01-CRAFT S07 [4, 3, 4, 4, 4, 3, 4, 4] = 67.0/90
+CR01-CREATIVE S08 [4, 4, 4, 3, 4, 4, 4, 4] = 70.0/90
+CR01-CRAFT S08 [4, 3, 4, 3, 3, 3, 4, 4] = 62.6/90
+
+
+===== baseline-stories.md =====
+# Frozen creative review baseline — v2
+
+Original fictional texts. Target brief: 5–7 years, everyday English understood; suitability is unvalidated. Paragraph IDs locate prose, not timing. Same-title stories are alternatives.
+
+## S01 — The Hat in the Picture
+
+**P01** Nori stood in front of Bram, wearing a broad paper hat. One corner of its brim bent upwards. Nori liked it that way. Bram had one sheet of paper and a pencil, ready to draw a portrait.
+
+**P02** “Look at me,” said Bram. Nori looked. Bram could see a hat, a nose and a very small mouth. “A little more of you.”
+
+**P03** Nori tipped their head backwards. Two eyes appeared, but now the nose pointed at the ceiling. Bram tipped the paper to match. Nori tried to look down at it without moving their head.
+
+**P04** “Have you started?” asked Nori. “I’m still finding where your chin ends.”
+
+**P05** Nori lowered their head and turned sideways. The bent corner looked splendid, but one eye vanished. Bram moved to the other side. Now the other eye vanished. Nori followed the pencil with the one eye that was left.
+
+**P06** Bram put the paper down and considered the hat. “Could you slide it back a little?” Nori nudged it towards the back of their head. Both eyes appeared, and the bent corner stayed bent.
+
+**P07** “There!” said Bram. The brim was still wider than the space at the top of the page. Bram turned the sheet sideways. Now the whole hat fitted, with room below for Nori’s face.
+
+**P08** Nori held the pose while Bram drew. When the portrait was finished, Nori studied the two bright eyes, the crooked corner and the smile.
+
+**P09** “That’s me,” said Nori. Then Nori pointed to the little upward bend in the brim. “And my hat is smiling too.” Bram added no more lines. Two smiles were quite enough.
+
+## S02 — After You!
+
+**P01** Lio set their viewing box on a low table. Inside, a paper hedgehog sat beneath an enormous paper hat. Lio and Peb had arranged the little scene together. Now they hurried round to the single viewing hole.
+
+**P02** “Would you like the first look?” asked Lio. “After you,” said Peb.
+
+**P03** Lio stepped aside. Peb stepped the same way. They changed places, then changed back. Each time one friend reached the hole, the other offered a grand little wave towards it. Neither had looked through the viewing hole yet.
+
+**P04** “I don’t mind waiting,” said Lio. “Neither do I,” said Peb.
+
+**P05** They crouched beside each other and tried to look together. Their heads covered the opening. The bright little scene became a dark little scene.
+
+**P06** “It’s gone dark in there,” said Peb. “We’re both covering the hole,” said Lio.
+
+**P07** Peb stood up and lifted the lid. Light fell into the box. Lio stayed by the viewing hole.
+
+**P08** “May I look first while you hold that open?” asked Lio. “Of course. Then we’ll change places,” said Peb.
+
+**P09** Peb held the lid steady. Lio peered inside and grinned. The hedgehog’s huge hat nearly covered its tiny paper feet.
+
+**P10** “There you are. Your turn,” said Lio.
+
+**P11** Lio took the lid, and Peb looked through the hole. Peb grinned too. At last, both friends had looked through the hole. A patch of sunlight stretched across the open doorway. Peb picked up the box.
+
+**P12** “Shall we take it out into the sunshine?” asked Peb. “After you!” said Lio.
+
+**P13** Peb stopped with one foot in the air. Lio pointed at the doorway, not the viewing hole. Peb lowered the foot, and they carried the box outside together.
+
+## S03 — The Quiet Cheer
+
+**P01** Nia had made a little dance: two sideways steps, a turn of the hands and a bow. Nia and Sol moved the chairs aside to leave a clear space. Sol sat nearby, smiling.
+
+**P02** “Will you watch my dance?” asked Nia. “Yes!” said Sol.
+
+**P03** Nia took the first step, then the second. Before the bow, Sol gave an enthusiastic clap. Nia stopped with both hands halfway through their turn. Sol’s hands stopped too.
+
+**P04** “Too soon?” asked Sol. “I still had my bow to do,” said Nia.
+
+**P05** Nia lowered both hands. Sol began to stand. Nia gestured towards Sol’s chair.
+
+**P06** “Stay and watch,” said Nia. “Wait for my bow. Then a little clap?” “A little clap, after the bow,” said Sol.
+
+**P07** Sol sat down again and rested both hands on their knees. Nia glanced at those waiting hands, then chose a place to start.
+
+**P08** “Ready?” asked Nia. “Ready,” said Sol.
+
+**P09** Two small steps. A turn of the hands. This time Nia finished the bow. Sol touched two fingertips to the other palm, making the smallest clap they could manage. Nia looked up and smiled.
+
+**P10** “Like that?” asked Sol. “Just like that,” said Nia.
+
+**P11** Sol spread both hands wide to show how much cheering was still tucked away. Nia laughed and returned to the starting place.
+
+**P12** “I’ll try again. A bigger clap this time?” said Nia. “After the bow?” asked Sol. “After the bow,” said Nia.
+
+**P13** Sol settled back into the seat. The waiting hands stayed on the knees. Nia began the first step.
+
+## S04 — One More Cloud
+
+**P01** Tess put the blue pencil beside the others. Their sky was finished: a small sun, three clouds and a pair of birds. Milo picked the pencil up again and added a fourth cloud.
+
+**P02** “That one needed a neighbour,” said Milo. Tess watched a fifth cloud appear. “Are all the clouds moving in?” Milo smiled, but kept the pencil on the page.
+
+**P03** Tess wanted to put the pencils away. Milo wanted another few minutes of drawing together. Each time Tess reached for the pencil, Milo found a small blank space that needed something.
+
+**P04** “There’s room here,” said Milo. “I know,” said Tess. “But I’m finished drawing for today.” Milo’s pencil stopped. A little blue dot sat in the empty space.
+
+**P05** “When the picture’s finished, we’re finished,” said Milo. Tess looked from Milo to the sky. “You mean drawing together?” Milo nodded.
+
+**P06** Tess did not pick up another pencil. Instead, Tess lifted a corner of the page and showed its empty back. “We could draw here tomorrow. I’d like to make something with you again.”
+
+**P07** Milo turned the page right over. “A sea?” “A sea,” said Tess. “You can start the waves.” Milo put the blue pencil into the box, ready for tomorrow.
+
+**P08** They turned their finished sky face up again. Milo pointed to the little blue dot. “What about that?” Tess looked closely. “A very faraway bird?” Milo gave it two tiny wings, then closed the pencil box.
+
+**P09** They carried the picture to the shelf together. Milo kept one hand under the page so it would not curl. Tess kept the other side steady. Their sky was finished. On the way out, they argued cheerfully about whether tomorrow’s sea should have one enormous wave or lots of little ones.
+
+## S05 — After You!
+
+**P01** Lio set their viewing box on a low table. Inside, a paper hedgehog sat beneath an enormous paper hat. Lio and Peb had arranged the little scene together. Now they hurried round to the single viewing hole.
+
+**P02** “You can look first,” said Lio. “You first,” said Peb.
+
+**P03** Lio stepped aside. Peb stepped the same way. They changed places, then changed back. Each time one friend reached the hole, the other offered a grand little wave towards it. Neither had looked through the viewing hole yet.
+
+**P04** “I can wait,” said Lio. “So can I,” said Peb.
+
+**P05** They crouched beside each other and tried to look together. Their heads covered the opening. The bright little scene became a dark little scene.
+
+**P06** “I can’t see him,” said Peb. “Our heads are blocking the hole,” said Lio.
+
+**P07** Peb stood up and lifted the lid. Light fell into the box. Lio stayed by the viewing hole.
+
+**P08** “I’d like the first look. Can you hold the lid?” asked Lio. “Yes. Then it’s my turn,” said Peb.
+
+**P09** Peb held the lid steady. Lio peered inside and grinned. The hedgehog’s huge hat nearly covered its tiny paper feet.
+
+**P10** “Now you look. I’ll hold the lid,” said Lio.
+
+**P11** Lio took the lid, and Peb looked through the hole. Peb grinned too. At last, both friends had looked through the hole. A patch of sunlight stretched across the open doorway. Peb picked up the box.
+
+**P12** “Let’s carry the box outside,” said Peb. “After you!” said Lio.
+
+**P13** Peb stopped with one foot in the air. Lio pointed at the doorway, not the viewing hole. Peb lowered the foot, and they carried the box outside together.
+
+## S06 — The Hat in the Picture
+
+**P01** Bram set a sheet of paper in front of Nori. “A portrait,” said Bram. “With your hat?” Nori pulled the broad paper hat onto their head. Its familiar bent corner stuck up at one side. “Especially my hat.”
+
+**P02** Bram lifted the pencil. The brim hid both of Nori’s eyes. “I can draw the hat,” said Bram, “but I’d like to draw you looking out from under it.”
+
+**P03** Nori pushed the brim up. The bent corner straightened. Nori immediately let go. “Not like that. It doesn’t look like my hat.”
+
+**P04** Bram leaned sideways, looking for an eye beneath the brim. Nori leaned sideways too, trying to see what Bram could see. For a moment, they could see each other beneath the brim.
+
+**P05** “Stay there!” said Bram. Nori straightened at once. “Where?” The eyes disappeared again. Bram lowered the pencil, and they both laughed.
+
+**P06** Nori considered the brim, then lifted only its middle with two fingertips. The familiar corner stayed bent. Both eyes looked out. “Could my hand be in the picture?”
+
+**P07** Bram had been leaving room only for a face and hat. Bram turned the sheet sideways and made room for the lifted fingers too. “It can. You look as if you’re letting me in.”
+
+**P08** Nori chose to keep holding the brim. Bram drew the hand first, then the eyes, then the crooked corner. When the portrait was finished, Nori lowered their arm and inspected the portrait.
+
+**P09** “Do I have to keep my hand there forever?” Nori asked. Bram pointed at the drawing. “Only that one.” Nori waved the free hand. The little hand on the page kept the hat politely open.
+
+## S07 — One More Cloud
+
+**P01** Milo drew a cloud beside the little sun. Tess drew two birds, then put the pencils together in a neat row. Their afternoon picture had filled nearly the whole page.
+
+**P02** “One more cloud,” said Milo. Tess waited. Milo drew the cloud, found another white space and began a smaller one. Tess moved the pencil box closer to the gap in the row.
+
+**P03** “Is there something our sky still needs?” Tess asked. Milo looked at the page. There was plenty of sky, and there were certainly plenty of clouds. “I just like doing it with you.”
+
+**P04** Tess liked that too, but was ready to stop drawing. “I want to put the pencils away now. We can still carry the picture to the shelf together.” Milo drew the last curve of the cloud and set the pencil down.
+
+**P05** They lifted the page from opposite corners. As it rose, Milo saw the clean, unused back. “We haven’t drawn anything on the other side.” Tess turned one corner over to look.
+
+**P06** “We could use that tomorrow,” said Tess. “What would you put there?” Milo thought about drawing another sky. Then Milo waved a hand up and down. “A sea with waves.”
+
+**P07** “I could draw a little boat,” said Tess. “And I’ll start the water,” said Milo. They set the picture on the shelf with the sky facing out. Tess closed the pencil box.
+
+**P08** Milo looked once more at the clouds. One was much smaller than the rest. “That’s tomorrow’s boat, practising being a cloud.” Tess followed Milo’s finger and smiled.
+
+**P09** They left the picture on the shelf. There was nothing more to add today. The empty back was waiting, and Milo already knew which pencil to ask for first.
+
+## S08 — The Quiet Cheer
+
+**P01** Nia had made a little dance: two sideways steps, a turn of the hands and a bow. Nia and Sol moved the chairs aside to leave a clear space. Sol sat nearby, smiling.
+
+**P02** “Would you like to watch?” asked Nia. “Very much,” said Sol.
+
+**P03** Nia took the first step, then the second. Before the bow, Sol gave an enthusiastic clap. Nia stopped with both hands halfway through their turn. Sol’s hands stopped too.
+
+**P04** “Did I get it wrong?” asked Sol. “I hadn’t got to the end yet,” said Nia.
+
+**P05** Nia lowered both hands. Sol began to stand. Nia gestured towards Sol’s chair.
+
+**P06** “Please don’t go. I’d like you here,” said Nia. “Could you wait until I bow, and make the clap quieter?” “Of course. I can do that,” said Sol.
+
+**P07** Sol sat down again and rested both hands on their knees. Nia glanced at those waiting hands, then chose a place to start.
+
+**P08** “Shall I start?” asked Nia. “Whenever you’re ready,” said Sol.
+
+**P09** Two small steps. A turn of the hands. This time Nia finished the bow. Sol touched two fingertips to the other palm, making the smallest clap they could manage. Nia looked up and smiled.
+
+**P10** “Was that all right?” asked Sol. “That was lovely,” said Nia.
+
+**P11** Sol spread both hands wide to show how much cheering was still tucked away. Nia laughed and returned to the starting place.
+
+**P12** “I’d like to do it again. Could you clap a little louder this time?” asked Nia. “Once you’ve bowed?” asked Sol. “Yes, once I’ve bowed,” said Nia.
+
+**P13** Sol settled back into the seat. The waiting hands stayed on the knees. Nia began the first step.
+
+
+
+===== creative-review-rubric.md =====
+# Rubric review — anchors chốt trước scoring
+
+Ngày 02/12/2026. Bản candidate supplemental theo user task; chưa thay framework hoặc standards chính thức. Baseline còn đủ tám micro-stories, không kỳ vọng full episode/series bible.
+
+## Rubric hiện hành và quan hệ với điểm mới
+
+[Framework v0.2](../../../frameworks/animation-corpus-framework-v0.2.md), [operational definitions](../../../frameworks/criterion-operational-definitions.md) và [evidence standard](../../../frameworks/evidence-classification-standard.md) phân loại claim, không cộng 30 criteria thành điểm. Giữ C01–C30 và UNKNOWN/N/A đúng nghĩa. Chọn criteria phù hợp text; timing/performance/age outcome/capability không suy từ prose.
+
+[Quality rubric Phase 00](../../../phase-00/quality-rubric-proposal.md) là đề xuất 100 điểm, chưa calibrated enforcement: Narrative20, Audience15, Safety10, Originality10, English10, Educational integrity10, Visual/production15, Series continuity10. Vòng cũ không có quality scores đã xác lập để so numerical delta. Trong dossier mới trình bày các legacy dimensions bằng nhận định có locator/UNKNOWN, không tự hồi tố điểm hoặc ngưỡng 80. Educational integrity không yêu cầu một bài học. Nhận định text-safe không thay render safety; thiếu canon không tự có điểm continuity trung bình.
+
+## Supplemental anchors
+
+Scale integer 0–5. 0 = thiếu/hỏng trong scope đủ đọc; 1 = có dấu hiệu nhưng gần như không vận hành; 2 = vận hành một phần, điểm yếu đáng kể; 3 = đáp lời hứa micro-story rõ ràng; 4 = lựa chọn craft nổi bật, có moment riêng; 5 = exceptional trong scope short, nhiều lựa chọn cùng nâng lời hứa mà ít tradeoff đáng kể. Không đòi stakes cao, villain, ba hồi hoặc moral. 1 nằm giữa anchors 0/2; 4 giữa 3/5 với locator cụ thể. 5 là editorial judgment, không audience proof.
+
+|Dimension / code|Weight|0|2|3|5|
+|---|---:|---|---|---|---|
+|Story Architecture & Coherence / A|12|Không lần ra goal/consequence.|Causal gaps hoặc resolution tiện tay.|Goal, cause, turn và ending earned ở độ dài này.|Setup/payoff và lựa chọn kinh tế, rõ, bất ngờ mà vẫn earned.|
+|Entertainment & Curiosity / E|15|Không có trải nghiệm đáng theo trong promise.|Một ý dễ chịu nhưng ít biến đổi/câu hỏi.|Có curiosity/play/emotional pull và payoff rõ.|Nhiều moment có sức hút biên tập riêng, gentle vẫn hợp lệ.|
+|Character Identity & Agency / I|15|Characters chỉ là công cụ, không choice có nghĩa.|Có goal nhưng dễ thay người khác.|Preference và choice làm đổi consequence.|Cách phản ứng cụ thể vừa tạo rắc rối vừa tạo payoff; không cần bible.|
+|Character Voice & Chemistry / V|10|Mọi lời/response hoán đổi không mất gì.|Phân biệt chủ yếu nhờ vai trò trong scene.|Hai cách đáp tác động nhau, một số wording có nét riêng.|Bỏ attribution vẫn có lexical/pragmatic cues, chemistry có response/repair riêng.|
+|Originality & Imagination / O|12|Chỉ là template labels trong packet.|Một prop/gimmick chưa làm đổi xử lý.|Có cách nhìn hoặc triển khai cụ thể ngoài bài học chung.|Premise/treatment/imagery kết hợp thành logic riêng khó thay noun; không legal novelty claim.|
+|Visual Storytelling & Humor / H|10|Nghĩa trọng yếu chỉ được kể, hành động không rõ.|Có action nhưng staging hoặc gag thiếu payoff.|Action/prop truyền cause và candidate gag có setup/reveal.|Sequence tưởng tượng bằng text giàu thay đổi thị giác, có economy/counterpoint; timing thực vẫn UNKNOWN.|
+|Emotional Quality / M|8|Emotion áp đặt, không có trigger/choice.|Cảm xúc chủ yếu do narrator giải thích.|Response và resolution hợp động cơ, có care/pleasure cụ thể.|Hành động/lời cho phép thấy vulnerability/subtext và payoff tinh tế; không bắt sadness.|
+|English Language Quality / L|8|Khó hiểu vì lỗi hoặc referents.|Nhiều câu gượng/mơ hồ.|Idiomatic, rõ, register nhất quán đủ dùng.|Natural, precise, prose/dialogue phục vụ voice mà không over-explain; performance chưa nghe.|
+|Audience Suitability / U|5|Chỉ dùng với evidence phù hợp đã có.|Không chấm text proxy như suitability.|UNKNOWN trong vòng này.|Cần riêng evidence về audience, không điền 3 khi thiếu.|
+|Production Feasibility / P|5|Chỉ dùng với capability evidence phù hợp.|Không chấm ít props như đã feasible.|UNKNOWN trong vòng này.|Cần probe đúng version/scene; source presence chưa đủ.|
+
+Số điểm dùng **8 dimensions A/E/I/V/O/H/M/L**, coverage 90/100 trọng số; U/P để null/UNKNOWN. Weighted subtotal = Σ(weight×score/5), báo x/90, không gọi x/100. Nếu một dimension text còn UNKNOWN, bỏ subtotal so sánh trực tiếp hoặc giải thích coverage; không imputing. Ranking cùng coverage chỉ là exploratory editorial ordering; công khai ties/mixed prefs và không dùng khoảng chênh nhỏ làm scientific effect. Không áp threshold 80 của proposal cũ vào rubric mới.
+
+Một observation có canonical locator, có thể liên quan nhiều dimensions nhưng lý do phải khác: A causal legibility, E interest, I choice đặc thù, V reciprocal expression, O inventive treatment, H visual mechanism, M emotion, L wording. Không coi số dimensions cùng nhận ra là số nguồn độc lập. Reviewers ghi tradeoff và score uncertainty; không tạo total từ gates.
+
+## Gates và phép thử văn bản
+
+- Child Safety: concrete critical risk → HOLD; không có finding → NO_CRITICAL_TEXT_FLAG_IDENTIFIED, không PASS cho trẻ/render.
+- Serious factual error: phân biệt fiction logic với hướng dẫn fact; unresolved consequential issue → HOLD; no claim không phải educational success.
+- Copyright/originality integrity: không copy chain đặc trưng; chưa source/legal search → CLEARANCE UNKNOWN, không tự FAIL familiar premise.
+- Character Swap Test: thay nhân vật giả định, ghi cái gì mất ở choice/reaction; không coi mọi archetype hoặc interchangeable prop là lỗi.
+- Speaker Identification Test: chọn ít câu, bỏ attribution, thử xác định bằng voice hay chỉ situational role. Không đọc lại rồi báo accuracy hoặc blind human test; không percentages từ sample tự chọn.
+- Silent Story Test: bỏ narration/đa số dialogue trên giấy, kê visible actions và meaning mất; không gọi là mute/render experiment.
+
+Hồ sơ tối thiểu: story ID/Pxx, observation trực tiếp, inference/alternative, class, source scope, date, severity (BLOCKING/MAJOR/MINOR/OPPORTUNITY), tradeoff. SUPPORTED là judgment có evidence, HYPOTHESIS là expected improvement; actual child/AV outcomes UNKNOWN. Không ép lời thoại ngắn hoặc comedy vào mọi story.
+
+
+===== pairwise-comparison.md =====
+# So sánh từng cặp và mở mapping sau freeze
+
+Ngày kiểm 02/12/2026; nguồn [raw v2](baseline-stories.md), [review A](review-executions/CR01-CREATIVE.md), [review B](review-executions/CR01-CRAFT.md). Initial outputs đã [freeze](initial-review-freeze.json) trước khi mở lại [inputs/mapping](../inputs.md), [seeds](../shared-drafts.json), [protocol](../protocol.md) và [revision log](../revision-log.json) cho integration. Coordinator đã có exposure lịch sử, không gọi là blinded. Nhận định chất lượng dưới đây **SUPPORTED trong text**; diễn xuất và phản ứng trẻ UNKNOWN. Không sửa raw preferences/scores.
+
+## Bốn cặp
+
+|Cặp / mapping lịch sử|Khác biệt thật; clarity, agency, structure và entertainment|Kết luận integration và tradeoff|
+|---|---|---|
+|S01 control / S06 variant — Hat|Không chỉ wording: S01/P03–P05 dùng chuỗi tư thế, Bram đề nghị trượt mũ P06; S06/P03 tạo xung đột giữ góc cong, Nori tự nhấc giữa vành P06, tay đi vào portrait P07–P09. S01 mạnh ở dry joke về cằm và eye-line; S06 nối preference–choice–payoff rõ hơn, có metaphor khó hơn ở P07 và deformation chưa chứng minh.|**Version B preferred: S06**, theo cả A và B về cơ chế choice/payoff, không phải superiority của mọi character-first method. Giữ S01 làm comparator pose comedy. Có thể thử lấy tinh thần dry observation của Bram vào S06, không chép toàn chuỗi gag làm truyện dài hơn. Naturalness khi diễn chưa biết.|
+|S02 control / S05 variant — After You|Action v2 giống từng byte trong các paragraph action; dialogue khác. S02/P02 thiết lập đúng “After you” cho P12; S05 dùng “You first” nên callback theo ý. S02/P08 khách sáo theo tình huống; S05 nói thẳng desire và turn. Goal/resolution/agency hành động không đổi; speech acts/voice và liên kết ngôn ngữ có đổi, nên không thể gọi khác biệt chỉ là độ dài câu.|**Mixed preference**. A Mixed; B nêu ưu thế S02 về callback/voice và S05 về direct negotiation. Integration nghiêng S02 nếu mục tiêu comedy của excessive courtesy; S05 nếu cần trực tiếp về lượt. Có thể thử một lexical callback trong S05, nhưng giữ hai bản riêng. Không đủ evidence S05 tự nhiên hơn nói chung.|
+|S03 variant / S08 control — Cheer|Cùng action v2; S03/P04 “Too soon?” cụ thể về thời điểm, P06/P12 có echo; S08/P04 “Did I get it wrong?” rộng hơn, P06 nói rõ muốn bạn ở lại. Cả hai cho Nia chủ động làm lại; S08/P12 đã sửa từ permission sang lựa chọn trong v2. Đây là khác pragmatic framing, không khác plot. S03 cô đọng; S08 rõ reassurance nhưng dễ mang giọng kiểm tra đúng/sai.|**Version A preferred: S03**, nhẹ, vì exchange có nhịp chơi và specificity. B cho equal totals nhưng không phủ nhận tradeoff này; không dùng điểm bằng nhau làm equivalence. Giữ warmth của S08 khi scene cần, không biến mọi câu thành “Ready?”. Chưa read-aloud nên spoken advantage là judgment text.|
+|S04 variant / S07 control — Cloud|S04/P03 nói motive trước P05; P04 tạo chấm rồi P08 thành chim. S07/P02 dùng hàng bút, P03 thú nhận sớm nhưng ngắn; P04 cùng mang tranh là chuyển hoạt động, P05 Milo phát hiện mặt sau. S07/P08 có imagery cloud/boat; P09 đóng lại lần nữa. Goal/cast chung nhưng plot, agency distribution, dialogue và resolution texture đều khác.|**Mixed preference**. A ưu tiên S04 integration/emotion; B chấm S07 cao hơn vì orderly Tess/imaginative Milo và wording P08. Integration giữ S04 cho dot→bird emotional payoff, S07 cho voice/balanced transition. Không đủ căn cứ một winner toàn diện. Không ghép dot/bird và cloud/boat cùng một ending chỉ để giữ mọi điểm hay.|
+
+## D01–D04: hypotheses bên ngoài, không đáp án
+
+- **D01 SUPPORTED có giới hạn:** S06 mạnh ở local agency; S01 vẫn có visual comedy và dry voice riêng. Góc mũ là preference cụ thể, chưa đủ character bible/series identity. P07 “letting me in” có literal lẫn relational meaning; chưa chứng minh abstract quá mức với trẻ. P08 là prose stage description hợp lệ, chỉ cần chuyển thể rõ tay/portrait.
+- **D02 PARTLY SUPPORTED như nhận định, không evidence-class mới:** S04 có emotional integration tốt; kết luận “S04 tốt hơn S07” còn tranh luận. S04/P03 giảm khoảng khám phá ở P05. S07 có choice chia đều hơn. S04/P07–P08 thiếu động tác lấy bút ra, **production continuity gap**, không proven contradiction. Tess không vẽ tiếp, nên consent violation **REJECTED trên text hiện có**; không ép thêm màn xin phép.
+- **D03 không xác nhận ưu thế chung S05:** cả hai English idiomatic; lời ngắn có thể mất courtesy callback. Hộp cần source of light và sightline cụ thể. Mở nắp rồi vẫn xem qua lỗ có thể phục vụ bố cục cảnh, nhưng baseline chưa nói; đó là option thiết kế, không fact đã được viết. Không kết án sai vật lý, cũng không âm thầm thêm world rule để tuyên bố solved.
+- **D04 SUPPORTED hẹp:** S03 có echo cụ thể hơn S08. “A turn of the hands” chưa đủ choreography; fingertip clap là candidate contrast, không laughter đã đo. Educational vignette là cách đọc có thể xảy ra, không bản chất đã xác định: bỏ lesson vẫn còn interruption, tiny clap và encore. Không cần kéo dài 4–6 phút hoặc thêm conflict để hợp chuẩn.
+
+## Experimental verdict
+
+**INCONCLUSIVE về efficacy/causal superiority của phương pháp.** B1/D1 được phép đổi choices/consequences nên nhiều yếu tố cùng đổi; pair preference không cô lập treatment. B2/D2 bảo toàn action trong v2, nhưng B2/P03/P11 và D2/P05 lệch common seeds sau clarity repair. S08/P12 đổi sắc thái permission. Những sửa ấy có log, không xóa dữ liệu và không làm mọi editorial comparison INVALID; chúng chặn mô tả “chỉ thay dialogue đúng original seed, không deviation”.
+
+Một author, cùng context, effort từng bản không đo, hai initial AI reviewers cùng họ model dự kiến, số premise nhỏ, không human/read-aloud/child results. Các nhận định local về action/meaning là SUPPORTED; không gọi việc reviewer thích S06 là EXP004 human đã pass. Không chọn best pair rồi suy cả lab improved. Nhánh English cần kiểm retell/referent và read-aloud thật nếu muốn claim speakability, không chỉ vote preference.
+
+
+===== narrative-diversity-and-root-causes.md =====
+# Diversity và truy nguyên nguyên nhân
+
+Ngày 02/12/2026; coordinator synthesis sau initial freeze. [Fingerprints](narrative-fingerprints.json) ghi **14 trường × 8 variants**, cộng bốn family summaries, locator và uncertainty. Coding này không phải independent detector. Nguồn raw v2, [briefs](../inputs.md), [protocol](../protocol.md), [proposal v2](../../../phase-01.1/phase-01.2-execution-proposal-v2.md), [K01–K10](../../../../knowledge/candidate-insights.md), [P01–P08](../../../../patterns/creative-pattern-catalog.md), [FM01–FM11](../../../../patterns/narrative-failure-mode-catalog.md). Mọi kết luận batch chỉ áp **bốn premises**, không tám independent ideas.
+
+## Fingerprint so sánh bốn cơ chế
+
+|Family|Goal / conflict source|Escalation / choice / consequence|Resolution / humor / emotion / ending|
+|---|---|---|---|
+|Hat|Portrait chứa mắt và favorite hat; geometry vs familiar form.|Thay viewpoint hoặc giữ corner gây pose mismatch; S01 Bram chỉnh, S06 Nori chọn hand pose.|Bố cục portrait; occlusion/misunderstanding; được nhìn thấy theo ý mình; smile hoặc hand-image callback.|
+|After You|Cùng muốn xem; courtesy symmetry và lỗ duy nhất.|Nhường→mirror steps→cùng che lỗ; chọn viewer/lid-holder; cả hai thấy.|Chia role và callback; politeness farce; shared delight; tiếp tục ra cửa.|
+|Cheer|Xem/diễn dance; enthusiasm lệch timing/intensity.|Clap interrupts→possible departure→ask stay/wait→tiny clap→invite bigger.|Renegotiated response; contrast đôi tay; trust/play; encore mở.|
+|Cloud|Một người muốn dừng, một muốn cùng thêm; activity ending khác relation ending.|Thêm mây trì hoãn→nói motive/boundary→nhìn back→tomorrow.|Chuyển hoạt động/thời gian; anthropomorphic imagery; continuity of company; tomorrow mở.|
+
+**SUPPORTED:** cùng relational repair envelope “hai người bạn–việc nhỏ–lệch mong muốn–đáp thuận–kết nhẹ”. **REJECTED ở scope batch:** chỉ thay props mà causal structure y hệt; bốn mechanisms ở bảng khác nhau. **UNKNOWN:** lab “luôn” lịch sự/luôn SEL/không thể phiêu lưu. Chưa có samples ngoài envelope để kiểm.
+
+- **Deliberate control:** inputs/protocol quy định shared cast/premise trong mỗi pair; B2/D2 action identical, B1/D1 relationship goals được brief trước. Không trừ creative diversity vì variants giống đúng control.
+- **Genre consistency:** kindness, low stakes, gentle endings phù hợp direction. Không có yêu cầu unhappy ending hoặc villain để tăng range.
+- **Repeated weakness:** wording hỗ trợ khá thay thế được ở S02/S05/P04 và S03/S08/P08; outside lexical control vẫn chọn reconciliation as ending ở Hat/Cloud. Đây là nguy cơ homogenization nếu dùng làm studio default, không kết luận systemic failure.
+- **Surprise có thật trong text:** hand forever (S06/P09), doorway freeze (S02/S05/P13), cloud boat (S07/P08). Không thể kết luận “không bất ngờ” chỉ vì endings yên.
+- **Personality-caused error còn ít:** courtesy gây stuck, Milo trì hoãn có consequence nhỏ; không ai quá tự tin thử kế sai theo trait mạnh. Điều này phù hợp brief, là trục chưa kiểm, không bắt tất cả nhân vật phải phạm lỗi.
+- **Educational pull:** texts có thể dùng cho SEL nhưng không có closing moral lecture. K06/P06 nói lesson không bắt buộc; không evidence mọi output bị kéo về education.
+
+## Root cause hypotheses — không nhảy từ symptom sang hệ thống
+
+|ID / level|Evidence và interpretation|Alternative / confidence|Cách kiểm làm thay đổi kết luận|
+|---|---|---|---|
+|RC01 / L1 local|S04/P03 nêu motive, P05 lại giải thích; giảm discovery space. SUPPORTED redundancy opportunity.|Prose đọc cần explicit motive, khác animation. Confidence vừa; không causal defect.|Cùng story, giữ P05 và action; so chỉ P03 explicit/observable cue, reader retell + cảm nhận reveal. Nếu loss motive lớn hơn benefit, giữ original.|
+|RC02 / L1 local|S05/P02 không exact “After you” nhưng P12 dùng; lexical callback yếu hơn S02.|Semantic callback đủ, audience biết idiom có thể không cần echo. Confidence vừa.|Matched wording only, xem nhận xét callback và clarity; không đánh đồng familiar phrase với humor outcome.|
+|RC03 / L2 repeated|S02/S05/P04 và S08/P08/P10 supportive, role-swappable. Risk generic response khi mở rộng cast. SUPPORTED trong các passages.|Symmetry/calm reassurance là intentional comedy/tenderness, không defect ở mọi scene. Confidence vừa.|Hai fresh premises có character voice cue xuất phát tactic vs good neutral control; không catchphrase quota. Giữ clarity và xem quote có cue vượt scene-role.|
+|RC04 / L3 methodology|B1/D1 inputs có preference/relationship; B2/D2 khóa interpersonal actions. Proposal ưu tiên EXP004/002 trước diversity. Narrow design giải thích narrow range. VERIFIED constraint; causal contribution SUPPORTED, extent unknown.|Author có thể tự chọn cùng register dù brief rộng hơn. Không có prompt ablation. Confidence cao về scope, thấp về diagnosis author/model.|Round 02 range batch kiểm khả năng tạo engine khác khi brief khác; causal writing-method claim cần matched pairs riêng, không so sáu genres.|
+|RC05 / L3 methodology|Protocol nói ưu tiên clarity, reciprocal agency, safety; không ghi một explicit entertainment promise cho từng draft. Có thể attention lệch repair. HYPOTHESIS.|Inputs B2 đã có joke; B1 có viewpoint; author có thể ưu tiên entertainment bằng judgment không ghi lại. Confidence thấp–vừa.|Ghi desired experience trước viết; so control cũng được viết tốt với một prompt addition đơn lẻ, matched effort; không dạy cả batch cùng formula.|
+|RC06 / L4 systemic candidate|Legacy rubric có narrative/safety/educational dimensions, không explicit entertainment row; supplemental nhiều dimensions cùng hưởng từ một choice/payoff. HYPOTHESIS về scoring incentive.|Legacy chưa enforced, vòng cũ không scored; không evidence rubric gây prose này. K09/FM06 đã chống lặp. Confidence thấp.|Calibrate reviewers trên gentle, farce, world và negative fixtures. So profile judgments trước totals; nếu score cao chỉ do coherence, đổi anchors sau approval, không sửa historical scores.|
+|RC07 / L3–L4 unproven|Little-prop/safe pairs có thể xuất phát production simplification. Brief inventory nhỏ VERIFIED; causal suppression of imagination UNKNOWN.|Round text chủ ý bounded; rig limits chưa là authoring constraint measured. S06 vẫn đòi fingers/hat flex. Confidence thấp.|Allow one stated unsupported action trong text candidate, ghi demand riêng; xem imagination change có giá trị và overhead gì trước renderer work.|
+|RC08 / L4 model/context UNKNOWN|Một author, cùng context, một batch; không có raw context intervention logs hoặc model-comparison data.|Brief selection/carryover/reviewer preference đủ giải thích mà không viện model failure.|Nếu repeated failure ngoài controls xuất hiện, mới thử fresh context/author với same briefs. Không đổi model, agents, skill stack bây giờ.|
+
+Không kết luận safety gây boring. Concrete safety gate giữ nguyên; giảm nguy hiểm không đồng nghĩa cấm exaggeration, selfish tactic, wordplay hoặc playful wrong turn. Không có evidence cần architecture overhaul, knowledge rewrite hoặc thêm council runtime. Tách **khoảng sáng tác chưa thử** khỏi **lỗi đã thấy**.
+
+
+===== improvement-plan.md =====
+# Weakness register và kế hoạch cải thiện có giới hạn
+
+Ngày kiểm 02/12/2026; source và scope [baseline](baseline-stories.md), [hai initial reviews](initial-review-freeze.json), [root causes](narrative-diversity-and-root-causes.md). **Không sửa frozen stories, patterns, standards hoặc agents.** W là finding; remedy là HYPOTHESIS chưa tested. Opportunity không phải blocking defect. Human acceptance vẫn pending.
+
+## Weakness register
+
+|ID / severity / level|Evidence và vấn đề|Disposition, owner và acceptance đề xuất|
+|---|---|---|
+|W01 OPPORTUNITY L1|S04/P03–P05 motive được kể rồi xác nhận, ít emotional discovery.|Author thử observable cue ở P03 nếu được giao rewrite; reader vẫn hiểu motive qua P05. Giữ original nếu clarity giảm.|
+|W02 OPPORTUNITY L1|S05/P02/P12 semantic callback thiếu exact wording của S02.|Thử lexical setup một câu; reader nhận callback mà không đổi plot. Không bắt mọi gag dùng exact repetition.|
+|W03 OPPORTUNITY L2|S02/S05/P04, S08/P08/P10: responses dùng chung, voice dựa vai cảnh.|Ở premise mới, thử một reaction gắn preference/tactic; không áp quota distinct speech hoặc ép đối xứng farce thành hai extreme traits.|
+|W04 MINOR L1|S06/P09 *free hand* sau lowered arm; S04/P07–P08 cất/dùng bút.|Clarity edit/staging handoff ngắn, giữ joke/emotion. Không nghiêm trọng hóa thành plot impossible.|
+|W05 PRE-PRODUCTION HOLD ONLY|S02/S05/P05–P09 nguồn sáng/view path; S03/S08/P01/P09 gesture; S06/P03/P06 hat flex/fingertips.|Production owner tương lai phải minh họa decisive states/probe trước production GO. Không chặn text critique và không sửa upstream hiện tại.|
+|W06 OPPORTUNITY L1|S07/P07–P09 đóng cảnh ba beat gần nhau.|Thử kết ở P08; nếu mất narrator continuity cần thiết thì giữ. Không ép bittersweet/twist.|
+|W07 RANGE GAP, không defect L3|Bốn premises chung interpersonal gentle repair; brief/protocol góp phần.|Round 02 proposal mở trục goal/conflict/resolution. Không tính tám variants là tám ideas. Success chỉ descriptive range trước khi kiểm causal method.|
+|W08 METHOD LIMIT L3|Action v2 giữ trong pairs nhưng lệch ba seed blocks; S08/P12 pragmatic shift.|Ghi deviation chính xác, giữ history. Không report pure original-protocol EXP002 hoặc equal effort measured.|
+|W09 RUBRIC RISK L4 HYPOTHESIS|A chấm I5/H5; nhiều điểm cùng nhận payoff S06, B thấp hơn và thích S07 hơn.|Giữ raw scores, dùng profiles/disagreement; calibrate anchors trước enforcement. Không average thành “ground truth”.|
+
+Không có BLOCKING text safety/factual finding được hai reviewers xác định. Clearance/child fit UNKNOWN là giới hạn; không gọi PASS hoặc thêm fake risk để justify rewrite.
+
+## Story-specific preserve/change plans
+
+|Story/version|Giữ|Thay có mục tiêu khi được giao / không thay|
+|---|---|---|
+|S01|Dry chin joke, geometry, smiling brim, Bram observing.|Nếu cần Nori agency thử Nori đề xuất slide một câu; mất observer-led charm nên không mặc định. Không nhập hand portrait S06.|
+|S06|Corner refusal→self-found pose→painted hand; Bram accommodates.|W04 clarity; thử P07 literal/poetic alternative chỉ nếu reader thấy nghĩa mơ hồ. Không thêm gag S01 vào cho dài.|
+|S02|Trịnh trọng nhường→kẹt→role exchange→door callback.|Staging note cho light/view, handoff lid/box; text có thể giữ. Không rút thoại theo word quota.|
+|S05|Direct desire/turn, mirrored action.|W02 exact callback thử có tradeoff. Không force thêm backstory để bù voice score.|
+|S03|“Too soon?”, hand rhythm, negotiated bigger encore.|Cụ thể hand-turn trong adaptation; giữ short ending. Không kéo thành full episode.|
+|S08|Explicit want Sol stays; Nia chooses repeat.|Đổi một correctness check thành timing check W03; có thể mất vulnerability. Không xóa hết politeness.|
+|S04|Boundary, tomorrow/back, hesitation dot→bird, shared carry.|W01 motive allocation và W04 pencil retrieval; không gọi Tess consent violation hoặc thêm permission dialogue.|
+|S07|Neat pencils, Milo discovers back, cloud/boat voice.|W06 ending trim thử; không thêm dot-bird song song hoặc literalize boat.|
+
+## Phương pháp candidate — vấn đề, example và phép kiểm
+
+Các methods dưới là options theo promise, không eight mandatory steps mọi truyện. Evidence của symptom **SUPPORTED**; hiệu quả method **HYPOTHESIS**. Positive/counterexamples English dưới là hư cấu mới, không corpus.
+
+|Method / problem & evidence|Proposed method / positive example|Counterexample / scope / risk / validation|
+|---|---|---|
+|M01 Preference creates choice — S06/P03/P06 cho causal preference, S01 Bram solution|Chọn một preference có alternative khả dĩ trong action sẵn. “Pip keeps the crooked flag and changes the march to fit it.”|“Pip is unique and curious” nhưng act không đổi. Hợp character-led, không bắt abstract moral dilemma. Risk overengineered flaw. Matched premise chỉ thay instruction focus, kiểm choice/consequence độc lập.|
+|M02 Reaction contrast — S01/P04 hơn generic approvals S08/P08|Đối chiếu cách nhìn tình huống, không chỉ catchphrase. “One counts the empty chairs; the other saves a seat for a hat.”|Mọi câu thêm “Wowza!” không đổi response. Hợp duo chemistry; symmetry comedy có thể cần giống. Kiểm speaker cues và effect lên gag, không accuracy giả.|
+|M03 Gag transforms state — S02/P03→P13; S06/P05→P09|Viết setup, expectation và một consequence đổi cách thấy. “The portrait holds the pose after its sitter has gone.”|Ba lần trượt giống nhau rồi narrator bảo funny. Hợp visual comedy; risk bắt rule-of-three/punchline vào tender scene. Reader chỉ ra expected/changed image trước score.|
+|M04 Reveal by action — S04/P03/P05; S07/P02|Dời một motive sang cue quan sát được nếu later meaning đủ rõ. “He redraws the last cloud each time she reaches for the box.”|Mọi nội tâm bị cấm, trẻ/người đọc không biết goal. Hợp subtext; risk ambiguity. Same-story matched allocation, giữ semantic facts, retell trước preference.|
+|M05 Prop state handoff — S04/P07–P08 và box light demands|Ghi state before/after nơi decisive: “Pencil in box → taken out → two wings → returned.”|Viết spec mọi joint/frame trong micro-story làm prose nặng. Hợp action dùng prop; risk technicalizing creativity. Production reader chỉ ra contact/state có đủ cho storyboard, không runtime feasibility giả.|
+|M06 World constrains choice — neutral rooms vs material hat|Một rule cho phép/chặn tactic được show trước resolution. “A shaded panel curls, changing the route.”|Rule mới xuất hiện ở cuối để cứu nhân vật. Hợp world adventure, không bắt mọi relational tale có material trick. Risk render cost/factual confusion. Round02 C descriptive; technical probe riêng sau.|
+|M07 Vary causal problem — fingerprints bốn premises|Đổi source of conflict, choice, consequence hoặc ending experience ngoài noun. “An investigator follows marks; a performer misjudges applause.”|Thay mất mũ bằng mất cốc, cùng helper giải. Hợp range exploration; risk novelty quotas. So causal fingerprints và concrete moments, không dùng similarity percentage giả.|
+|M08 Keep useful English — S03 echoes vs S08 explicit reassurance|Read utterance theo intention/relationship và medium; giữ rich vocabulary khi context đủ. “After the bow?” / “After the bow.”|Rút mọi câu thành hai từ; hoặc chuyển mọi intention sang narrator. Hợp spoken adaptation; risk clipping voice. Adult English read-aloud và meaning retell khi có người thật; AI text không thay thế.|
+
+## Lab changes: áp dụng dossier và proposals, không đổi toàn hệ thống
+
+**Áp dụng ngay trong báo cáo này:** phân biệt text judgment/AV outcome; thêm entertainment promise và preferred moment vào review; công khai four-premise denominator; freeze trước mapping; lưu cả dissent; U/P null; dùng version-bound findings. Đây là ghi chép review trong scope, không production standard mới.
+
+**Đề xuất thử ở Round 02:** một brief nêu trải nghiệm muốn tạo, choices/cause tùy genre; loaded context ngắn với counterexample đi cùng pattern; method nào được dùng thì ghi lý do. Không nạp toàn catalog như checklist. Quality anchors tách identity khỏi agency, visual readability khỏi humor nếu calibration cho thấy cùng payoff bị tính hai lần. Chưa tự đổi trọng số đã freeze.
+
+**Chưa có evidence để đổi:** agents/skills/runtime, knowledge architecture, model mặc định, production standards, thêm character database hoặc full bibles. K01/K02/P01/P02 là hypotheses, không đã proven formula; K09/FM06/FM11 đã chứa diversity và anti-twist caution. Không thêm một duplicate rule nếu dùng bản hiện có đủ. Framework evidence/scoping giữ nguyên.
+
+Mỗi proposed change cần test làm bác bỏ được: nếu increased individuality phá symmetry/comprehension, giữ control; nếu reduced exposition làm mất motive, khôi phục câu; nếu broader range chỉ đổi noun hoặc tăng asset load mà không tăng interest, revise brief. Không review lặp đến khi hết dissent.
+
+
+===== targeted-revision-examples.md =====
+# Minh họa sửa ngắn — chưa áp dụng
+
+Ngày 02/12/2026. Original từ [baseline](baseline-stories.md) với locator; revision là **ORIGINAL_FICTIONAL_EXAMPLE / HYPOTHESIS**, không v3, không thí nghiệm đã chạy. Lợi ích/downside là dự báo editorial. Không ghép tất cả vào một truyện; giữ cả original để review. Chỉ W04 là clarity nhỏ, các mục còn lại là alternatives phụ thuộc mục tiêu.
+
+## E01 — S04/P03: giữ chỗ cho emotional reveal
+
+**Original:** “Tess wanted to put the pencils away. Milo wanted another few minutes of drawing together. Each time Tess reached for the pencil, Milo found a small blank space that needed something.”
+
+**Problem:** P03 nói motive trước exchange P05, giảm phần khám phá; prose clarity vẫn là lý do hợp lệ để giữ.
+
+**Proposed:** “Tess brought the pencil box closer. Milo found a blank patch beside the sun. When Tess reached for the pencil, he started one very small cloud.”
+
+**Expected:** motive biểu lộ qua trì hoãn, P05 còn việc để làm; cụ thể action để dựng. **Downside:** có thể giống perfectionism hoặc né boundary; giữ P04–P06 để biết ý định và quyền dừng. Đổi action nên không đưa vào dialogue-only test.
+
+## E02 — S05/P02: chuẩn bị lexical callback
+
+**Original:** “You can look first,” said Lio. “You first,” said Peb.
+
+**Proposed:** “You can look first,” said Lio. “After you,” said Peb.
+
+**Problem/expected:** P12 dùng “After you!”; lặp đúng phrase cho foot freeze có điểm nhớ ngôn ngữ. **Downside:** semantic callback original vốn đủ; bớt symmetry và làm S05 gần S02. Đây là optional one-line method test, không proof funnier.
+
+## E03 — S08/P04: phản ứng cụ thể hơn
+
+**Original:** “Did I get it wrong?” asked Sol. “I hadn’t got to the end yet,” said Nia.
+
+**Proposed:** “Was that too soon?” asked Sol. “I still had my bow to do,” said Nia.
+
+**Problem/expected:** đưa attention vào timing thay đánh giá đúng/sai chung, giữ ngữ điệu có thể nhẹ. **Downside:** gần S03, mất insecurity nếu author muốn giữ vulnerability của Sol. Không phải grammar repair hoặc instruction mọi child phải nói ngắn.
+
+## E04 — S06/P09: real hand và drawn hand
+
+**Original:** “Do I have to keep my hand there forever?” Nori asked. Bram pointed at the drawing. “Only that one.” Nori waved the free hand. The little hand on the page kept the hat politely open.
+
+**Proposed:** “Do I have to keep my hand there forever?” Nori asked. Bram pointed at the drawing. “Only that one.” Nori waved. The little hand on the page kept the hat politely open.
+
+**Problem/expected:** P08 arm đã lowered, bỏ *free* tránh lựa chọn tay không rõ mà giữ payoff. **Downside:** ít cue choreography; adaptation phải chọn tay nào nếu cần. Không thêm hat animation vào drawing.
+
+## E05 — S04/P08: prop logic
+
+**Original:** “Milo gave it two tiny wings, then closed the pencil box.”
+
+**Proposed:** “Milo took the blue pencil out again, gave the dot two tiny wings, and put the pencil back. Then he closed the box.”
+
+**Problem/expected:** sau P07 pencil in box, retrieval và return rõ; không phải khẳng định original impossible. **Downside:** prose nhiều thao tác, accent repeated finish; ở storyboard có thể chỉ ghi continuity note thay câu kể. Tess không bị yêu cầu vẽ tiếp trong cả hai.
+
+## E06 — S01/P04: tăng reaction cụ thể bằng hình
+
+**Original:** “Have you started?” asked Nori. “I’m still finding where your chin ends.”
+
+**Proposed:** “Have you started?” asked Nori. Bram held the pencil beside Nori’s tilted chin, then tilted it farther. “I’m still finding where your chin ends.”
+
+**Problem/expected:** original đã có dry voice; option này cho Bram reaction đo đạc hơi quá kỹ, giúp line có action partner. **Downside:** giải thích joke bằng hình quá mức, thêm contact/eye-line demand và có thể làm Bram fussier ngoài brief. Chỉ dùng nếu performance cần setup, không defect bắt buộc sửa.
+
+## E07 — S07/P08–P09: thử ending trên image
+
+**Original:** “That’s tomorrow’s boat, practising being a cloud.” Tess followed Milo’s finger and smiled. [P09] They left the picture on the shelf. There was nothing more to add today. The empty back was waiting, and Milo already knew which pencil to ask for first.
+
+**Proposed ending:** “That’s tomorrow’s boat, practising being a cloud.” Tess followed Milo’s finger and smiled.
+
+**Problem/expected:** P07 đã shelf/box, P08 có future image; kết ở đó tránh narrator closure lần nữa và giữ riêng voice. **Downside:** mất tangible next-day pencil anticipation và departure; không phải mọi câu cuối giải thích đều xấu. Không bắt dramatic ending.
+
+## E08 — S06/P07: metaphor hoặc clarity
+
+**Original:** “It can. You look as if you’re letting me in.”
+
+**Alternative:** “It can. Now there’s room for you, your hat—and your hand.”
+
+**Problem/expected:** original nối relation bằng metaphor; alternative chơi với canvas room, dễ gắn visible composition. **Downside:** giảm emotional depth, lời dài và có thể adult author wit; chỉ thử nếu retell cho thấy literal/relational ambiguity thật. Không tuyên bố version mới tốt hơn mặc định.
+
+
+===== round-02-experiment-proposal.md =====
+# AI Text Round 02 — Creative Range & Entertainment
+
+**PROPOSAL ONLY, 02/12/2026. Không triển khai trong task này.** Sáu briefs là một vòng khám phá range, không sáu treatment dùng để suy một causal effect. Target 5–7 đã hiểu English sinh hoạt là brief người dùng; suitability HYPOTHESIS, không có child participants. Prose sáng tác English; research/feedback Vietnamese hoặc English theo người đọc.
+
+Giữ current-round freezes, definitions và baseline rubric. Supplemental rubric mới chỉ thử song song, không replacing official framework hoặc đổi production standards. Không dùng điểm x/90 của reviewer hiện tại làm validated acceptance threshold.
+
+## Thiết kế, controls và budget đề xuất
+
+Mỗi brief tạo **một** micro-story 200–350 từ, 1–2 nhân vật, một khu vực chính, tối đa ba props quan trọng (nhóm lặp như ba spools tính một prop family nhưng phải đếm actual instances trong demands). Không hạn chế mọi cảnh phải static, mọi nhân vật phải polite hay mọi ending phải happy. Không bắt moral, twist hoặc lesson. Không ép cả sáu về friendship negotiation. Những giới hạn scene/cast là kiểm soát phạm vi, không proof production cost.
+
+Creative variable của từng brief là **trục khám phá**, không treatment được cô lập trong giữa-các-genre comparison. Writer có quyền giải pháp khác nhau; ghi local intent trước viết, không được rewrite cả batch thành winners sau khi thấy điểm rồi xóa bản cũ. Một pass authoring, một revision có lý do; ghi active minutes thực tế từng variant và source context được load. Không tăng budget để theo đuổi score.
+
+Budget mới đề xuất, chờ user chốt khi giao execution: 6 giờ authoring (≤60 phút/brief), 2 giờ review thứ nhất, 2 giờ review thứ hai, 2 giờ integration/revision; tổng **≤12 active person-hours**, elapsed/waiting tách riêng. Không mua/cài/generate media, không có cash budget tự cấp. Nếu reviewer AI thay human phải ghi riêng mode/usage và giới hạn runtime; không coi 12h là phí dịch vụ. Stop từng brief khi hết cap hoặc unresolved critical finding, vẫn giữ output chưa đạt. Nếu có kỹ thuật chưa supported, ghi demands và giữ text stage; không sửa renderer để làm brief pass.
+
+## Sáu briefs sáng tác
+
+Mỗi hàng bên dưới có English creative promise và prompt; objectives/constraints/evaluation là research notes. Tất cả giữ common variables kể trên, cùng source context budget và rubric; không bắt shared cast/world vì đang kiểm range. Success là dấu hiệu text để người đọc giải thích được, không measured laughter.
+
+### A — Pure Visual Comedy
+
+**Creative promise / brief:** “A very neat character tries to sit on a large paper cushion without spoiling its perfect crease. Each careful adjustment makes a different part puff up. Build the fun through posture, shape and a final visual reversal. No spoken lesson is required.”
+
+- Objective / variable: xem visual expectation–change–payoff có tự mang entertainment khi không đặt relational lesson; trục visual gag.
+- Character: một người có thói quen chỉnh quá kỹ thể hiện bằng hành động; không thêm helper chỉ để nói solution.
+- Narrative: 2–3 biến đổi có quan hệ, không rule-of-three bắt buộc; payoff phải liên quan lần thử trước, không thêm đạo cụ cứu giải pháp phút cuối.
+- Production: một cushion, một character; deformation là **unknown demand**, được dùng như text hypothesis, không phải renderer guarantee. Không dangerous fall hoặc cơ thể bị nghiền.
+- Success: reader chỉ được setup, sự đổi kỳ vọng và final image; vẫn còn lý do đọc khi bỏ lesson. Failure: ba lần giống nhau chỉ đổi wording hoặc giải bằng narrator lecture.
+- Evaluation / budget: silent-text inventory và critique gag trước preference; ≤1h viết, hai lượt review ≤20 phút/người trong pooled budget. Không suy actual timing từ action list.
+
+### B — Character-driven Chaos
+
+**Creative promise / brief:** “A self-appointed parade leader cannot bear to be second, even in a parade of empty paper spools. Every shortcut lets the spools roll ahead again. Let the character's own choices create the trouble and a playful ending.”
+
+- Objective / variable: lỗi hoặc quyết định quá tự tin làm phát sinh consequence thú vị; trục disposition→choice→consequence.
+- Character: một want và một habitual tactic có cost; không gắn label rồi cho mọi hành động hợp lý hoàn hảo. Không yêu cầu nhân vật bị phạt vì cá tính.
+- Narrative: mỗi shortcut đổi tình thế; final choice không cần moral conversion hoặc người bạn giảng đạo.
+- Production: flat contained space, lightweight props, không traffic/heights; rolling/contact cần kiểm sau. Không suy spools tự chạy nếu chưa thấy cause được thiết lập.
+- Success: swap protagonist sang người không cần dẫn đầu làm mất một choice quan trọng; reader giải thích cause từ text. Failure: các tai nạn ngẫu nhiên hoặc thắng do helper/new rule.
+- Evaluation / budget: causal/swap audit, paired reader notes về entertainment và agency; ≤1h author, ≤20 phút/reviewer.
+
+### C — World-based Adventure
+
+**Creative promise / brief:** “A traveller crosses a courtyard where paper floor panels curl upward in shade and lie flat in light. One passing cloud changes the route. Show the rule before it helps or hinders; let the traveller use what is there.”
+
+- Objective / variable: môi trường tạo choice, không chỉ backdrop; trục một world rule gây ràng buộc.
+- Character: preference thể hiện trong cách chọn đường; không bắt hai bạn negotiation.
+- Narrative: một rule kỳ ảo rõ, tối đa một complication; không nói đây là tính chất giấy thật. Quy tắc không thay khi cần happy ending.
+- Production: low level courtyard, không vực/nguy hiểm; panel deformation/light-state là UNKNOWN capability. Rule có thể review bằng text trước, không render ở round text.
+- Success: đổi courtyard thành phông thường làm mất causal route; reader chỉ được rule trước payoff. Failure: rule mới ở ending, hoặc narrator phải đọc nhiều quy định để hiểu.
+- Evaluation / budget: world/cause inventory và alternate interpretation; ≤1h author, ≤20 phút/reviewer.
+
+### D — Discovery & Curiosity
+
+**Creative promise / brief:** “A curious character notices an upside-down doorway in a shallow puddle. Explore what changes as the character moves. Let the discovery lead to an unexpected way to play, rather than a speech explaining the answer.”
+
+- Objective / variable: curiosity thúc đẩy action và pleasure; trục observation→test→new play. Không bắt fact curriculum.
+- Character: cụ thể hóa cách kiểm tra điều lạ, không chỉ nói “curious”; có thể một nhân vật, optional second không thành teacher mặc định.
+- Narrative: phản chiếu/appearance phải nhất quán; nếu thêm fantasy nêu trong setup, không lẫn giải thích vật lý thật. Không buộc twist thứ hai sau finding.
+- Production: shallow symbolic puddle, không body immersion/unsafe imitation; reflection/viewpoint là demands, không coi material renderer đã hỗ trợ.
+- Success: có điều muốn biết và một lựa chọn mới sau discovery; còn play khi bỏ explanation. Failure: danh sách facts hoặc finding không làm đổi trải nghiệm.
+- Evaluation / budget: curiosity and factual-framing review; nếu nêu scientific fact phải kiểm nguồn phù hợp trước output, không claim learning; ≤1h author, ≤20 phút/reviewer.
+
+### E — Mini Mystery
+
+**Creative promise / brief:** “A neat trail of tiny crescent marks crosses a tabletop. A small investigator wants to know what made them. Make the answer available through two visible clues; do not introduce a new culprit in the final line.”
+
+- Objective / variable: inquiry có evidence/payoff công bằng; trục clue→inference. Tránh mặc định lost-object rescue của nhiều template.
+- Character: một cách quan sát/giả thuyết ban đầu có nét riêng; có thể sai vì assumption, không cần shame hoặc nhân vật cố lừa trẻ.
+- Narrative: hai relevant clues, tối đa một plausible misreading; writer xác định answer trước, nhưng reader nhận raw story không answer sheet. Không đòi red herring nếu nó chỉ kéo dài.
+- Production: tabletop, small safe props; không depiction blades/lửa hoặc hướng dẫn làm dấu bằng đồ nguy hiểm. Clue scale/visibility cần kiểm sau.
+- Success: reader chỉ được cả clue và causal answer có trong text; surprise không phải random. Failure: narrator đáp không có evidence hoặc mọi detail đều được giải thích như lecture.
+- Evaluation / budget: reader viết inference trước khi mở intended solution; không đo child deduction; ≤1h author, ≤20 phút/reviewer.
+
+### F — Emotional Storytelling Through Action
+
+**Creative promise / brief:** “A character sets out two places for a familiar game, then sees that their friend is busy elsewhere today. Decide what happens to the unused place. Show the change through objects and choices; do not end by making the friend suddenly available.”
+
+- Objective / variable: subtext/action có thể mang cảm xúc mà không explanation; trục visible response to a small disappointment.
+- Character: người kia vẫn hiện diện an toàn, không abandonment/illness/forced sadness; protagonist có choice thật về game/place.
+- Narrative: không câu gọi tên cảm xúc; dialogue tối đa phần clarification cần thiết, không zero-dialogue law. Ending có thể bittersweet, open hoặc playful, không bắt forced cheerfulness.
+- Production: game markers/seats, một location, prop-state/gaze cần readable; không phải animation đã quan sát.
+- Success: readers đưa được evidence cho change và ít nhất một credible alternative; không cần agree một internal emotion duy nhất. Failure: narrator nói hộ toàn motive hoặc reward nhượng bộ ranh giới của friend.
+- Evaluation / budget: silent-text analysis và emotional alternatives; ≤1h author, ≤20 phút/reviewer.
+
+## Evaluation protocol và điều gì sẽ thay đổi quyết định
+
+1. Freeze sáu briefs, loaded context, time caps và anchors trước viết; document mọi deviation. Không tạo nhãn “better method” dựa vào genre.
+2. Freeze drafts; hai reviewers riêng đọc cùng texts khác thứ tự, không mapping/author expectation/peer output. Dùng IDs trung tính, title similarities vẫn hạn chế blinding. Adult human reading sau này tách khỏi AI judgment.
+3. Với mỗi truyện, retell ngắn, preferred moment, lost/unclear meaning, swap/speaker/silent observations đúng scope. Không buộc mỗi story mạnh mọi dimension. Ghi gates trước điểm; unknown giữ null. Ghi cả praise, dissent và failure.
+4. So creative range ở **sáu independent premises**, không đếm revisions như truyện mới. Kiểm qualitative: có khác conflict source, causal choices, resolutions và ending experience ngoài prop labels? Không novelty quota hoặc fingerprint match detector.
+5. Một revision pass có dispositions. Giữ first-pass scores/notes; revised artifact cần version binding, không gán old review vào new text.
+6. Kết quả có thể hỗ trợ “batch này có range rộng hơn và các moments cụ thể được reviewers đánh giá tốt”, không chứng minh audience enjoyment, causal method advantage, series engine hoặc commercial viability.
+
+**Success criteria để cân nhắc tiếp tục:** ít nhất một premise tạo distinctive action/response ở mỗi nhóm đã thử; không mọi story quay về negotiation/repair; reviewers chỉ ra được strengths có locators và không cùng một unresolved blocker lặp khắp batch. Đây là proposed decision rules, không empirical standards. Nếu score tăng mà clarity/identity hoặc evidence coverage giảm, không gọi improved. Không lấy sáu thể loại khác nhau để thắng rubric bằng cấu trúc mới.
+
+**Matched-pair test khi cần kiểm phương pháp cụ thể:** chọn riêng hai premises từ batch (không so A với F). Mỗi premise giữ goal, cast, scene, intended ending, semantic information, length band và measured author budget; thay một hướng dẫn local, ví dụ “express one preference through an observable choice” so với control “write the strongest version for this premise” được đầu tư thật. Counterbalance authoring order/context; ghi mọi plot/wording spillover. Hai reviewers che condition; nếu cho phép change cả plot/ending thì chỉ là editorial comparison, không causal treatment effect. Hai pairs vẫn exploratory, không statistical/child proof. Test này là proposal tách, chưa cộng vào 12h/sáu-story budget hoặc tự chạy.
+
+Human acceptance và scope/resource approval thuộc người dùng. Chưa sinh các truyện Round 02, chưa thiết kế series chính thức, chưa thay standards/skills/agents hoặc production workflow.

@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-02",
+  "frozen_utc": "2026-12-02T09:06:45.824161+00:00",
+  "task_id": "CR01-REDTEAM",
+  "packet": "review-executions/packets/CR01-REDTEAM.txt",
+  "characters": 62773,
+  "sha256": "bcc8de0338bafba598f2c49b2e16eebea8015f94953ca30d8d47ced820050dc4",
+  "stage": "INTEGRATION_PROPOSALS_BEFORE_RED_TEAM; original initial outputs unchanged"
+}

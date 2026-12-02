@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-02",
+  "records": [
+    {
+      "attempt": 1,
+      "task_id": "CR01-CREATIVE",
+      "start_utc": "2026-12-02T08:41:34.084092+00:00",
+      "requested_model": "gpt-6.1-sol",
+      "requested_effort": "high",
+      "packet_characters": 22707,
+      "input_sha256": "4ff0b0e5b12daaded71f005439ed1f32adb44b8e4ed0ca0838e8798f95628699",
+      "timeout_seconds": 900,
+      "execution_mode": "fresh ephemeral CLI, inner sandbox read-only, packet-only instruction",
+      "exit_code": 0,
+      "end_utc": "2026-12-02T08:51:21.647847+00:00",
+      "elapsed_seconds": 587.56,
+      "event_types": [
+        "thread.started",
+        "turn.started",
+        "item.completed",
+        "turn.completed"
+      ],
+      "completion_event": true,
+      "thread_ids": [
+        "01a235ea-9033-7d13-a1f7-c1f250c2bec4"
+      ],
+      "usage": [
+        {
+          "input_tokens": 32956,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 24410,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "observed_item_types": [
+        "reasoning",
+        "agent_message"
+      ],
+      "attested_model": null,
+      "output_sha256": "b833e562466b8f2316cd535812b05ff4ded1093f9153182657e4fde0bcb95413",
+      "raw_event_sha256": "e5c51d954523d020425d8e0f4d04c3d004702855fd61a28923bf718f91ea53eb",
+      "raw_stderr_sha256": "1954a77488540b29eb4023111acd19b429fae1f8736d611b2a8b3e964c81d540",
+      "input_path": "review-executions/packets/CR01-CREATIVE.txt",
+      "output_path": "review-executions/CR01-CREATIVE.md"
+    },
+    {
+      "attempt": 2,
+      "task_id": "CR01-CRAFT",
+      "start_utc": "2026-12-02T08:41:49.289468+00:00",
+      "requested_model": "gpt-6.1-sol",
+      "requested_effort": "high",
+      "packet_characters": 22751,
+      "input_sha256": "5247ff8ec87316d3b0629351f8538d809a70e1ad3410076e5725f308b1c2b75c",
+      "timeout_seconds": 900,
+      "execution_mode": "fresh ephemeral CLI, inner sandbox read-only, packet-only instruction",
+      "exit_code": 0,
+      "end_utc": "2026-12-02T08:50:50.872573+00:00",
+      "elapsed_seconds": 541.58,
+      "event_types": [
+        "thread.started",
+        "turn.started",
+        "item.completed",
+        "turn.completed"
+      ],
+      "completion_event": true,
+      "thread_ids": [
+        "01a235ea-cac0-7f21-aa62-a1643b145b65"
+      ],
+      "usage": [
+        {
+          "input_tokens": 32962,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 20104,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "observed_item_types": [
+        "reasoning",
+        "agent_message"
+      ],
+      "attested_model": null,
+      "output_sha256": "0ba18bec679661d364884b53d9e99b8886acfe52a502d7943ced21b305feed76",
+      "raw_event_sha256": "f426ce7c897486d43293f738091f013f8da95122e796627edef451464ef30516",
+      "raw_stderr_sha256": "b7bfea30e606d6784e65c21a190109ccba8177a0d1147f3b0d595fb93b5c66aa",
+      "input_path": "review-executions/packets/CR01-CRAFT.txt",
+      "output_path": "review-executions/CR01-CRAFT.md"
+    },
+    {
+      "attempt": 3,
+      "task_id": "CR01-REDTEAM",
+      "start_utc": "2026-12-02T09:07:37.821523+00:00",
+      "requested_model": "gpt-6.1-sol",
+      "requested_effort": "high",
+      "packet_characters": 62773,
+      "input_sha256": "bcc8de0338bafba598f2c49b2e16eebea8015f94953ca30d8d47ced820050dc4",
+      "timeout_seconds": 900,
+      "execution_mode": "fresh ephemeral CLI, inner sandbox read-only, packet-only instruction",
+      "exit_code": 0,
+      "end_utc": "2026-12-02T09:12:48.033590+00:00",
+      "elapsed_seconds": 310.21,
+      "event_types": [
+        "thread.started",
+        "turn.started",
+        "item.completed",
+        "turn.completed"
+      ],
+      "completion_event": true,
+      "thread_ids": [
+        "01a23602-6d02-7c83-9063-f965c5ae0497"
+      ],
+      "usage": [
+        {
+          "input_tokens": 44192,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 13688,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "observed_item_types": [
+        "agent_message",
+        "reasoning"
+      ],
+      "attested_model": null,
+      "output_sha256": "d06385e586b7def04858ec9bae6218c0c16de602806dedc36785c053f1f9bb9b",
+      "raw_event_sha256": "92ffba31ebafed9781d704a6b39fae34b73e335f005563a983775d3e9963af69",
+      "raw_stderr_sha256": "b987b0a6053037cceeea77d9f29e887231cf46de56b4d5865cbd8a3daeb00ec6",
+      "input_path": "review-executions/packets/CR01-REDTEAM.txt",
+      "output_path": "review-executions/CR01-REDTEAM.md"
+    }
+  ],
+  "cap": {
+    "completed_max": 4,
+    "attempts_max": 8,
+    "timeout_seconds": 900,
+    "packet_chars_max": 65000,
+    "aggregate_packet_chars_max": 320000,
+    "requested_output_tokens_soft": 9000
+  },
+  "totals": {
+    "attempts": 3,
+    "completed": 3,
+    "packet_characters": 108231,
+    "elapsed_execution_seconds_sum": 1439.35,
+    "input_tokens_runtime": 110110,
+    "output_tokens_runtime": 58202
+  },
+  "model_note": "Requested gpt-6.1-sol/high; actual model not attested in available runtime events. Separate executions, not independent training or human reviewers.",
+  "scope": "No observed tool-use item types; packet-only instructions and read-only inner sandbox. Runtime global/system context still exists; input count is not packet-only.",
+  "resource_note": "Outputs may exceed soft request; token usage is runtime-reported, not final-prose count. Active labor, billing and cash UNKNOWN. No fourth execution justified at receipt creation.",
+  "raw_logs_committed": false
+}

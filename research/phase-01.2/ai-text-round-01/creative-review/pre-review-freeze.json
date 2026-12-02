@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-02",
+  "phase": "BEFORE_INITIAL_SCORING",
+  "sources": [
+    {
+      "path": "baseline-stories.md",
+      "sha256": "ec6a66651d34803183e5e051a9584f6b0c2ec0516ab915e2903c8d03f2a7790b"
+    },
+    {
+      "path": "baseline-manifest.json",
+      "sha256": "a8e905fa47c34c8ea83b6a3960a9cc35fd0cb7b1534c4dd6701a0ac759099e4b"
+    },
+    {
+      "path": "creative-review-rubric.md",
+      "sha256": "b037adc702ee2a27390c28922c0e26fb57e3b5e7877ba545bd588d7c5c96bf88"
+    },
+    {
+      "path": "review-scope.md",
+      "sha256": "a9b1173127b044b9f82310695ac1dee493288a13b12682b163509e747ae0f62e"
+    }
+  ],
+  "packets": [
+    {
+      "task_id": "CR01-CREATIVE",
+      "order": [
+        "S07",
+        "S01",
+        "S03",
+        "S05",
+        "S06",
+        "S08",
+        "S02",
+        "S04"
+      ],
+      "path": "review-executions/packets/CR01-CREATIVE.txt",
+      "sha256": "4ff0b0e5b12daaded71f005439ed1f32adb44b8e4ed0ca0838e8798f95628699",
+      "characters": 22707
+    },
+    {
+      "task_id": "CR01-CRAFT",
+      "order": [
+        "S04",
+        "S02",
+        "S08",
+        "S06",
+        "S05",
+        "S03",
+        "S01",
+        "S07"
+      ],
+      "path": "review-executions/packets/CR01-CRAFT.txt",
+      "sha256": "5247ff8ec87316d3b0629351f8538d809a70e1ad3410076e5725f308b1c2b75c",
+      "characters": 22751
+    }
+  ],
+  "exclusions": [
+    "experimental condition mapping",
+    "prior reviewer outputs",
+    "D01–D04 external hypotheses",
+    "peer findings",
+    "author preferred verdict"
+  ]
+}

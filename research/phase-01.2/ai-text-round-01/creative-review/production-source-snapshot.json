@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-02",
+  "observed_utc": "2026-12-02T08:45:49.065201+00:00",
+  "current_head": "4cd115796cfbb075d86cad35ed426eb1dcb27190",
+  "historical_head": "97a85b3e0c28130b7054ed923765ed6cc5e88c26",
+  "working_tree_status": [
+    " M scripts/lucylab_voice.py",
+    "?? docs/voice-trial/voice-list-and-dialogue/",
+    "?? films/nguoi-viet-phan-tiep-theo/dialogue-trial/",
+    "?? profiles/channels/narrative/dialogue-voices.json",
+    "?? tests/test_lucylab_voice_list.py"
+  ],
+  "files": [
+    {
+      "repository": "Papercraft Studio",
+      "relative_path": "films/validation-retail/pilot/assets.js",
+      "sha256": "77c2d98194cceb8e087dddd26e30bf473f48952dc7a8c70afbeec7cbc8de19bc",
+      "matches_current_head": true,
+      "unchanged_since_historical_inspected_commit": true
+    },
+    {
+      "repository": "Papercraft Studio",
+      "relative_path": "films/validation-retail/pilot/scene.js",
+      "sha256": "2ceeeee5064e5f0a0f0fd6d502576c6c0135d869ac11b07d6ebbf7d905c5c028",
+      "matches_current_head": true,
+      "unchanged_since_historical_inspected_commit": true
+    },
+    {
+      "repository": "Papercraft Studio",
+      "relative_path": "films/validation-retail/pilot/motion.mjs",
+      "sha256": "471ce93ccc5cdc871cc58e7aff49f8c33a0c97bda57b14b4ed4a738ea32286ae",
+      "matches_current_head": true,
+      "unchanged_since_historical_inspected_commit": true
+    },
+    {
+      "repository": "Papercraft Studio",
+      "relative_path": "films/validation-retail/pilot/sound.mjs",
+      "sha256": "e52ce9fdaa42001950b174624bd2cddc8e3122f003fe9324484e21381e771c0b",
+      "matches_current_head": true,
+      "unchanged_since_historical_inspected_commit": true
+    }
+  ],
+  "scope": "Targeted read-only source review; no test, render, media playback, install or upstream edit. Dirty voice files are preexisting/external and outside inspected paths; no claims about their functionality.",
+  "capability_limits": "Verified source presence only, no new performance proof. Finger articulation absent from the inspected ellipse-hand rig; whole-repository absence not established."
+}

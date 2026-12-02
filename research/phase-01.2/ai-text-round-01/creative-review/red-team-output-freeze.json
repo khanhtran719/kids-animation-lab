@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-02",
+  "freeze_utc": "2026-12-02T09:14:12.519125+00:00",
+  "task_id": "CR01-REDTEAM",
+  "output_path": "review-executions/CR01-REDTEAM.md",
+  "output_sha256": "d06385e586b7def04858ec9bae6218c0c16de602806dedc36785c053f1f9bb9b",
+  "status": "RAW_OUTPUT_FROZEN_BEFORE_COORDINATOR_RECONCILIATION"
+}

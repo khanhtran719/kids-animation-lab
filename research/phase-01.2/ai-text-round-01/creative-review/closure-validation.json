@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-02",
+  "checked_utc": "2026-12-02T09:19:10.709862+00:00",
+  "source_head": "15495a5aa9639deef702f7fc418a764c58c928aa",
+  "scope": "Coordinator static-content, arithmetic, binding and preservation checks; no software behavior change/test, human review, rendering or child outcome",
+  "checks": [
+    {
+      "check": "Baseline preservation except authorized current-phase entrypoint",
+      "result": "PASS",
+      "details": {
+        "tracked_baseline_count": 220,
+        "changed_paths": [
+          "docs/current-phase.md"
+        ]
+      }
+    },
+    {
+      "check": "Original source research/phase-01.2/ai-text-round-01/human-reading/R1-reading-packet-v2.md",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "check": "Original source research/phase-01.2/ai-text-round-01/human-reading/R2-reading-packet-v2.md",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "check": "Original source research/phase-01.2/ai-text-round-01/stories-v2.md",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "check": "Pre-review freeze baseline-stories.md",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "check": "Pre-review freeze baseline-manifest.json",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "check": "Pre-review freeze creative-review-rubric.md",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "check": "Pre-review freeze review-scope.md",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "check": "Pre-review freeze review-executions/packets/CR01-CREATIVE.txt",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "check": "Pre-review freeze review-executions/packets/CR01-CRAFT.txt",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "check": "Initial frozen input/output CR01-CREATIVE",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "check": "Initial frozen input/output CR01-CRAFT",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "check": "Red Team frozen packet",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "check": "Eight raw stories and paragraph inventory",
+      "result": "PASS",
+      "details": {
+        "paragraph_counts": {
+          "S01": 9,
+          "S02": 13,
+          "S03": 13,
+          "S04": 9,
+          "S05": 13,
+          "S06": 9,
+          "S07": 9,
+          "S08": 13
+        }
+      }
+    },
+    {
+      "check": "Fingerprint 8 versions, 4 premises, 14 fields and valid paragraph locators",
+      "result": "PASS",
+      "details": []
+    },
+    {
+      "check": "16 frozen score rows recompute at 90 coverage, U/P null",
+      "result": "PASS",
+      "details": []
+    },
+    {
+      "check": "All dossier JSON parse",
+      "result": "PASS",
+      "details": []
+    },
+    {
+      "check": "Local Markdown file links",
+      "result": "PASS",
+      "details": []
+    },
+    {
+      "check": "No private absolute paths or obvious API key pattern in dossier",
+      "result": "PASS",
+      "details": []
+    },
+    {
+      "check": "Worktree changes limited to dossier and current-phase",
+      "result": "PASS",
+      "details": [
+        " M docs/current-phase.md",
+        "?? research/phase-01.2/ai-text-round-01/creative-review/"
+      ]
+    },
+    {
+      "check": "Git diff whitespace",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "check": "No merge conflict markers in new files",
+      "result": "PASS",
+      "details": []
+    },
+    {
+      "check": "Execution receipt binding CR01-CREATIVE",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "check": "Execution receipt binding CR01-CRAFT",
+      "result": "PASS",
+      "details": null
+    },
+    {
+      "check": "Execution receipt binding CR01-REDTEAM",
+      "result": "PASS",
+      "details": null
+    }
+  ],
+  "result": "PASS",
+  "not_run": [
+    "human review",
+    "child/audience validation",
+    "read aloud or audio listening",
+    "rendering/rig probes",
+    "rights clearance",
+    "Round 02 generation",
+    "upstream edits/tests/commits"
+  ],
+  "upstream_check": "production-source-closure.json; four inspected hashes preserved across external HEAD change"
+}

@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-02",
+  "observed_utc": "2026-12-02T09:11:22.792072+00:00",
+  "initial_inspection_head": "4cd115796cfbb075d86cad35ed426eb1dcb27190",
+  "closure_head": "419ed814e7d0d328d86e79947b81e48374ee8ef7",
+  "head_changed_externally": true,
+  "working_tree_status": [
+    " M .agents/skills/narrative-voice/SKILL.md",
+    " M docs/phase-02/README.md",
+    " M docs/voice-trial/README.md",
+    " M profiles/channels/narrative/dialogue-voices.json",
+    "?? docs/phase-02/workflow-check/",
+    "?? profiles/channels/narrative/dialogue-sample-decision.json"
+  ],
+  "files": [
+    {
+      "relative_path": "films/validation-retail/pilot/assets.js",
+      "sha256": "77c2d98194cceb8e087dddd26e30bf473f48952dc7a8c70afbeec7cbc8de19bc",
+      "matches_initial_inspected_bytes": true,
+      "matches_closure_head": true
+    },
+    {
+      "relative_path": "films/validation-retail/pilot/scene.js",
+      "sha256": "2ceeeee5064e5f0a0f0fd6d502576c6c0135d869ac11b07d6ebbf7d905c5c028",
+      "matches_initial_inspected_bytes": true,
+      "matches_closure_head": true
+    },
+    {
+      "relative_path": "films/validation-retail/pilot/motion.mjs",
+      "sha256": "471ce93ccc5cdc871cc58e7aff49f8c33a0c97bda57b14b4ed4a738ea32286ae",
+      "matches_initial_inspected_bytes": true,
+      "matches_closure_head": true
+    },
+    {
+      "relative_path": "films/validation-retail/pilot/sound.mjs",
+      "sha256": "e52ce9fdaa42001950b174624bd2cddc8e3122f003fe9324484e21381e771c0b",
+      "matches_initial_inspected_bytes": true,
+      "matches_closure_head": true
+    }
+  ],
+  "scope": "Read-only hash/source check. Upstream work advanced externally; no inference about voice changes. No upstream writes, tests, commits, rendering or playback by this review."
+}

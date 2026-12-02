@@ -1,0 +1,1068 @@
+{
+  "schema": "Narrative fingerprints for descriptive comparison, not similarity detector",
+  "date": "2026-12-02",
+  "units": {
+    "versions": 8,
+    "distinct_premises": 4,
+    "independence_warning": "Do not count versions as eight independent creative ideas."
+  },
+  "field_names": [
+    "protagonist_goal",
+    "character_motivation",
+    "conflict_type",
+    "conflict_source",
+    "escalation_mechanism",
+    "character_choice",
+    "consequence",
+    "resolution_mechanism",
+    "emotional_payoff",
+    "humor_mechanism",
+    "educational_function",
+    "world_mechanic",
+    "relationship_dynamic",
+    "ending_type"
+  ],
+  "stories": [
+    {
+      "id": "S01",
+      "family": "Hat",
+      "source": "baseline-stories.md",
+      "scope": "ORIGINAL_FICTIONAL_TEXT",
+      "checked_date": "2026-12-02",
+      "fields": {
+        "protagonist_goal": {
+          "value": "Nori có portrait với mũ; Bram vẽ được hai mắt.",
+          "paragraphs": [
+            "P01",
+            "P02"
+          ],
+          "class": "SUPPORTED"
+        },
+        "character_motivation": {
+          "value": "Nori thích góc vành cong; Bram muốn nhìn đủ khuôn mặt.",
+          "paragraphs": [
+            "P01",
+            "P02"
+          ],
+          "class": "SUPPORTED"
+        },
+        "conflict_type": {
+          "value": "Ràng buộc nhìn thấy khi giữ vật yêu thích.",
+          "paragraphs": [
+            "P02",
+            "P05"
+          ],
+          "class": "SUPPORTED"
+        },
+        "conflict_source": {
+          "value": "Vành rộng che mắt; tư thế nghiêng đổi phần thấy được.",
+          "paragraphs": [
+            "P02",
+            "P03",
+            "P05"
+          ],
+          "class": "SUPPORTED"
+        },
+        "escalation_mechanism": {
+          "value": "Ngửa đầu rồi quay ngang, mỗi cách tạo một thiếu sót mới.",
+          "paragraphs": [
+            "P03",
+            "P05"
+          ],
+          "class": "SUPPORTED"
+        },
+        "character_choice": {
+          "value": "Bram đề nghị dịch mũ; Nori làm; Bram xoay giấy.",
+          "paragraphs": [
+            "P06",
+            "P07"
+          ],
+          "class": "SUPPORTED"
+        },
+        "consequence": {
+          "value": "Mắt và corner cùng hiện, đủ chỗ vẽ.",
+          "paragraphs": [
+            "P06",
+            "P07"
+          ],
+          "class": "SUPPORTED"
+        },
+        "resolution_mechanism": {
+          "value": "Điều chỉnh vị trí prop và layout.",
+          "paragraphs": [
+            "P06",
+            "P08"
+          ],
+          "class": "SUPPORTED"
+        },
+        "emotional_payoff": {
+          "value": "Được nhận ra với vật yêu thích.",
+          "paragraphs": [
+            "P09"
+          ],
+          "class": "HYPOTHESIS"
+        },
+        "humor_mechanism": {
+          "value": "Pose/chin incongruity và mũ cũng mỉm cười.",
+          "paragraphs": [
+            "P03",
+            "P04",
+            "P09"
+          ],
+          "class": "SUPPORTED"
+        },
+        "educational_function": {
+          "value": "Không lesson rõ; có thể đọc như chấp nhận sở thích.",
+          "paragraphs": [
+            "P01",
+            "P09"
+          ],
+          "class": "HYPOTHESIS"
+        },
+        "world_mechanic": {
+          "value": "Vành che mắt; giấy có chiều rộng hữu hạn. Không world rule kỳ ảo.",
+          "paragraphs": [
+            "P02",
+            "P07"
+          ],
+          "class": "SUPPORTED"
+        },
+        "relationship_dynamic": {
+          "value": "Sitter đáp đề nghị; artist thay viewpoint/layout.",
+          "paragraphs": [
+            "P03",
+            "P05",
+            "P06"
+          ],
+          "class": "SUPPORTED"
+        },
+        "ending_type": {
+          "value": "Portrait hoàn thành và hình ảnh hai nụ cười.",
+          "paragraphs": [
+            "P08",
+            "P09"
+          ],
+          "class": "SUPPORTED"
+        }
+      },
+      "limits": "Structured editorial coding by exposed coordinator; not independent audience evidence. Fingerprint resemblance does not establish copying or cause."
+    },
+    {
+      "id": "S02",
+      "family": "After You",
+      "source": "baseline-stories.md",
+      "scope": "ORIGINAL_FICTIONAL_TEXT",
+      "checked_date": "2026-12-02",
+      "fields": {
+        "protagonist_goal": {
+          "value": "Cả hai xem tableau qua một lỗ.",
+          "paragraphs": [
+            "P01",
+            "P03"
+          ],
+          "class": "SUPPORTED"
+        },
+        "character_motivation": {
+          "value": "Muốn thưởng thức cảnh vừa cùng làm và nhường lượt.",
+          "paragraphs": [
+            "P01",
+            "P02"
+          ],
+          "class": "SUPPORTED"
+        },
+        "conflict_type": {
+          "value": "Coordination deadlock, sau đó visibility obstacle.",
+          "paragraphs": [
+            "P03",
+            "P05"
+          ],
+          "class": "SUPPORTED"
+        },
+        "conflict_source": {
+          "value": "Hai người cùng nhường và cùng chen vào lỗ.",
+          "paragraphs": [
+            "P02",
+            "P05"
+          ],
+          "class": "SUPPORTED"
+        },
+        "escalation_mechanism": {
+          "value": "Mirror tránh nhau → thử nhìn chung → cảnh tối.",
+          "paragraphs": [
+            "P03",
+            "P05"
+          ],
+          "class": "SUPPORTED"
+        },
+        "character_choice": {
+          "value": "Peb mở nắp; Lio xem trước; đổi vai giữ nắp/xem.",
+          "paragraphs": [
+            "P07",
+            "P08",
+            "P10"
+          ],
+          "class": "SUPPORTED"
+        },
+        "consequence": {
+          "value": "Cả hai được xem theo lượt.",
+          "paragraphs": [
+            "P09",
+            "P11"
+          ],
+          "class": "SUPPORTED"
+        },
+        "resolution_mechanism": {
+          "value": "Chia chức năng và lần lượt.",
+          "paragraphs": [
+            "P08",
+            "P11"
+          ],
+          "class": "SUPPORTED"
+        },
+        "emotional_payoff": {
+          "value": "Shared pleasure/relief, text chỉ ghi grins.",
+          "paragraphs": [
+            "P09",
+            "P11"
+          ],
+          "class": "HYPOTHESIS"
+        },
+        "humor_mechanism": {
+          "value": "After you lặp nguyên văn đầu/cuối; doorway miscue.",
+          "paragraphs": [
+            "P02",
+            "P12",
+            "P13"
+          ],
+          "class": "SUPPORTED"
+        },
+        "educational_function": {
+          "value": "Courtesy/turn-taking có thể được đọc như social theme; không lesson tuyên bố.",
+          "paragraphs": [
+            "P02",
+            "P08"
+          ],
+          "class": "HYPOTHESIS"
+        },
+        "world_mechanic": {
+          "value": "Một viewing hole, nắp cho ánh sáng, tableau cố định; geometry chưa đủ rõ.",
+          "paragraphs": [
+            "P01",
+            "P05",
+            "P07"
+          ],
+          "class": "SUPPORTED"
+        },
+        "relationship_dynamic": {
+          "value": "Hai bạn mirror, cuối cùng phân vai phụ thuộc lẫn nhau.",
+          "paragraphs": [
+            "P03",
+            "P08",
+            "P11"
+          ],
+          "class": "SUPPORTED"
+        },
+        "ending_type": {
+          "value": "Callback ở doorway rồi cùng đi ra.",
+          "paragraphs": [
+            "P12",
+            "P13"
+          ],
+          "class": "SUPPORTED"
+        }
+      },
+      "limits": "Structured editorial coding by exposed coordinator; not independent audience evidence. Fingerprint resemblance does not establish copying or cause."
+    },
+    {
+      "id": "S03",
+      "family": "Quiet Cheer",
+      "source": "baseline-stories.md",
+      "scope": "ORIGINAL_FICTIONAL_TEXT",
+      "checked_date": "2026-12-02",
+      "fields": {
+        "protagonist_goal": {
+          "value": "Nia hoàn thành dance có Sol xem; Sol cổ vũ.",
+          "paragraphs": [
+            "P01",
+            "P02",
+            "P03"
+          ],
+          "class": "SUPPORTED"
+        },
+        "character_motivation": {
+          "value": "Nia muốn được xem hết; Sol hào hứng, inference từ clap/smile.",
+          "paragraphs": [
+            "P01",
+            "P03",
+            "P04"
+          ],
+          "class": "SUPPORTED"
+        },
+        "conflict_type": {
+          "value": "Timing/volume preferences trong performance.",
+          "paragraphs": [
+            "P03",
+            "P06"
+          ],
+          "class": "SUPPORTED"
+        },
+        "conflict_source": {
+          "value": "Clap trước bow làm Nia dừng.",
+          "paragraphs": [
+            "P03"
+          ],
+          "class": "SUPPORTED"
+        },
+        "escalation_mechanism": {
+          "value": "Interruption → đứng lên/giữ lại → thử cheer nhỏ → thương lượng lớn hơn.",
+          "paragraphs": [
+            "P03",
+            "P05",
+            "P09",
+            "P12"
+          ],
+          "class": "SUPPORTED"
+        },
+        "character_choice": {
+          "value": "Nia mời ở lại và yêu cầu nhỏ/sau bow, Sol làm theo.",
+          "paragraphs": [
+            "P06",
+            "P09"
+          ],
+          "class": "SUPPORTED"
+        },
+        "consequence": {
+          "value": "Dance hoàn thành và tiny clap được chấp nhận.",
+          "paragraphs": [
+            "P09",
+            "P10"
+          ],
+          "class": "SUPPORTED"
+        },
+        "resolution_mechanism": {
+          "value": "Thỏa thuận rồi thử lại, quyền đổi mức cheering.",
+          "paragraphs": [
+            "P06",
+            "P12"
+          ],
+          "class": "SUPPORTED"
+        },
+        "emotional_payoff": {
+          "value": "Có thể nhận support theo cách mình muốn; support không bị cấm.",
+          "paragraphs": [
+            "P10",
+            "P12"
+          ],
+          "class": "HYPOTHESIS"
+        },
+        "humor_mechanism": {
+          "value": "Hai fingertips clap nhỏ; open hands cho excess cheer.",
+          "paragraphs": [
+            "P09",
+            "P11"
+          ],
+          "class": "SUPPORTED"
+        },
+        "educational_function": {
+          "value": "Vignette về responsiveness có thể nổi hơn comedy; không explicit moral.",
+          "paragraphs": [
+            "P06",
+            "P12"
+          ],
+          "class": "HYPOTHESIS"
+        },
+        "world_mechanic": {
+          "value": "Body action và timing; không world mechanic riêng.",
+          "paragraphs": [
+            "P01",
+            "P03"
+          ],
+          "class": "SUPPORTED"
+        },
+        "relationship_dynamic": {
+          "value": "Performer/audience; request và reassurance khác register giữa hai bản.",
+          "paragraphs": [
+            "P04",
+            "P06",
+            "P10"
+          ],
+          "class": "SUPPORTED"
+        },
+        "ending_type": {
+          "value": "Loop mở: lại first step, kết quả lần lớn hơn chưa có.",
+          "paragraphs": [
+            "P12",
+            "P13"
+          ],
+          "class": "SUPPORTED"
+        }
+      },
+      "limits": "Structured editorial coding by exposed coordinator; not independent audience evidence. Fingerprint resemblance does not establish copying or cause."
+    },
+    {
+      "id": "S04",
+      "family": "Cloud",
+      "source": "baseline-stories.md",
+      "scope": "ORIGINAL_FICTIONAL_TEXT",
+      "checked_date": "2026-12-02",
+      "fields": {
+        "protagonist_goal": {
+          "value": "Tess muốn dừng; Milo thêm clouds để kéo dài cùng vẽ.",
+          "paragraphs": [
+            "P01",
+            "P03"
+          ],
+          "class": "SUPPORTED"
+        },
+        "character_motivation": {
+          "value": "Milo thích shared time, sợ hết vẽ là hết cùng nhau.",
+          "paragraphs": [
+            "P03",
+            "P05"
+          ],
+          "class": "SUPPORTED"
+        },
+        "conflict_type": {
+          "value": "Incompatible stopping preferences với emotional subtext.",
+          "paragraphs": [
+            "P03",
+            "P05"
+          ],
+          "class": "SUPPORTED"
+        },
+        "conflict_source": {
+          "value": "Milo tiếp tục trong khi Tess muốn cất bút.",
+          "paragraphs": [
+            "P02",
+            "P04"
+          ],
+          "class": "SUPPORTED"
+        },
+        "escalation_mechanism": {
+          "value": "Cloud thêm → câu đặt ranh giới → stopped dot → motive reveal.",
+          "paragraphs": [
+            "P02",
+            "P04",
+            "P05"
+          ],
+          "class": "SUPPORTED"
+        },
+        "character_choice": {
+          "value": "Tess không vẽ thêm, đề nghị mặt sau ngày mai; Milo cất bút.",
+          "paragraphs": [
+            "P06",
+            "P07"
+          ],
+          "class": "SUPPORTED"
+        },
+        "consequence": {
+          "value": "Có future shared activity dù kết thúc hôm nay.",
+          "paragraphs": [
+            "P07",
+            "P09"
+          ],
+          "class": "SUPPORTED"
+        },
+        "resolution_mechanism": {
+          "value": "Nói rõ motive rồi đặt future plan.",
+          "paragraphs": [
+            "P05",
+            "P07"
+          ],
+          "class": "SUPPORTED"
+        },
+        "emotional_payoff": {
+          "value": "Kết thúc hoạt động không phải mất quan hệ.",
+          "paragraphs": [
+            "P06",
+            "P09"
+          ],
+          "class": "HYPOTHESIS"
+        },
+        "humor_mechanism": {
+          "value": "Clouds moving in; dot thành bird; debate future waves.",
+          "paragraphs": [
+            "P02",
+            "P08",
+            "P09"
+          ],
+          "class": "SUPPORTED"
+        },
+        "educational_function": {
+          "value": "Có social-emotional theme, không instruction/lesson tách khỏi plot.",
+          "paragraphs": [
+            "P05",
+            "P09"
+          ],
+          "class": "HYPOTHESIS"
+        },
+        "world_mechanic": {
+          "value": "Một tờ hai mặt cho phép tomorrow plan.",
+          "paragraphs": [
+            "P06",
+            "P07"
+          ],
+          "class": "SUPPORTED"
+        },
+        "relationship_dynamic": {
+          "value": "Tess đặt giới hạn/trấn an; Milo chấp nhận và góp ý mới.",
+          "paragraphs": [
+            "P04",
+            "P07"
+          ],
+          "class": "SUPPORTED"
+        },
+        "ending_type": {
+          "value": "Sky hoàn thành, tiny repair, cùng mang và bàn ngày mai.",
+          "paragraphs": [
+            "P08",
+            "P09"
+          ],
+          "class": "SUPPORTED"
+        }
+      },
+      "limits": "Structured editorial coding by exposed coordinator; not independent audience evidence. Fingerprint resemblance does not establish copying or cause."
+    },
+    {
+      "id": "S05",
+      "family": "After You",
+      "source": "baseline-stories.md",
+      "scope": "ORIGINAL_FICTIONAL_TEXT",
+      "checked_date": "2026-12-02",
+      "fields": {
+        "protagonist_goal": {
+          "value": "Cả hai xem tableau qua một lỗ.",
+          "paragraphs": [
+            "P01",
+            "P03"
+          ],
+          "class": "SUPPORTED"
+        },
+        "character_motivation": {
+          "value": "Muốn thưởng thức cảnh vừa cùng làm và nhường lượt.",
+          "paragraphs": [
+            "P01",
+            "P02"
+          ],
+          "class": "SUPPORTED"
+        },
+        "conflict_type": {
+          "value": "Coordination deadlock, sau đó visibility obstacle.",
+          "paragraphs": [
+            "P03",
+            "P05"
+          ],
+          "class": "SUPPORTED"
+        },
+        "conflict_source": {
+          "value": "Hai người cùng nhường và cùng chen vào lỗ.",
+          "paragraphs": [
+            "P02",
+            "P05"
+          ],
+          "class": "SUPPORTED"
+        },
+        "escalation_mechanism": {
+          "value": "Mirror tránh nhau → thử nhìn chung → cảnh tối.",
+          "paragraphs": [
+            "P03",
+            "P05"
+          ],
+          "class": "SUPPORTED"
+        },
+        "character_choice": {
+          "value": "Peb mở nắp; Lio xem trước; đổi vai giữ nắp/xem.",
+          "paragraphs": [
+            "P07",
+            "P08",
+            "P10"
+          ],
+          "class": "SUPPORTED"
+        },
+        "consequence": {
+          "value": "Cả hai được xem theo lượt.",
+          "paragraphs": [
+            "P09",
+            "P11"
+          ],
+          "class": "SUPPORTED"
+        },
+        "resolution_mechanism": {
+          "value": "Chia chức năng và lần lượt.",
+          "paragraphs": [
+            "P08",
+            "P11"
+          ],
+          "class": "SUPPORTED"
+        },
+        "emotional_payoff": {
+          "value": "Shared pleasure/relief, text chỉ ghi grins.",
+          "paragraphs": [
+            "P09",
+            "P11"
+          ],
+          "class": "HYPOTHESIS"
+        },
+        "humor_mechanism": {
+          "value": "You first đầu truyện; After you cuối đổi ngữ cảnh; less exact verbal callback.",
+          "paragraphs": [
+            "P02",
+            "P12",
+            "P13"
+          ],
+          "class": "SUPPORTED"
+        },
+        "educational_function": {
+          "value": "Courtesy/turn-taking có thể được đọc như social theme; không lesson tuyên bố.",
+          "paragraphs": [
+            "P02",
+            "P08"
+          ],
+          "class": "HYPOTHESIS"
+        },
+        "world_mechanic": {
+          "value": "Một viewing hole, nắp cho ánh sáng, tableau cố định; geometry chưa đủ rõ.",
+          "paragraphs": [
+            "P01",
+            "P05",
+            "P07"
+          ],
+          "class": "SUPPORTED"
+        },
+        "relationship_dynamic": {
+          "value": "Hai bạn mirror, cuối cùng phân vai phụ thuộc lẫn nhau.",
+          "paragraphs": [
+            "P03",
+            "P08",
+            "P11"
+          ],
+          "class": "SUPPORTED"
+        },
+        "ending_type": {
+          "value": "Callback ở doorway rồi cùng đi ra.",
+          "paragraphs": [
+            "P12",
+            "P13"
+          ],
+          "class": "SUPPORTED"
+        }
+      },
+      "limits": "Structured editorial coding by exposed coordinator; not independent audience evidence. Fingerprint resemblance does not establish copying or cause."
+    },
+    {
+      "id": "S06",
+      "family": "Hat",
+      "source": "baseline-stories.md",
+      "scope": "ORIGINAL_FICTIONAL_TEXT",
+      "checked_date": "2026-12-02",
+      "fields": {
+        "protagonist_goal": {
+          "value": "Có portrait thấy mắt mà vẫn là chiếc mũ quen.",
+          "paragraphs": [
+            "P01",
+            "P02",
+            "P03"
+          ],
+          "class": "SUPPORTED"
+        },
+        "character_motivation": {
+          "value": "Nori coi mũ quan trọng, không muốn corner bị đổi.",
+          "paragraphs": [
+            "P01",
+            "P03"
+          ],
+          "class": "SUPPORTED"
+        },
+        "conflict_type": {
+          "value": "Giữ nhận diện prop trong ràng buộc visibility.",
+          "paragraphs": [
+            "P02",
+            "P03"
+          ],
+          "class": "SUPPORTED"
+        },
+        "conflict_source": {
+          "value": "Nâng cả vành làm mất góc cong thích thú.",
+          "paragraphs": [
+            "P03"
+          ],
+          "class": "SUPPORTED"
+        },
+        "escalation_mechanism": {
+          "value": "Thử làm phẳng thất bại; nghiêng cùng nhau; đứng thẳng làm mất góc nhìn.",
+          "paragraphs": [
+            "P03",
+            "P04",
+            "P05"
+          ],
+          "class": "SUPPORTED"
+        },
+        "character_choice": {
+          "value": "Nori giữ giữa vành, xin đưa tay vào tranh; Bram chỉnh layout.",
+          "paragraphs": [
+            "P06",
+            "P07"
+          ],
+          "class": "SUPPORTED"
+        },
+        "consequence": {
+          "value": "Giải pháp có dấu vết lựa chọn cá nhân trong portrait.",
+          "paragraphs": [
+            "P08",
+            "P09"
+          ],
+          "class": "SUPPORTED"
+        },
+        "resolution_mechanism": {
+          "value": "Giữ pose chọn lọc và đổi nội dung tranh.",
+          "paragraphs": [
+            "P06",
+            "P08"
+          ],
+          "class": "SUPPORTED"
+        },
+        "emotional_payoff": {
+          "value": "Sự hiện diện riêng được tiếp nhận.",
+          "paragraphs": [
+            "P07",
+            "P09"
+          ],
+          "class": "HYPOTHESIS"
+        },
+        "humor_mechanism": {
+          "value": "Stay/Where hiểu khác; tay trên tranh phải giữ mũ mãi.",
+          "paragraphs": [
+            "P05",
+            "P09"
+          ],
+          "class": "SUPPORTED"
+        },
+        "educational_function": {
+          "value": "Không lesson rõ; self-expression là cách hiểu, không learning claim.",
+          "paragraphs": [
+            "P03",
+            "P09"
+          ],
+          "class": "HYPOTHESIS"
+        },
+        "world_mechanic": {
+          "value": "Mũ có corner và biến dạng khác vùng; giới hạn giấy.",
+          "paragraphs": [
+            "P03",
+            "P06",
+            "P07"
+          ],
+          "class": "SUPPORTED"
+        },
+        "relationship_dynamic": {
+          "value": "Sitter đề xuất quyền thể hiện; artist chấp nhận và thực hiện.",
+          "paragraphs": [
+            "P06",
+            "P08"
+          ],
+          "class": "SUPPORTED"
+        },
+        "ending_type": {
+          "value": "Physical choice trở thành image callback trong portrait.",
+          "paragraphs": [
+            "P09"
+          ],
+          "class": "SUPPORTED"
+        }
+      },
+      "limits": "Structured editorial coding by exposed coordinator; not independent audience evidence. Fingerprint resemblance does not establish copying or cause."
+    },
+    {
+      "id": "S07",
+      "family": "Cloud",
+      "source": "baseline-stories.md",
+      "scope": "ORIGINAL_FICTIONAL_TEXT",
+      "checked_date": "2026-12-02",
+      "fields": {
+        "protagonist_goal": {
+          "value": "Tess muốn thu dọn, Milo muốn kéo dài cùng vẽ.",
+          "paragraphs": [
+            "P01",
+            "P02",
+            "P04"
+          ],
+          "class": "SUPPORTED"
+        },
+        "character_motivation": {
+          "value": "Milo nói thích làm cùng Tess; Tess sẵn sàng dừng.",
+          "paragraphs": [
+            "P03",
+            "P04"
+          ],
+          "class": "SUPPORTED"
+        },
+        "conflict_type": {
+          "value": "Stopping preferences với affection trực tiếp.",
+          "paragraphs": [
+            "P03",
+            "P04"
+          ],
+          "class": "SUPPORTED"
+        },
+        "conflict_source": {
+          "value": "Milo bắt đầu thêm cloud khi Tess xếp bút.",
+          "paragraphs": [
+            "P01",
+            "P02"
+          ],
+          "class": "SUPPORTED"
+        },
+        "escalation_mechanism": {
+          "value": "One more → hỏi sky cần gì → thú nhận thích cùng nhau → chuyển hoạt động.",
+          "paragraphs": [
+            "P02",
+            "P03",
+            "P04"
+          ],
+          "class": "SUPPORTED"
+        },
+        "character_choice": {
+          "value": "Milo đặt bút, cả hai mang tranh; Milo nhận ra mặt sau, cùng lập plan.",
+          "paragraphs": [
+            "P04",
+            "P05",
+            "P06"
+          ],
+          "class": "SUPPORTED"
+        },
+        "consequence": {
+          "value": "Dừng hôm nay, vẫn có shared action và sáng tác ngày mai.",
+          "paragraphs": [
+            "P04",
+            "P07"
+          ],
+          "class": "SUPPORTED"
+        },
+        "resolution_mechanism": {
+          "value": "Đổi hoạt động chung, future plan phát sinh từ giấy.",
+          "paragraphs": [
+            "P04",
+            "P06"
+          ],
+          "class": "SUPPORTED"
+        },
+        "emotional_payoff": {
+          "value": "Vừa được tôn trọng giới hạn vừa có điều chờ đợi.",
+          "paragraphs": [
+            "P07",
+            "P09"
+          ],
+          "class": "HYPOTHESIS"
+        },
+        "humor_mechanism": {
+          "value": "Cloud là tomorrow boat đang practising, whimsical image.",
+          "paragraphs": [
+            "P08"
+          ],
+          "class": "SUPPORTED"
+        },
+        "educational_function": {
+          "value": "Social-emotional theme có thể đọc được; không fact curriculum.",
+          "paragraphs": [
+            "P03",
+            "P09"
+          ],
+          "class": "HYPOTHESIS"
+        },
+        "world_mechanic": {
+          "value": "Mặt sau sạch của giấy; imaginary analogy không rule biến mây thật.",
+          "paragraphs": [
+            "P05",
+            "P08"
+          ],
+          "class": "SUPPORTED"
+        },
+        "relationship_dynamic": {
+          "value": "Tess đề nghị shared closure; Milo tìm mặt sau và water idea; Tess boat.",
+          "paragraphs": [
+            "P04",
+            "P07"
+          ],
+          "class": "SUPPORTED"
+        },
+        "ending_type": {
+          "value": "Quiet future-oriented image, không thêm nét hôm nay.",
+          "paragraphs": [
+            "P08",
+            "P09"
+          ],
+          "class": "SUPPORTED"
+        }
+      },
+      "limits": "Structured editorial coding by exposed coordinator; not independent audience evidence. Fingerprint resemblance does not establish copying or cause."
+    },
+    {
+      "id": "S08",
+      "family": "Quiet Cheer",
+      "source": "baseline-stories.md",
+      "scope": "ORIGINAL_FICTIONAL_TEXT",
+      "checked_date": "2026-12-02",
+      "fields": {
+        "protagonist_goal": {
+          "value": "Nia hoàn thành dance có Sol xem; Sol cổ vũ.",
+          "paragraphs": [
+            "P01",
+            "P02",
+            "P03"
+          ],
+          "class": "SUPPORTED"
+        },
+        "character_motivation": {
+          "value": "Nia muốn được xem hết; Sol hào hứng, inference từ clap/smile.",
+          "paragraphs": [
+            "P01",
+            "P03",
+            "P04"
+          ],
+          "class": "SUPPORTED"
+        },
+        "conflict_type": {
+          "value": "Timing/volume preferences trong performance.",
+          "paragraphs": [
+            "P03",
+            "P06"
+          ],
+          "class": "SUPPORTED"
+        },
+        "conflict_source": {
+          "value": "Clap trước bow làm Nia dừng.",
+          "paragraphs": [
+            "P03"
+          ],
+          "class": "SUPPORTED"
+        },
+        "escalation_mechanism": {
+          "value": "Interruption → đứng lên/giữ lại → thử cheer nhỏ → thương lượng lớn hơn.",
+          "paragraphs": [
+            "P03",
+            "P05",
+            "P09",
+            "P12"
+          ],
+          "class": "SUPPORTED"
+        },
+        "character_choice": {
+          "value": "Nia trấn an muốn Sol ở đây rồi đề nghị quiet/after bow; Sol đồng ý.",
+          "paragraphs": [
+            "P06",
+            "P09"
+          ],
+          "class": "SUPPORTED"
+        },
+        "consequence": {
+          "value": "Dance hoàn thành và tiny clap được chấp nhận.",
+          "paragraphs": [
+            "P09",
+            "P10"
+          ],
+          "class": "SUPPORTED"
+        },
+        "resolution_mechanism": {
+          "value": "Thỏa thuận rồi thử lại, quyền đổi mức cheering.",
+          "paragraphs": [
+            "P06",
+            "P12"
+          ],
+          "class": "SUPPORTED"
+        },
+        "emotional_payoff": {
+          "value": "Có thể nhận support theo cách mình muốn; support không bị cấm.",
+          "paragraphs": [
+            "P10",
+            "P12"
+          ],
+          "class": "HYPOTHESIS"
+        },
+        "humor_mechanism": {
+          "value": "Hai fingertips clap nhỏ; open hands cho excess cheer.",
+          "paragraphs": [
+            "P09",
+            "P11"
+          ],
+          "class": "SUPPORTED"
+        },
+        "educational_function": {
+          "value": "Vignette về responsiveness có thể nổi hơn comedy; không explicit moral.",
+          "paragraphs": [
+            "P06",
+            "P12"
+          ],
+          "class": "HYPOTHESIS"
+        },
+        "world_mechanic": {
+          "value": "Body action và timing; không world mechanic riêng.",
+          "paragraphs": [
+            "P01",
+            "P03"
+          ],
+          "class": "SUPPORTED"
+        },
+        "relationship_dynamic": {
+          "value": "Performer/audience; request và reassurance khác register giữa hai bản.",
+          "paragraphs": [
+            "P04",
+            "P06",
+            "P10"
+          ],
+          "class": "SUPPORTED"
+        },
+        "ending_type": {
+          "value": "Loop mở: lại first step, kết quả lần lớn hơn chưa có.",
+          "paragraphs": [
+            "P12",
+            "P13"
+          ],
+          "class": "SUPPORTED"
+        }
+      },
+      "limits": "Structured editorial coding by exposed coordinator; not independent audience evidence. Fingerprint resemblance does not establish copying or cause."
+    }
+  ],
+  "family_summaries": [
+    {
+      "family": "Hat",
+      "versions": [
+        "S01",
+        "S06"
+      ],
+      "engine": "Portrait/visibility constraint; identity-bearing prop; pose/image payoff."
+    },
+    {
+      "family": "After You",
+      "versions": [
+        "S02",
+        "S05"
+      ],
+      "engine": "Reciprocal courtesy blocks common goal; role division; changed-context callback."
+    },
+    {
+      "family": "Quiet Cheer",
+      "versions": [
+        "S03",
+        "S08"
+      ],
+      "engine": "Performance interrupted by support; negotiated response; tiny physical gag and repeat."
+    },
+    {
+      "family": "Cloud",
+      "versions": [
+        "S04",
+        "S07"
+      ],
+      "engine": "Stopping shared activity; continued connection; future-facing closure."
+    }
+  ],
+  "shared_scaffold": "Two friends + small everyday task + adjustment through words/actions + warm ending. Shared scaffold is observed; cause/control attribution deferred until mapping is opened after independent review freeze.",
+  "not_inferred": [
+    "audience boredom",
+    "world originality clearance",
+    "successful series engine",
+    "systemic cause",
+    "measured humor"
+  ]
+}
