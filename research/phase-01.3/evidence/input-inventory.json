@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-02",
+  "master_task_sha256": "685a9431eab42726fb7f7cc588759463ee3e002f8690cc9346257f54f155db7c",
+  "round02_file_count": 105,
+  "reviewed_baseline": "96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c",
+  "papercraft_head": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+  "papercraft_preexisting_status": [
+    " M docs/flagship-014-full/session-recovery.md",
+    "?? docs/flagship-014-full/preview-review-r1.md",
+    "?? films/nguoi-viet-phan-tiep-theo/full-film/camera-timeline.json",
+    "?? films/nguoi-viet-phan-tiep-theo/full-film/storyboard.md"
+  ],
+  "scope": "Round02 semantic documents/full stories/reviews, structured evidence and frozen duplicate packet bindings; K01–K10/P01–P08/FM01–FM11 and current historical limitations. No raw session logs or new market research."
+}
