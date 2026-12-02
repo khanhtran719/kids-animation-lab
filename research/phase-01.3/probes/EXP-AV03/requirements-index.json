@@ -1,0 +1,68 @@
+{
+  "schema_version": "0.1",
+  "required_cast": [
+    "Etta",
+    "Whale"
+  ],
+  "demands": [
+    {
+      "id": "D01",
+      "category": "Characters",
+      "requirement": "Etta eyes/hands; tiny whale silhouette/eye/fins/tail qua wool/paint/depth",
+      "capability_ids": [
+        "CAP02",
+        "CAP03",
+        "CAP09"
+      ],
+      "verification": "Identity sheet/test card candidate, chưa chốt asset design"
+    },
+    {
+      "id": "D02",
+      "category": "Props/materials",
+      "requirement": "Blue-striped sock, red ribbon, blue scarf, white-margin book, painted ocean/cliffs/ship; floor/table context",
+      "capability_ids": [
+        "CAP06",
+        "CAP09",
+        "CAP13"
+      ],
+      "verification": "Giữ source colors và surface contacts; no paid assets"
+    },
+    {
+      "id": "D03",
+      "category": "Transitions",
+      "requirement": "Red/white block; blue contact enables crossing; one whale; wave response follows dive",
+      "capability_ids": [
+        "CAP04",
+        "CAP09"
+      ],
+      "verification": "2.5D mask/card states hoặc mesh option cần microtrial; không thay bằng cut"
+    },
+    {
+      "id": "D04",
+      "category": "Rendering/camera",
+      "requirement": "Wool→paint overlap, living waves/ship/circle; readable spatial anchors và accessible redundant cues",
+      "capability_ids": [
+        "CAP05",
+        "CAP09",
+        "CAP15"
+      ],
+      "verification": "No fluid-simulation mandate; no flattening wonder into static picture"
+    },
+    {
+      "id": "D05",
+      "category": "Audio",
+      "requirement": "Four source utterances, soft bump/swim/wave; no narration; music optional",
+      "capability_ids": [
+        "CAP10"
+      ],
+      "verification": "Englishvoice natural; sound không được là sole boundary cue"
+    }
+  ],
+  "invariant_summary": "Wonder qua một quy luật được khám phá và một thế giới trong sách trở nên sống động.",
+  "safety_ids": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "budget_proposed_active_hours": 10
+}

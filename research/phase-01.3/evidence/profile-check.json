@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-02",
+  "kind": "Read-only in-memory profile check; no profile or upstream edits",
+  "existing_example_result": {
+    "status": "CANDIDATE",
+    "audience": {
+      "age_band": "4-6",
+      "max_age": 6,
+      "min_age": 5
+    }
+  },
+  "user_brief_5_7_result": {
+    "accepted": false,
+    "error": "age interval outside production age band"
+  },
+  "note": "Existing design-only example is not an approved production profile; no automatic audience substitution authorized."
+}

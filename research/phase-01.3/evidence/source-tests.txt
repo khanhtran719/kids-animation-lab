@@ -1,0 +1,13 @@
+✔ registry preserves definition and rejects duplicate instances, unknown variants and dependency cycles (2.574541ms)
+✔ two explicit proportions, contact anchor offset and absolute seek reset (2.075291ms)
+✔ paper construction preserves seed order and rear paint, without setting channel colors (0.322625ms)
+✔ absolute reach and ownership persist across cuts and reverse seek (2.960541ms)
+✔ camera preserves authored endpoints and evaluates speed within shots only (1.168084ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 149.91825

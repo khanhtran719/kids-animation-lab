@@ -1,0 +1,66 @@
+{
+  "schema_version": "0.1",
+  "required_cast": [
+    "Clover",
+    "Tortoise"
+  ],
+  "demands": [
+    {
+      "id": "D01",
+      "category": "Characters/rig",
+      "requirement": "Clover paw/ear intent và rùa bốn chân/head/reach; thiết kế pending",
+      "capability_ids": [
+        "CAP02",
+        "CAP03"
+      ],
+      "verification": "Animal pose/path card trước sequence; không reuse humanoid nguyên xi"
+    },
+    {
+      "id": "D02",
+      "category": "Props/environment",
+      "requirement": "Cloth, two cups, plate/sandwiches, jug/daisies, basket/lettuce, stool; clear garden path",
+      "capability_ids": [
+        "CAP06",
+        "CAP13"
+      ],
+      "verification": "Registry instances, anchors và scale; lightweight stylisation là option"
+    },
+    {
+      "id": "D03",
+      "category": "Action/ownership",
+      "requirement": "Basket arm→mai→grass; leaf basket→mouth; cups/jug/cloth→grass; picnic rotates coherently",
+      "capability_ids": [
+        "CAP04",
+        "CAP07"
+      ],
+      "verification": "Authored path/contact groups có thể; physics không là requirement"
+    },
+    {
+      "id": "D04",
+      "category": "Rendering/camera",
+      "requirement": "Khăn giấu body khỏi Clover, không giấu cue khỏi audience; soft face light, đồ không xuyên nhau",
+      "capability_ids": [
+        "CAP05",
+        "CAP07"
+      ],
+      "verification": "Mỗi beat xem eye-line và load footprint; không orbit thay action"
+    },
+    {
+      "id": "D05",
+      "category": "Audio",
+      "requirement": "No dialogue/narration; shuffle, soft contact, leaf crunch, garden tone; sparse music optional",
+      "capability_ids": [
+        "CAP10",
+        "CAP12"
+      ],
+      "verification": "SFX có provenance và sync; fully silent copy diagnostic riêng"
+    }
+  ],
+  "invariant_summary": "Physical comedy từ organiser hiểu sai một sinh vật ham rau; không lời giải thích.",
+  "safety_ids": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "budget_proposed_active_hours": 8
+}

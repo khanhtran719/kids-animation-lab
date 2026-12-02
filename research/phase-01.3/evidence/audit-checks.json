@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-02",
+  "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+  "checks": [
+    {
+      "command": "node --test tests/runtime_assets.test.mjs tests/runtime_motion.test.mjs",
+      "exit_code": 0,
+      "tests": 5,
+      "pass": 5,
+      "scope": "Registry/primitive construction/rig proportions/anchor arithmetic/reach/ownership/camera fixtures. No rendered kids scenario; no physics or emotion proof."
+    },
+    {
+      "command": "python3 -B in-memory resolve on four existing profile layers, then explicit audience.max_age override to 7",
+      "exit_code": 0,
+      "expected_rejection": "age interval outside production age band",
+      "scope": "Existing design-only example resolves to age5–6; user5–7 rejected without editing any upstream file."
+    }
+  ],
+  "no_upstream_mutations": true,
+  "no_render": true,
+  "no_network_or_dependencies": true
+}

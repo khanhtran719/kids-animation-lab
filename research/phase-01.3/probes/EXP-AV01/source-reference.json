@@ -1,0 +1,19 @@
+{
+  "experiment_id": "EXP-AV01",
+  "story_id": "C01",
+  "source_repository": "https://github.com/khanhtran719/kids-animation-lab",
+  "source_commit": "96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c",
+  "source_path": "research/phase-01.2/ai-text-round-02/edited-stories/C01.md",
+  "source_revision": "Round02 edited candidate frozen before comparative and Red Team",
+  "source_sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d",
+  "primary_range": [
+    "P04",
+    "P12"
+  ],
+  "reading_context": "Full story read; C01 includes P03 setup and P13–P14 exit safeguard, C06 requires prior-context card, C05 includes P02–P06 visual opening context",
+  "approval": "ADAPTATION_AUTHORIZED_BY_USER; PRODUCTION_AND_HUMAN_ACCEPTANCE_PENDING",
+  "adaptation_revision": "1.0.0",
+  "sequence_scope": "C01 P03–P14; primary experiment P04–P12, no P15–P17 ending",
+  "necessary_context": "Opening đã có picnic và giỏ rau như P01–P02. Source P03 được đưa vào đầu để audience biết hơn Clover; P13–P14 là exit context. Không cần context card hoặc lời dẫn.",
+  "known_limitations": "No AV or human validation. Exact source is immutable; staging details classified separately in creative-intent and continuity/safety documents."
+}

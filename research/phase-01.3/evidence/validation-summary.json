@@ -1,0 +1,3661 @@
+{
+  "date": "2026-12-03",
+  "scope": "Coordinator static source/package checks; not independent content or AV validation",
+  "baseline_preserved_count": 362,
+  "checks": [
+    {
+      "check": "preserve:AGENTS.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:docs/research-methodology.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:docs/source-verification-policy.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:knowledge/candidate-insights.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:knowledge/knowledge-index.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:patterns/creative-pattern-catalog.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:patterns/narrative-failure-mode-catalog.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/calibration/calibration-cases.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/calibration/calibration-cases.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/calibration/calibration-disagreements.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/calibration/calibration-metrics.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/calibration/calibration-protocol.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/calibration/framework-freeze-record.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/calibration/framework-freeze-v0.2.0.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/calibration/reviewer-A-v0.2.0.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/calibration/reviewer-A-v0.2.1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/calibration/reviewer-B-v0.2.0.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/calibration/reviewer-B-v0.2.1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/calibration/reviewer-calibration-results.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/calibration/targeted-recheck-cases.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-001/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-001/narrative-fingerprint.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-002/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-002/narrative-fingerprint.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-003/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-003/narrative-fingerprint.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-004/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-004/narrative-fingerprint.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-005/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-005/narrative-fingerprint.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-006/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-006/narrative-fingerprint.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-007/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-007/narrative-fingerprint.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-008/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-008/narrative-fingerprint.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-009/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-009/narrative-fingerprint.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-010/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-010/narrative-fingerprint.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-011/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-011/narrative-fingerprint.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-012/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/CASE-012/narrative-fingerprint.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/corpus-admission-policy.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/corpus-coverage-matrix.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/corpus-index.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/corpus/source-register.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/frameworks/animation-corpus-framework-v0.2.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/frameworks/criterion-operational-definitions.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/frameworks/criterion-overlap-matrix.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/frameworks/evidence-classification-standard.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/frameworks/framework-version-mapping.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/SHA256SUMS.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/animation-corpus-analysis.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/animation-corpus-validation.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/audience-and-policy-validation.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/business-sensitivity.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/concept-reassessment.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/corpus-18-criterion-mapping.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/corpus-validation.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/arithmetic-validation.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/baseline-inventory.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/concept-score-check.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/corpus-criteria-images/01-criteria-01-07.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/corpus-criteria-images/02-criteria-08-13.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/corpus-criteria-images/03-criteria-14-18.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/corpus-criteria-images/04-fictional-example.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/corpus-criteria-images/05-fictional-example-analysis.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/corpus-criteria-images/06-proposed-criteria-19-30.png",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/corpus-criteria-sources.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/criteria-update-validation.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/final-preservation-check.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/package-validation.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/papercraft-ffprobe.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/papercraft-node-tests.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/pre-criteria-update-SHA256SUMS.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/red-team-events-retry.jsonl",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/red-team-events.jsonl",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/red-team-execution.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/red-team-input.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/red-team-raw.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/red-team-request.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/red-team-stderr-retry.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/red-team-stderr.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/repository-snapshots.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/web-access-log-addendum.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/web-access-log.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/evidence/web-policy1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/independent-red-team-report.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/market-channel-validation.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/market-data-validation.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/papercraft-validation.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/phase-00.1-final-decision.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/phase-00.1-validation-summary.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/phase-01-execution-brief.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/research-corrections.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00.1/unresolved-questions.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/SHA256SUMS.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/agent-catalog-proposal.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/animation-corpus-analysis.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/audience-segmentation.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/business-scenario-model.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/business-scenarios.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/child-development-research.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/child-safety-framework.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/competitor-dataset.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/content-opportunity-matrix.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/corpus-index.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/decision-log.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/executive-summary.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/final-recommendation.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/global-market-research.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/implementation-roadmap.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/independent-red-team-review.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/narrative-pattern-catalog.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/papercraft-feasibility.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/papercraft-handoff-contract.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/production-economics.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/proposed-lab-architecture.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/quality-rubric-proposal.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/repository-audit.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/research-experiment-plan.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/research-status.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/reuse-matrix.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/risk-register.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/series-concept-catalog.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/series-development-system.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/shortlisted-series.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/skill-catalog-proposal.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/source-register.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/workflow-and-quality-gates.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/writing-standards-proposal.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-00/youtube-policy-and-compliance.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/audiovisual-access-report.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/baseline-verification.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/creative-red-team-report.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/deliverable-map.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/evidence-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/finding-disposition-register.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/findings-register.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/follow-up/calibration-cases.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/follow-up/calibration-input-binding.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/follow-up/calibration-metrics.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/follow-up/calibration-protocol.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/follow-up/calibration-results.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/follow-up/coordinator-precode.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/follow-up/evidence-intake.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/follow-up/evidence-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/follow-up/package-validation.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/follow-up/qa-input-binding.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/follow-up/resource-usage.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/follow-up/reviews/calibration-A.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/follow-up/reviews/calibration-B.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/follow-up/reviews/current-final-recheck.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/follow-up/reviews/execution-receipts.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/follow-up/scope.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/follow-up/validation-summary.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/independent-research-review.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/legacy-evidence-sharing-audit.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/package-validation.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/phase-00.1-material-recheck.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/phase-01.1-acceptance-report.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/phase-01.1-execution-plan.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/phase-01.1-executive-summary.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/phase-01.1-final-report.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/phase-01.2-execution-proposal-v2.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/phase-01.2-execution-proposal.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/proposal-v2-validation.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/qa-reconciliation.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/resource-usage-final.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/resource-usage-report.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/reviews/creative-red-team-independent.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/reviews/current-final-qa-independent.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/reviews/execution-receipts.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/reviews/material-recheck-independent.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/reviews/post-qa-version-binding.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/revision-log.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/source-intake/shaun-channel-2026-12-02.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/source-intake/shaun-local-clip-2026-12-02.evidence.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/source-intake/shaun-local-clip-2026-12-02.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.1/source-intake/shaun-observer-clarification-2026-12-02.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/baseline-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/baseline-stories.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/closure-validation.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/craft-and-entertainment-analysis.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/creative-review-rubric.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/evaluation-protocol.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/executive-summary.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/final-review-report.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/findings-reconciliation.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/improvement-plan.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/independent-red-team-review.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/individual-story-reviews.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/initial-review-freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/narrative-diversity-and-root-causes.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/narrative-fingerprints.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/pairwise-comparison.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/pre-review-freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/production-feasibility-review.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/production-source-closure.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/production-source-snapshot.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/red-team-input-freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/red-team-output-freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/review-executions/CR01-CRAFT.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/review-executions/CR01-CREATIVE.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/review-executions/CR01-REDTEAM.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/review-executions/execution-receipts.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/review-executions/packets/CR01-CRAFT.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/review-executions/packets/CR01-CREATIVE.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/review-executions/packets/CR01-REDTEAM.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/review-scope.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/round-02-experiment-proposal.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/score-record.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/creative-review/targeted-revision-examples.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/human-reading/R1-reading-packet-v2.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/human-reading/R1-reading-packet.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/human-reading/R2-reading-packet-v2.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/human-reading/R2-reading-packet.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/human-reading/packet-bindings-v2.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/human-reading/packet-bindings.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/input-freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/inputs.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/protocol.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/results-and-handoff.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/reviews/P012-AI-ENGLISH-v1.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/reviews/execution-receipts.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/reviews/packets/P012-AI-ENGLISH.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/reviews/packets/P012-AI-STORY.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/revision-log.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/revision-v3/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/revision-v3/candidate-freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/revision-v3/changes-for-reader.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/revision-v3/human-reading/R1-reading-packet-v3.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/revision-v3/human-reading/R2-reading-packet-v3.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/revision-v3/human-reading/packet-bindings.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/revision-v3/review-disposition.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/revision-v3/reviews/V3-COMPARATIVE.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/revision-v3/reviews/condition-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/revision-v3/reviews/execution-receipt.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/revision-v3/reviews/packets/V3-COMPARATIVE.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/revision-v3/revision-record.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/revision-v3/scope-and-editorial-decisions.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/revision-v3/stories-v3.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/revision-v3/validation-summary.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/shared-drafts.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/stories-v1.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/stories-v2.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/story-freeze-v1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/story-freeze-v2.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-01/validation-record.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/analysis/character-and-dialogue-analysis.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/analysis/future-capability-requirements.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/analysis/knowledge-methodology-assessment.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/analysis/narrative-diversity-analysis.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/analysis/narrative-fingerprints.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/analysis/production-feasibility.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/benchmark-protocol.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/creative-briefs.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/edited-stories/C01.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/edited-stories/C02.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/edited-stories/C03.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/edited-stories/C04.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/edited-stories/C05.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/edited-stories/C06.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/C01-author-delivery.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/C02-author-delivery.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/C03-author-delivery.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/C04-author-delivery.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/C05-author-delivery.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/C06-author-delivery.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/R02-COMPARE-output-freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/R02-CRAFT-output-freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/R02-LANGUAGE-output-freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/R02-REDTEAM-output-freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/author-packets/C01.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/author-packets/C02.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/author-packets/C03.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/author-packets/C04.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/author-packets/C05.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/author-packets/C06.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/comparative-input-freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/comparative-mapping.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/draft-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/edited-candidates.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/editorial-change-record.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/execution-notes.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/execution-receipts/R02-AUTHOR-C01-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/execution-receipts/R02-AUTHOR-C01-attempt-2.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/execution-receipts/R02-AUTHOR-C02-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/execution-receipts/R02-AUTHOR-C02-attempt-2.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/execution-receipts/R02-AUTHOR-C03-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/execution-receipts/R02-AUTHOR-C03-attempt-2.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/execution-receipts/R02-AUTHOR-C04-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/execution-receipts/R02-AUTHOR-C05-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/execution-receipts/R02-AUTHOR-C06-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/execution-receipts/R02-COMPARE-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/execution-receipts/R02-CRAFT-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/execution-receipts/R02-LANGUAGE-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/execution-receipts/R02-REDTEAM-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/final-integration.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/first-assessment-freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/first-review-input-freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/frozen-inputs.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/input-inventory.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/package-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/production-source-snapshot.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/redteam-input-freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/resource-usage.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/resumption-baseline.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/review-packets/R02-COMPARE.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/review-packets/R02-CRAFT.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/review-packets/R02-LANGUAGE.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/review-packets/R02-REDTEAM.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/reviewer-instructions/R02-COMPARE.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/reviewer-instructions/R02-CRAFT.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/reviewer-instructions/R02-LANGUAGE.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/evidence/static-validation.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/final-report.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/first-drafts/C01.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/first-drafts/C02.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/first-drafts/C03.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/first-drafts/C04.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/first-drafts/C05.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/first-drafts/C06.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/human-reading/comparative-reading-packet.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/human-reading/edited-stories-reading-packet.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/human-reading/first-drafts-reading-packet.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/human-reading/reading-guide.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/reviews/comparative-editorial-review.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/reviews/comparative-scorecard.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/reviews/comparative-summary.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/reviews/creative-scorecard.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/reviews/first-draft-review.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/reviews/independent-red-team.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/reviews/raw/R02-COMPARE-message-parts.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/reviews/raw/R02-COMPARE.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/reviews/raw/R02-CRAFT-message-parts.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/reviews/raw/R02-CRAFT.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/reviews/raw/R02-LANGUAGE-message-parts.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/reviews/raw/R02-LANGUAGE.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/reviews/raw/R02-REDTEAM-message-parts.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/reviews/raw/R02-REDTEAM.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/ai-text-round-02/reviews/score-summary.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/readiness/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/readiness/calibration-inputs.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/readiness/reader-guide.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/phase-01.2/readiness/readiness-validation.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/synthesis/counterexample-register.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/synthesis/creative-direction-challenge-and-language-review.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/synthesis/creative-direction-reassessment.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/synthesis/cross-case-comparative-analysis.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/synthesis/evidence-to-knowledge-map.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/synthesis/literature-and-transfer-limits.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/synthesis/production-transfer-note.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "preserve:research/synthesis/reference-to-original-creative-transfer.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "source commit bytes:C01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "source commit bytes:C06",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "source commit bytes:C05",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "manifest schema:EXP-AV01",
+      "status": "PASS",
+      "detail": "All used validation keywords checked with stdlib; no third-party validator installed."
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.2/ai-text-round-02/edited-stories/C01.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/probes/EXP-AV01/adapted-sequence.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/probes/EXP-AV01/performance-and-storyboard.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/probes/EXP-AV01/continuity-and-safety.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/probes/EXP-AV01/continuity-and-safety.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/probes/EXP-AV01/experiment-protocol.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/probes/EXP-AV01/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/probes/EXP-AV01/adapted-sequence.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/probes/EXP-AV01/beat-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/probes/EXP-AV01/continuity-and-safety.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/probes/EXP-AV01/creative-intent.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/probes/EXP-AV01/experiment-protocol.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/probes/EXP-AV01/performance-and-storyboard.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/probes/EXP-AV01/production-requirements.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/probes/EXP-AV01/requirements-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/probes/EXP-AV01/source-reference.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/probes/EXP-AV01/visual-comedy-design.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/handoff-contract-v0.1.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/handoff-contract.schema.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/audiovisual-review-rubric.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/production-feedback-contract.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/papercraft-capability-audit.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/phase-01.3.2-production-brief.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV01:research/phase-01.3/experiment-portfolio.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "manifest complete file set:EXP-AV01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "revision binding:EXP-AV01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "source binding:EXP-AV01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV01:A1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV01:A1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV01:A1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV01:A1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV01:A2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV01:A2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV01:A2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV01:A2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV01:A3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV01:A3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV01:A3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV01:A3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV01:A4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV01:A4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV01:A4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV01:A4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV01:A5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV01:A5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV01:A5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV01:A5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV01:A6",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV01:A6",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV01:A6",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV01:A6",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV01:A7",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV01:A7",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV01:A7",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV01:A7",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV01:A8",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV01:A8",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV01:A8",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV01:A8",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV01:A9",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV01:A9",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV01:A9",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV01:A9",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV01:A10",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV01:A10",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV01:A10",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV01:A10",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "duration sum:EXP-AV01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "unique beat IDs:EXP-AV01",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "manifest schema:EXP-AV02",
+      "status": "PASS",
+      "detail": "All used validation keywords checked with stdlib; no third-party validator installed."
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.2/ai-text-round-02/edited-stories/C06.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/probes/EXP-AV02/adapted-sequence.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/probes/EXP-AV02/performance-and-storyboard.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/probes/EXP-AV02/continuity-and-safety.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/probes/EXP-AV02/continuity-and-safety.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/probes/EXP-AV02/experiment-protocol.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/probes/EXP-AV02/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/probes/EXP-AV02/adapted-sequence.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/probes/EXP-AV02/beat-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/probes/EXP-AV02/continuity-and-safety.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/probes/EXP-AV02/creative-intent.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/probes/EXP-AV02/emotional-performance-design.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/probes/EXP-AV02/experiment-protocol.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/probes/EXP-AV02/performance-and-storyboard.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/probes/EXP-AV02/production-requirements.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/probes/EXP-AV02/requirements-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/probes/EXP-AV02/source-reference.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/handoff-contract-v0.1.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/handoff-contract.schema.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/audiovisual-review-rubric.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/production-feedback-contract.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/papercraft-capability-audit.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/phase-01.3.2-production-brief.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV02:research/phase-01.3/experiment-portfolio.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "manifest complete file set:EXP-AV02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "revision binding:EXP-AV02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "source binding:EXP-AV02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV02:E1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV02:E1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV02:E1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV02:E1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV02:E2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV02:E2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV02:E2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV02:E2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV02:E3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV02:E3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV02:E3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV02:E3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV02:E4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV02:E4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV02:E4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV02:E4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV02:E5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV02:E5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV02:E5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV02:E5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV02:E6",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV02:E6",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV02:E6",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV02:E6",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV02:E7",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV02:E7",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV02:E7",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV02:E7",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "duration sum:EXP-AV02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "unique beat IDs:EXP-AV02",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "manifest schema:EXP-AV03",
+      "status": "PASS",
+      "detail": "All used validation keywords checked with stdlib; no third-party validator installed."
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.2/ai-text-round-02/edited-stories/C05.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/probes/EXP-AV03/adapted-sequence.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/probes/EXP-AV03/performance-and-storyboard.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/probes/EXP-AV03/continuity-and-safety.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/probes/EXP-AV03/continuity-and-safety.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/probes/EXP-AV03/experiment-protocol.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/probes/EXP-AV03/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/probes/EXP-AV03/adapted-sequence.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/probes/EXP-AV03/beat-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/probes/EXP-AV03/continuity-and-safety.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/probes/EXP-AV03/creative-intent.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/probes/EXP-AV03/experiment-protocol.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/probes/EXP-AV03/performance-and-storyboard.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/probes/EXP-AV03/production-requirements.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/probes/EXP-AV03/requirements-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/probes/EXP-AV03/source-reference.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/probes/EXP-AV03/world-mechanic-specification.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/probes/EXP-AV03/world-state-transitions.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/handoff-contract-v0.1.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/handoff-contract.schema.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/audiovisual-review-rubric.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/production-feedback-contract.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/papercraft-capability-audit.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/phase-01.3.2-production-brief.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "hash:EXP-AV03:research/phase-01.3/experiment-portfolio.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "manifest complete file set:EXP-AV03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "revision binding:EXP-AV03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "source binding:EXP-AV03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV03:W1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV03:W1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV03:W1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV03:W1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV03:W2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV03:W2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV03:W2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV03:W2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV03:W3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV03:W3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV03:W3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV03:W3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV03:W4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV03:W4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV03:W4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV03:W4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV03:W5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV03:W5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV03:W5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV03:W5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV03:W6",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV03:W6",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV03:W6",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV03:W6",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV03:W7",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV03:W7",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV03:W7",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV03:W7",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "paragraph mapping:EXP-AV03:W8",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "screen text matches beat:EXP-AV03:W8",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "required beat semantics:EXP-AV03:W8",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "beat clock:EXP-AV03:W8",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "duration sum:EXP-AV03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "unique beat IDs:EXP-AV03",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "world transition:W-T1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "world transition:W-T2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "world transition:W-T3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "world transition:W-T4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "world transition:W-T5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "world transition:W-T6",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "world transition:W-T7",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "world ending",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:execution-plan.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:production-feedback-contract.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:papercraft-capability-audit.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:papercraft-capability-audit.md:evidence/source-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:papercraft-capability-audit.md:evidence/upstream-source-excerpts.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:papercraft-capability-audit.md:evidence/audit-checks.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:papercraft-capability-audit.md:evidence/profile-check.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:papercraft-capability-audit.md:evidence/input-inventory.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:papercraft-capability-audit.md:evidence/upstream-drift-check.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:experiment-portfolio.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:experiment-portfolio.md:source-freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:experiment-portfolio.md:probes/EXP-AV01/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:experiment-portfolio.md:probes/EXP-AV02/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:experiment-portfolio.md:probes/EXP-AV03/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:experiment-portfolio.md:fallback/EXP-AV03B-proposal.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:experiment-portfolio.md:phase-01.3.2-production-brief.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:handoff-contract.schema.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:handoff-contract.schema.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:audiovisual-review-rubric.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:source-freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:source-freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:handoff-contract-v0.1.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:handoff-contract-v0.1.md:handoff-contract.schema.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:handoff-contract-v0.1.md:production-feedback-contract.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:phase-01.3.2-production-brief.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:phase-01.3.2-production-brief.md:probes/EXP-AV01/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:phase-01.3.2-production-brief.md:probes/EXP-AV02/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:phase-01.3.2-production-brief.md:probes/EXP-AV03/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:phase-01.3.2-production-brief.md:handoff-contract-v0.1.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:phase-01.3.2-production-brief.md:papercraft-capability-audit.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:phase-01.3.2-production-brief.md:audiovisual-review-rubric.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:phase-01.3.2-production-brief.md:production-feedback-contract.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV01/continuity-and-safety.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV01/visual-comedy-design.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV01/production-requirements.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/production-requirements.md:../../papercraft-capability-audit.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV01/experiment-protocol.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/experiment-protocol.md:../../audiovisual-review-rubric.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/experiment-protocol.md:../../production-feedback-contract.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:probes/EXP-AV01/source-reference.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV01/source-reference.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV01/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/README.md:adapted-sequence.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/README.md:creative-intent.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/README.md:visual-comedy-design.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/README.md:beat-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/README.md:performance-and-storyboard.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/README.md:production-requirements.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/README.md:continuity-and-safety.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/README.md:experiment-protocol.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/README.md:source-reference.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/README.md:requirements-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/README.md:handoff-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/README.md:../../handoff-contract-v0.1.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/README.md:../../papercraft-capability-audit.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/README.md:../../audiovisual-review-rubric.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/README.md:../../phase-01.3.2-production-brief.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV01/creative-intent.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:probes/EXP-AV01/beat-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV01/beat-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV01/performance-and-storyboard.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/performance-and-storyboard.md:beat-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV01/adapted-sequence.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/adapted-sequence.md:source-reference.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/adapted-sequence.md:beat-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV01/adapted-sequence.md:creative-intent.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:probes/EXP-AV01/requirements-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV01/requirements-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:probes/EXP-AV01/handoff-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV01/handoff-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV02/continuity-and-safety.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV02/production-requirements.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/production-requirements.md:../../papercraft-capability-audit.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV02/experiment-protocol.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/experiment-protocol.md:../../audiovisual-review-rubric.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/experiment-protocol.md:../../production-feedback-contract.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV02/emotional-performance-design.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:probes/EXP-AV02/source-reference.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV02/source-reference.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV02/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/README.md:adapted-sequence.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/README.md:creative-intent.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/README.md:emotional-performance-design.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/README.md:beat-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/README.md:performance-and-storyboard.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/README.md:production-requirements.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/README.md:continuity-and-safety.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/README.md:experiment-protocol.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/README.md:source-reference.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/README.md:requirements-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/README.md:handoff-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/README.md:../../handoff-contract-v0.1.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/README.md:../../papercraft-capability-audit.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/README.md:../../audiovisual-review-rubric.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/README.md:../../phase-01.3.2-production-brief.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV02/creative-intent.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:probes/EXP-AV02/beat-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV02/beat-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV02/performance-and-storyboard.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/performance-and-storyboard.md:beat-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV02/adapted-sequence.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/adapted-sequence.md:source-reference.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/adapted-sequence.md:beat-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV02/adapted-sequence.md:creative-intent.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:probes/EXP-AV02/requirements-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV02/requirements-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:probes/EXP-AV02/handoff-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV02/handoff-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV03/world-mechanic-specification.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/world-mechanic-specification.md:world-state-transitions.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV03/continuity-and-safety.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:probes/EXP-AV03/world-state-transitions.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV03/world-state-transitions.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV03/production-requirements.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/production-requirements.md:../../papercraft-capability-audit.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV03/experiment-protocol.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/experiment-protocol.md:../../audiovisual-review-rubric.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/experiment-protocol.md:../../production-feedback-contract.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:probes/EXP-AV03/source-reference.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV03/source-reference.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV03/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/README.md:adapted-sequence.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/README.md:creative-intent.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/README.md:world-mechanic-specification.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/README.md:beat-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/README.md:performance-and-storyboard.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/README.md:production-requirements.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/README.md:continuity-and-safety.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/README.md:experiment-protocol.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/README.md:source-reference.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/README.md:requirements-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/README.md:handoff-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/README.md:../../handoff-contract-v0.1.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/README.md:../../papercraft-capability-audit.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/README.md:../../audiovisual-review-rubric.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/README.md:../../phase-01.3.2-production-brief.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV03/creative-intent.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:probes/EXP-AV03/beat-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV03/beat-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV03/performance-and-storyboard.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/performance-and-storyboard.md:beat-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV03/adapted-sequence.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/adapted-sequence.md:source-reference.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/adapted-sequence.md:beat-map.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:probes/EXP-AV03/adapted-sequence.md:creative-intent.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:probes/EXP-AV03/requirements-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV03/requirements-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:probes/EXP-AV03/handoff-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:probes/EXP-AV03/handoff-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:evidence/audit-checks.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/audit-checks.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:evidence/source-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/source-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:evidence/input-inventory.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/input-inventory.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:evidence/baseline-preservation.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/baseline-preservation.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:evidence/profile-check.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/profile-check.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:evidence/upstream-drift-check.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/upstream-drift-check.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/upstream-source-excerpts.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/source-tests.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:fallback/EXP-AV03B-proposal.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "authorized paths only",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "pass": 729,
+  "fail": 0,
+  "not_run": [
+    "Animation render",
+    "English voice/performance",
+    "Human/adult observations",
+    "Audience validation",
+    "General JSON Schema standards conformance suite"
+  ]
+}

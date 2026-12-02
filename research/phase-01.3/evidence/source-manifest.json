@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-02",
+  "repository": "https://github.com/khanhtran719/papercraft-studio",
+  "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+  "files": [
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "AGENTS.md",
+      "sha256": "dabe237685a4a9733330caf4a5214c660984804f5076e191e4ef682866e8776f",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "README.md",
+      "sha256": "af5b8dee877cc56dbbe9f019d5610f1e2edcea99aa9fab4f091e03710fd20e63",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "FLOW.md",
+      "sha256": "c1edf493484bf036be029eb1c9773ac8cacf20c73efc72c685b29a00a9d63026",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "runtime/README.md",
+      "sha256": "79a6ee7f8283eeb96f43e4256fe32e50bf93f7a77438982dbfb7bc2a26e4185d",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "runtime/characters/layered-rig.mjs",
+      "sha256": "54597a3b339b20864cc31f6b6b4964ad2efd1c2d62d488b75a5fa2ad957e7adb",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "runtime/animation/actions.mjs",
+      "sha256": "11f0a645a4a1b0098f9c0e9da7d782b4e98d05715a316c7597b5b2271e3b0d9f",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "runtime/animation/math.mjs",
+      "sha256": "7e2293bafb07f8d141468ada3042ccb9d97e2d39f07687227307d8a8b969ca7d",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "runtime/camera/shot.mjs",
+      "sha256": "4b71494fc0702e97d4ad345cbfb81ca64b1e7592dd5a88610194ad91ec9eee28",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "runtime/assets/paper.mjs",
+      "sha256": "64eb4bcfd9638fc1fb8f0c30816f85ecdd843f51f3644f4206de52f6d3ae8344",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "runtime/assets/registry.mjs",
+      "sha256": "85a2c1b8ce68ca7914a7a731414e12a1949771410e131812498956fe2beacc0e",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "runtime/profiles/resolver.py",
+      "sha256": "57bbf06782d413a6eb5d9fe9bba75280eebe917c16aa7627ab5e8713e246a0d1",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "runtime/timeline/compiler.py",
+      "sha256": "aa35dd308c65005f065e5a548c6a28924af26be59d49184611b2300135716f62",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "runtime/audio/production.py",
+      "sha256": "1a0912d1e5b1691b7c6521f80f163c44b17ed8a5f6c6a35b054d9c5248ab13e4",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "runtime/capture/finish.py",
+      "sha256": "106fc375c467556f5c840d0484bb6cc6248d2801b2b1a5efb91a5e9c3af43fc6",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "runtime/capture/driver.py",
+      "sha256": "b9b9e75cc69ca9b83df7483f4971212c478cab475d422613cbaccd22cadb8c72",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "runtime/capture/receipts.py",
+      "sha256": "75c11c4afa388d920368c371f377efe67895c1194d2b530cf7f0bda57b95d5b3",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "runtime/validation/media.py",
+      "sha256": "5d4f8dcf36c4fa71bbb3dabf2f5f4335d0437436a56c63c772b78a77f2353194",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "profiles/README.md",
+      "sha256": "5ae10ac6930439e8fdbb3616a00de2f8eb03fcd0351fbfb7ee4a89290cf54549",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "profiles/studio.json",
+      "sha256": "1b037543230cdb2a4e4063845ed96193170b4091410b22e6328288b21f8b1afc",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "profiles/channels/kids-animation/profile.json",
+      "sha256": "67cea96681b29ce4545fab46bf6c1f1010598c19cc5ba69ec287d07821d8e77d",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "profiles/formats/kids-story.json",
+      "sha256": "e634a0190d07b0924ac4d6f55a2f127f1b6cec4bf17ffc58461fbe9d5497a7e6",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "profiles/examples/kids-design-only.json",
+      "sha256": "1dd107c581645ea86648cfa6cd4367f743266cab7c08a79f51f14f966697e218",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "profiles/schemas/creative-profile.json",
+      "sha256": "c92cce68d9c652548a4ed439e46659047b95f7f7a71b14a9e39ed0b4ec27ebce",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "studio/contracts/creative-profile.md",
+      "sha256": "7942c974d722bb971b2ad4e8b5475fec005828e88c4cae6c2c8997096400e955",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "studio/quality-gates/README.md",
+      "sha256": "ca65fa5b8db4bc13c81058db6848de375e97c0022f48f34b623bce57c13b84e1",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "studio/role-matrix.md",
+      "sha256": "7ef21f9820d9ac1426262c930e8d17ffd977cd11162e6765abe7908d9b359975",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "studio/skill-registry.md",
+      "sha256": "370f86444e7fae959a6e8a499eb56a70dff878ae45dd27ea2b802aaf2a9a98fb",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "studio/workflows/creative-practice.md",
+      "sha256": "978827c6bd2362f88cafbb36a61efcdbe743c028a0b1c41cefbd6e8f5dcefa82",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "docs/phase-02/README.md",
+      "sha256": "18340f438e31f7bcf81ed1132de7dacda81ed9ef97c6a33a4ebd2672e37cb1d1",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "docs/phase-02/runtime-r4/README.md",
+      "sha256": "c2690a18b5e751e663f978e02d7bea5e3d01f8d327e84f42df023bdadebe1076",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "docs/phase-02/workflow-check/probe-report.md",
+      "sha256": "88e42e677a6392e76309d78f9cf8e20e8e2edabfc77b0d964c409be3169d3679",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "docs/phase-02/kids-channel-review.md",
+      "sha256": "80e37d87f3c67de389f9ef73a8528f48ea19899b865348cfa0a30de673722c19",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "library/characters/README.md",
+      "sha256": "1c584d4ec2d2a4bd16ce809e177699da4943bfb10bd19697f2607da7cf003a2a",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "tests/runtime_assets.test.mjs",
+      "sha256": "7d643e5affd22f442471ad61d8775c4c75ef0bda78c46e12804840b80f0b7016",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "tests/runtime_motion.test.mjs",
+      "sha256": "3d489da35a959d7ff42a418235749e1fe4dcb582f8262f5b5155ad842c302b52",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": "scripts/render_runtime_pilot.py",
+      "sha256": "e0316f7bca4721553e98d15c16201e9c5545d3fd87a6e5ac1c5b678cf8983769",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": ".agents/skills/cinematic-adaptation/SKILL.md",
+      "sha256": "207fad01988c6ba14a52fec23537c536e4e04cd5e9731350e808418053c7a16c",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    },
+    {
+      "repository": "papercraft-studio",
+      "commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+      "path": ".agents/skills/cinematic-continuity/SKILL.md",
+      "sha256": "999239384a2e377662e725b1c14e270f3ab05c94cf73c934eb02ab79ae484630",
+      "working_copy_equals_commit": true,
+      "evidence_type": "SOURCE_OR_DOCUMENT_INSPECTION; no new render"
+    }
+  ],
+  "limits": "Relevant inspected files match committed snapshot. Preexisting unrelated worktree edits are recorded separately; no claim entire upstream unchanged or tests prove artistic performance.",
+  "binding_limit": "File hashes bind the inspected source snapshot; only explicit audit/excerpt locators support claims, not a full review of every line in all listed files."
+}

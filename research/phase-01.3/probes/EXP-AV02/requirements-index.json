@@ -1,0 +1,65 @@
+{
+  "schema_version": "0.1",
+  "required_cast": [
+    "Em",
+    "Kit"
+  ],
+  "demands": [
+    {
+      "id": "D01",
+      "category": "Characters/acting",
+      "requirement": "Hai child characters có hand/towel/prop contacts, directed gaze và held pose; design pending",
+      "capability_ids": [
+        "CAP02",
+        "CAP04"
+      ],
+      "verification": "Pose tests cho wait/release/offer; brow controls chưa là emotion proof"
+    },
+    {
+      "id": "D02",
+      "category": "Props/environment",
+      "requirement": "Towel, old baking tray, snow remnant→thin ice, pine cone, earth heap/cave/bridge; một garden setup",
+      "capability_ids": [
+        "CAP06",
+        "CAP08",
+        "CAP13"
+      ],
+      "verification": "Authored remnant states là option, không thêm freezer set"
+    },
+    {
+      "id": "D03",
+      "category": "State/ownership",
+      "requirement": "Monotonic remnant loss; Em→tray→Em→cave; Kit→Em pine cone chỉ lúc contact",
+      "capability_ids": [
+        "CAP04",
+        "CAP08"
+      ],
+      "verification": "Không water refreeze, horn regrowth hoặc hidden replacement"
+    },
+    {
+      "id": "D04",
+      "category": "Camera/lighting",
+      "requirement": "Giữ gestures và prop readable; quiet two-person composition",
+      "capability_ids": [
+        "CAP05"
+      ],
+      "verification": "Không ép closeup, sad light hoặc camera drift tạo emotion"
+    },
+    {
+      "id": "D05",
+      "category": "Audio",
+      "requirement": "Hai exact lines; roomtone/soft slide; silence chủ động; no narration, music optional",
+      "capability_ids": [
+        "CAP10"
+      ],
+      "verification": "English audition và measured cues chỉ ở production; không dùng Narrative Vietnamese voice approval"
+    }
+  ],
+  "invariant_summary": "Care và tự chủ qua lượt chơi cuối, rồi invitation của Kit; không bài học được nói ra.",
+  "safety_ids": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "budget_proposed_active_hours": 8
+}
