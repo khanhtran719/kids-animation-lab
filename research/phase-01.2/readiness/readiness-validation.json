@@ -1,0 +1,76 @@
+{
+  "checked_date": "2026-12-02",
+  "baseline": "d05d76822d3d4f745da106e8286338b4d043040b",
+  "verification_owner": "Coordinator static validation; not independent review",
+  "scope": "Non-stimulus readiness only; generation and EXP004/EXP002 NOT_RUN; staffing UNCONFIRMED",
+  "preservation": {
+    "tracked_files_at_start": 194,
+    "unchanged_files": 193,
+    "intentional_changes": [
+      "docs/current-phase.md"
+    ],
+    "historical_packages_frozen_inputs_and_review_receipts": "All unchanged files verified against pre-task SHA256 inventory; historical manifests not rewritten"
+  },
+  "fixture_checks": {
+    "reused_fixture_count": 8,
+    "ids": [
+      "CAL01",
+      "CAL02",
+      "CAL05",
+      "CAL06",
+      "CAL08",
+      "CAL10",
+      "CAL11",
+      "EXT03"
+    ],
+    "verbatim_selected_fields": true,
+    "source_sha256_verified": true,
+    "case_type_labels_withheld": true,
+    "no_new_stimuli_or_answers": true,
+    "calibration_status": "NOT_ADMINISTERED"
+  },
+  "local_links": {
+    "targets_checked": 22,
+    "missing": [],
+    "limits": "File targets only; no external links or fragments checked"
+  },
+  "privacy": {
+    "matches": [],
+    "limits": "Heuristic scan of listed artifacts only, not certification of history or absence of secrets"
+  },
+  "trailing_whitespace": [],
+  "files": [
+    {
+      "path": "docs/current-phase.md",
+      "sha256": "3e758127a9c40ef4fc23236b104d22afe16638b5e6ec91cdf0ea006cdd704edb"
+    },
+    {
+      "path": "research/phase-01.2/readiness/README.md",
+      "sha256": "59430f9b6971648b44761239f711ff7bcca3d1f40b43a3ff10c2b43306848f61"
+    },
+    {
+      "path": "research/phase-01.2/readiness/reader-guide.md",
+      "sha256": "cae17e6fe9d6259d0f65e282798cc965d2e3b33e46bd327c14c3987cdfa0d697"
+    },
+    {
+      "path": "research/phase-01.2/readiness/calibration-inputs.json",
+      "sha256": "5c8229be2acb4ccd67afa4175a8044f6617ceabeaea1b7ddafae9a699abaf060"
+    }
+  ],
+  "record_self_hash": "Excluded; eventual Git commit binds this record",
+  "resource_limits": {
+    "readiness_allocation_hours": 1,
+    "aggregate_proposed_cap_hours": 12,
+    "actual_active_effort": "Not instrumented; no labor or billing measurement claim",
+    "human_review_effort": "NOT_STARTED",
+    "new_paid_service_or_external_messages": "None"
+  },
+  "not_run": [
+    "Stimulus generation",
+    "Reader calibration",
+    "Independent AI or human review",
+    "Original experimental comparisons",
+    "Pilot/production/upstream work",
+    "Software behavior tests: static content only"
+  ]
+}

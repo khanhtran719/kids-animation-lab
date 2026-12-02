@@ -1,0 +1,120 @@
+{
+  "version": "readiness-subset-v1",
+  "checked_date": "2026-12-02",
+  "status": "PROPOSED_SUBSET_NOT_ADMINISTERED",
+  "source_type": "REUSED_FICTIONAL_FIXTURES",
+  "limits": [
+    "No new original stimulus",
+    "Not a human calibration result",
+    "Supplied scope describes fictional evidence, not observed real media",
+    "No historical answers or expected class labels included",
+    "Selection and operational fields still require readiness alignment before execution",
+    "case_type labels omitted to avoid cueing classifications; copied evidence and target_claim remain verbatim"
+  ],
+  "fixtures": [
+    {
+      "source_path": "research/calibration/calibration-cases.json",
+      "source_sha256": "939aca3316fd37666c4a1ee9cf8ad9e118750c38114fd97ddaab27b752f14b56",
+      "source_locator": "fixture id CAL01",
+      "fixture": {
+        "id": "CAL01",
+        "criterion_id": "C07",
+        "supplied_scope": "SYNOPSIS_ONLY",
+        "evidence": "Mara removes the only support. The bridge falls because the support is gone.",
+        "target_claim": "Synopsis mô tả một quan hệ cause-and-effect giữa lựa chọn và hậu quả.",
+        "source_type": "FICTIONAL_FIXTURE"
+      }
+    },
+    {
+      "source_path": "research/calibration/calibration-cases.json",
+      "source_sha256": "939aca3316fd37666c4a1ee9cf8ad9e118750c38114fd97ddaab27b752f14b56",
+      "source_locator": "fixture id CAL02",
+      "fixture": {
+        "id": "CAL02",
+        "criterion_id": "C09",
+        "supplied_scope": "TRANSCRIPT_ONLY",
+        "evidence": "MARA: Could you hold this end?\nFINN: Yes. I can reach it.",
+        "target_claim": "Văn bản có hai lượt lời được gán cho hai nhân vật khác nhau.",
+        "source_type": "FICTIONAL_FIXTURE"
+      }
+    },
+    {
+      "source_path": "research/calibration/calibration-cases.json",
+      "source_sha256": "939aca3316fd37666c4a1ee9cf8ad9e118750c38114fd97ddaab27b752f14b56",
+      "source_locator": "fixture id CAL05",
+      "fixture": {
+        "id": "CAL05",
+        "criterion_id": "C22",
+        "supplied_scope": "SYNOPSIS_ONLY",
+        "evidence": "A cautious character volunteers to cross a narrow bridge to help a friend. Only this choice is described.",
+        "target_claim": "Tình tiết này xác nhận cá tính nhân vật nhất quán trong toàn series.",
+        "source_type": "FICTIONAL_FIXTURE"
+      }
+    },
+    {
+      "source_path": "research/calibration/calibration-cases.json",
+      "source_sha256": "939aca3316fd37666c4a1ee9cf8ad9e118750c38114fd97ddaab27b752f14b56",
+      "source_locator": "fixture id CAL06",
+      "fixture": {
+        "id": "CAL06",
+        "criterion_id": "C23",
+        "supplied_scope": "TRANSCRIPT_ONLY",
+        "evidence": "MARA: Let us draw the route first.\nFINN: I want to try walking it.\nMARA: You test the first turn; I will mark where you stop.\nFINN: Then I can show you where the cart gets stuck.",
+        "target_claim": "Trong exchange được cung cấp, mỗi nhân vật điều chỉnh một phần cách làm để đáp lại người kia.",
+        "source_type": "FICTIONAL_FIXTURE"
+      }
+    },
+    {
+      "source_path": "research/calibration/calibration-cases.json",
+      "source_sha256": "939aca3316fd37666c4a1ee9cf8ad9e118750c38114fd97ddaab27b752f14b56",
+      "source_locator": "fixture id CAL08",
+      "fixture": {
+        "id": "CAL08",
+        "criterion_id": "C27",
+        "supplied_scope": "SYNOPSIS_ONLY",
+        "evidence": "A small child climbs a tall shelf to reach a prize. The story rewards the climb. No full audiovisual evidence or safety review is supplied.",
+        "target_claim": "Có thể clearance an toàn cho trẻ vì đây chỉ là hoạt hình hài.",
+        "source_type": "FICTIONAL_FIXTURE"
+      }
+    },
+    {
+      "source_path": "research/calibration/calibration-cases.json",
+      "source_sha256": "939aca3316fd37666c4a1ee9cf8ad9e118750c38114fd97ddaab27b752f14b56",
+      "source_locator": "fixture id CAL10",
+      "fixture": {
+        "id": "CAL10",
+        "criterion_id": "C26",
+        "supplied_scope": "TRANSCRIPT_ONLY",
+        "evidence": "Transcript fragment: I found it! No speaker tone, audio, music track or timing.",
+        "target_claim": "Vai trò âm nhạc trong đoạn đã biết và có thể đánh giá từ evidence hiện có.",
+        "source_type": "FICTIONAL_FIXTURE"
+      }
+    },
+    {
+      "source_path": "research/calibration/calibration-cases.json",
+      "source_sha256": "939aca3316fd37666c4a1ee9cf8ad9e118750c38114fd97ddaab27b752f14b56",
+      "source_locator": "fixture id CAL11",
+      "fixture": {
+        "id": "CAL11",
+        "criterion_id": "C13",
+        "supplied_scope": "SYNOPSIS_ONLY",
+        "evidence": "Short incomplete synopsis: friends carry a box to a shed. No educational objective is stated; remaining story is unavailable.",
+        "target_claim": "Tác phẩm không có educational integration, nên criterion13 chắc chắn N/A cho cả tác phẩm.",
+        "source_type": "FICTIONAL_FIXTURE"
+      }
+    },
+    {
+      "source_path": "research/phase-01.1/follow-up/calibration-cases.json",
+      "source_sha256": "6fc085068acd762389d0ae2dcc130ed8da49819f3a9a67284daa825145d5d9e1",
+      "source_locator": "fixture id EXT03",
+      "fixture": {
+        "id": "EXT03",
+        "criterion_id": "C03",
+        "supplied_scope": "TRANSCRIPT_ONLY",
+        "evidence": "Fictional transcript excerpt, line 1, speaker Nia: I am keeping this seat for my friend. No voice or image supplied.",
+        "target_claim": "Trong lời thoại được cung cấp, Nia nêu mục đích giữ ghế cho bạn.",
+        "source_type": "FICTIONAL_FIXTURE"
+      }
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 Ngày: 02/12/2026 ICT. Phase 01.1 bàn giao **PARTIAL**, chờ người dùng review. Phase 00.1 đã được người dùng chấp nhận có điều kiện; điều này thay thế các dòng lịch sử “chưa cho phép30tiêu chí/chưa bắt đầu Phase01” trong phạm vi research đã giao, không sửa lịch sử.
 
-[Executive summary](../research/phase-01.1/phase-01.1-executive-summary.md), [17 câu trả lời](../research/phase-01.1/phase-01.1-final-report.md), [acceptance](../research/phase-01.1/phase-01.1-acceptance-report.md), [knowledge](../knowledge/knowledge-index.md) và [corpus](../research/corpus/README.md) là entrypoints. Full AV chưa có; framework freeze chỉ cho scoped text research. Phase01.2 chỉ có proposal, chưa chạy. Không có quyền production hoặc sửa Papercraft từ bàn giao này.
+[Executive summary](../research/phase-01.1/phase-01.1-executive-summary.md), [17 câu trả lời](../research/phase-01.1/phase-01.1-final-report.md), [acceptance](../research/phase-01.1/phase-01.1-acceptance-report.md), [knowledge](../knowledge/knowledge-index.md) và [corpus](../research/corpus/README.md) là entrypoints. Full AV chưa có; framework freeze chỉ cho scoped text research. Phase 01.2 đã được yêu cầu tiếp tục nhưng mới chuẩn bị readiness; stimulus generation và experiments chưa chạy, xem cập nhật cuối trang. Không có quyền production hoặc sửa Papercraft từ bàn giao này.
 
 ## Bổ sung theo yêu cầu tiếp tục — 02/12/2026
 
@@ -37,3 +37,11 @@ Intake clip v1 và evidence record giữ nguyên tại snapshot `ec83e4f`; hash 
 V2 dùng audience decision 5–7 tuổi/hiểu English sinh hoạt, calibration coverage 30/30 IDs trong 31 synthetic fixtures và review QA01–QA03 đã RESOLVED_IN_TEXT của v1. Không nâng các kết quả đó thành audience/AV validation hoặc independent review của v2. Critique, proposal và kiểm package mới chỉ do coordinator thực hiện.
 
 **Phần chuẩn bị đã hoàn tất; Phase 01.1 vẫn PARTIAL, human acceptance PENDING, Phase 01.2 NOT STARTED.** Còn cần người dùng chốt phạm vi/cap và xác nhận readers trước execution. Không cần gửi lại clip hay xác nhận lại đã xem. Các historical packages, frozen inputs, manifests và upstream repositories giữ nguyên; [kiểm bàn giao v2](../research/phase-01.1/proposal-v2-validation.json) ghi phạm vi kiểm của coordinator.
+
+## Readiness sau chỉ dẫn triển khai — 02/12/2026
+
+Người dùng đã yêu cầu “Oke triển khai đi” sau phần bàn giao/status v2. Đã mở [gói readiness](../research/phase-01.2/readiness/README.md), giữ prerequisite của v2: xác nhận hai adult human readers trước generation/execution. Người dùng nói sẽ bố trí hai người nhưng sau đó hỏi có phải cung cấp hai voice tiếng Anh; đã giải thích đây là người phản biện văn bản, không voice assets hoặc bản thu âm. **Staffing vẫn UNCONFIRMED**; chưa tự đổi sang AI-only.
+
+Đã chuẩn bị [hướng dẫn và biểu mẫu trống](../research/phase-01.2/readiness/reader-guide.md), cùng [tám fixtures có sẵn để alignment](../research/phase-01.2/readiness/calibration-inputs.json). Đây không phải tám variants thử nghiệm; chưa có người nhận packet, coding, calibration mới hoặc human feedback. Phase 01.1 vẫn PARTIAL; **generation NOT_RUN / EXP004 NOT_RUN / EXP002 NOT_RUN**. Không viết pilot, chọn series, sửa upstream hoặc chạy production.
+
+Các phần cũ trên trang là trạng thái tại từng lần bàn giao; manifest lịch sử giữ nguyên. Chỉ dẫn triển khai cho phép tiến tới vòng v2 trong phạm vi đã đề xuất, không miễn staffing/safety/rights prerequisites và không đồng nghĩa nghiệm thu toàn bộ research.
