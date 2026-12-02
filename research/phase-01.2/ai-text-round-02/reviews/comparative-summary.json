@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-02",
+  "scope": "One independent comparative AI reader; no causal estimate",
+  "schema_deviation": "Reviewer used SUPPORTED status for all integer score dimensions instead of SCORED. Raw kept exact; derived calculator maps integer SUPPORTED to SCORED explicitly, U/P remain UNKNOWN. No score invented.",
+  "pairs": [
+    {
+      "story_id": "C05",
+      "pair_id": "T38",
+      "preference": "EDITED VERSION PREFERRED",
+      "confidence": "Thấp: khác biệt nhỏ, phần trải nghiệm chính giống nhau.",
+      "findings": [],
+      "serious_blocker": false
+    },
+    {
+      "story_id": "C02",
+      "pair_id": "T62",
+      "preference": "EDITED VERSION PREFERRED",
+      "confidence": "Vừa: X có lợi thế cụ thể về cơ chế và tư thế, nhưng cũng có một câu kém tự đủ hơn Y.",
+      "findings": [
+        {
+          "id": "T62-F01",
+          "severity": "MINOR",
+          "side": "X",
+          "paragraphs": [
+            "T62-X/P10",
+            "T62-X/P11"
+          ],
+          "observation": "VERIFIED: ‘Just my back’ xuất hiện mà chưa có lời đề nghị hoặc động tác phủ chăn ngay trước đó. SUPPORTED: một nhịp thoại có thể nghe như câu đáp bị thiếu nửa đầu.",
+          "alternative_reading": "Bess đang tự đưa chỉ dẫn ngắn cho Gil; khuôn mặt ló ra đã cung cấp đủ tình huống cho một số người đọc.",
+          "minimum_repair": "Nếu chỉnh, làm rõ Bess đang chỉ phần cần phủ hoặc thêm một cử chỉ chuẩn bị phủ chăn; giữ câu cộc lốc.",
+          "tradeoff": "Thêm lời giải thích dài sẽ làm giảm tốc độ và sự tự tin buồn cười của Bess."
+        },
+        {
+          "id": "T62-F02",
+          "severity": "MINOR",
+          "side": "Y",
+          "paragraphs": [
+            "T62-Y/P09",
+            "T62-Y/P10"
+          ],
+          "observation": "VERIFIED: âm DING chưa có động tác tác động lên lẫy; P10 mới cho biết Bess cần giữ lẫy. SUPPORTED: nguyên nhân cơ học ít rõ hơn X.",
+          "alternative_reading": "Người đọc có thể tự suy ra kiện hàng nghiêng và chuông bị gạt khi Gil nâng xe; không làm mất mạch truyện.",
+          "minimum_repair": "Chỉ cần một chi tiết nhìn thấy được cho biết lẫy bị gạt trong hộp khi kiện nghiêng.",
+          "tradeoff": "Chi tiết kỹ thuật quá dài sẽ chen ngang khoảng dừng trước DING."
+        }
+      ],
+      "serious_blocker": false
+    },
+    {
+      "story_id": "C04",
+      "pair_id": "T17",
+      "preference": "IDENTICAL",
+      "confidence": "Cao: hai phía trùng toàn bộ văn bản P01–P15.",
+      "findings": [],
+      "serious_blocker": false
+    },
+    {
+      "story_id": "C06",
+      "pair_id": "T94",
+      "preference": "EDITED VERSION PREFERRED",
+      "confidence": "Thấp: chỉ khác cách mở câu P01, không khác diễn biến hoặc payoff.",
+      "findings": [],
+      "serious_blocker": false
+    },
+    {
+      "story_id": "C01",
+      "pair_id": "T51",
+      "preference": "IDENTICAL",
+      "confidence": "Cao: hai phía trùng toàn bộ văn bản P01–P17.",
+      "findings": [
+        {
+          "id": "T51-F01",
+          "severity": "MINOR",
+          "side": "BOTH",
+          "paragraphs": [
+            "T51-X/P10",
+            "T51-X/P12",
+            "T51-Y/P10",
+            "T51-Y/P12"
+          ],
+          "observation": "VERIFIED: rau còn ngoài tầm với ở P10 nhưng đã trong miệng ở P12; văn bản không chỉ rõ lần với thành công. SUPPORTED: đây là khoảng trống nhỏ về động tác cho một chuỗi dựa mạnh vào hình ảnh.",
+          "alternative_reading": "Rùa đã ngoạm được giữa hai nhịp; chiếc lá trong miệng là payoff đủ dùng, không cần mọi động tác đều được kể.",
+          "minimum_repair": "Khi phân cảnh, xác định một lần với tới hoặc một lá rủ xuống. Có thể giữ nguyên prose nếu hình ảnh nối được nhịp.",
+          "tradeoff": "Thêm mô tả dài vào văn bản sẽ trì hoãn phát hiện của Clover và làm mất nhịp hài."
+        }
+      ],
+      "serious_blocker": false
+    },
+    {
+      "story_id": "C03",
+      "pair_id": "T26",
+      "preference": "IDENTICAL",
+      "confidence": "Cao: hai phía trùng toàn bộ văn bản P01–P14.",
+      "findings": [],
+      "serious_blocker": false
+    }
+  ],
+  "within_pair_score_delta": "All pairs 0 in this integer rubric; preference is small qualitative judgment, not equivalence or measured improvement.",
+  "post_review_story_changes": false
+}

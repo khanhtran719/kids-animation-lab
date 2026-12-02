@@ -1,0 +1,43 @@
+{
+  "task_id": "R02-REDTEAM",
+  "attempt": 1,
+  "start_utc": "2026-12-02T15:32:35.949297+00:00",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "attested_model": null,
+  "packet_path": "evidence/review-packets/R02-REDTEAM.txt",
+  "packet_sha256": "1a8ad467552ca36fc196ecba3dce1d931357003e2a467c2fb9a6aea3b6a75c2b",
+  "packet_characters": 108209,
+  "timeout_seconds": 900,
+  "execution": "fresh ephemeral CLI, packet stdin, inner read-only sandbox, empty task directory; no tools instructed",
+  "exit_code": 0,
+  "end_utc": "2026-12-02T15:38:40.570337+00:00",
+  "elapsed_seconds": 364.619,
+  "completion_event": true,
+  "event_types": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "thread_ids": [
+    "01a23762-df44-7ba1-905d-2be44de906fe"
+  ],
+  "usage": [
+    {
+      "input_tokens": 60123,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 29772,
+      "reasoning_output_tokens": 0
+    }
+  ],
+  "item_types": [
+    "agent_message",
+    "reasoning"
+  ],
+  "output_sha256": "10a72fe7dc5132ce5af7a12ce23ae74da25dd83fc95c62e994a124d68a76230d",
+  "output_matches_final_agent_message": true,
+  "raw_event_sha256": "d797e7b8059999a7c664d466799adc38167b9a7556900181dce61ac2ce2e83a3",
+  "raw_stderr_sha256": "ebb640f4100ca281a8ac1b4c77cdb54b125f0620a1b0c89aef31d10664c7bfdf"
+}

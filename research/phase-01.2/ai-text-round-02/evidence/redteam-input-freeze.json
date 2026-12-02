@@ -1,0 +1,57 @@
+{
+  "frozen_utc": "2026-12-02T15:31:59.529500+00:00",
+  "packet_path": "evidence/review-packets/R02-REDTEAM.txt",
+  "packet_sha256": "1a8ad467552ca36fc196ecba3dce1d931357003e2a467c2fb9a6aea3b6a75c2b",
+  "characters": 108209,
+  "candidate_artifacts": [
+    {
+      "path": "human-reading/first-drafts-reading-packet.md",
+      "sha256": "34660f26a9db9bd724c2aadf5b9715d6883f2a1f84c6c825f1fcc7bfc02b9065"
+    },
+    {
+      "path": "human-reading/edited-stories-reading-packet.md",
+      "sha256": "56812a84395fd3579ca208354451af8691ee2d1f8f90e6439c9a0b28ed64c909"
+    },
+    {
+      "path": "reviews/first-draft-review.md",
+      "sha256": "4e0484cc47fd428fb21680738815d7788981411c091ea3b1f35716cda5f143cb"
+    },
+    {
+      "path": "reviews/comparative-editorial-review.md",
+      "sha256": "98b4c71f18db338647a34d35fa31f3b91aef61b0f14631cee2a44b092b3be387"
+    },
+    {
+      "path": "reviews/creative-scorecard.csv",
+      "sha256": "f2f8385f57b370c149b08f39a8ef46023df6407f384ce62c048ccc8920858ec0"
+    },
+    {
+      "path": "reviews/comparative-scorecard.csv",
+      "sha256": "99037ddc35cd0a95e4ab5a219223702209053ad1d087894503ecd8771cfa1daa"
+    },
+    {
+      "path": "evidence/editorial-change-record.json",
+      "sha256": "56ad3a02e9bdcdc840596737947ebbee133441a0101c360a32f159eacba3af29"
+    },
+    {
+      "path": "analysis/narrative-diversity-analysis.md",
+      "sha256": "ba06cc2e1e0818094b7dc61f9b83d27a1212969640bf71032f3cef2111f6914c"
+    },
+    {
+      "path": "analysis/knowledge-methodology-assessment.md",
+      "sha256": "32d3be57cec37d2d2e541827ab54710a51063c64fad5989e9ba49dd7a86163ea"
+    },
+    {
+      "path": "analysis/future-capability-requirements.md",
+      "sha256": "56388dce5ee38c61f31f9fc734a086fcc35c58bba07096ae6d82904a4c285564"
+    },
+    {
+      "path": "analysis/production-feasibility.md",
+      "sha256": "83fe8dca32be69e1e68c9d2c6646da53d82f2597fb3406f15fb40b46196f4c4d"
+    },
+    {
+      "path": "final-report.md",
+      "sha256": "ff2df9a50157c97fd14d109e74a5865218a71b22fc704499e69286230afe4ac8"
+    }
+  ],
+  "scope": "Full first+edited texts; candidate report exact sections; selected raw findings and rankings, not entire raw reviews or separate character-analysis. Candidate text retained inside packet if final documents change."
+}

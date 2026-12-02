@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "checked_utc": "2026-12-02T15:15:51.264769+00:00",
+  "checked_utc": "2026-12-02T15:44:26.524476+00:00",
   "kind": "Coordinator static artifact verification, not independent QA, software tests or audience validation",
   "checks": [
     {
@@ -294,6 +294,11 @@
       "detail": "Independent Fraction arithmetic from raw dimensions"
     },
     {
+      "check": "R02-COMPARE_raw_binding",
+      "status": "PASS",
+      "detail": "Exact event-order chunks, final-message receipt, packet and completion; no tools in events"
+    },
+    {
       "check": "R02-CRAFT_raw_binding",
       "status": "PASS",
       "detail": "Exact event-order chunks, final-message receipt, packet and completion; no tools in events"
@@ -304,6 +309,86 @@
       "detail": "Exact event-order chunks, final-message receipt, packet and completion; no tools in events"
     },
     {
+      "check": "R02-REDTEAM_raw_binding",
+      "status": "PASS",
+      "detail": "Exact event-order chunks, final-message receipt, packet and completion; no tools in events"
+    },
+    {
+      "check": "first-assessment-freeze.json",
+      "status": "PASS",
+      "detail": "Frozen assessment scores/raw outputs preserved"
+    },
+    {
+      "check": "comparative-input-freeze.json",
+      "status": "PASS",
+      "detail": "Packet/candidate/mapping bytes unchanged since comparison launch"
+    },
+    {
+      "check": "T51-X_comparative_score",
+      "status": "PASS",
+      "detail": "Independent arithmetic; explicitly derived SUPPORTED integer -> SCORED, U/P UNKNOWN"
+    },
+    {
+      "check": "T51-Y_comparative_score",
+      "status": "PASS",
+      "detail": "Independent arithmetic; explicitly derived SUPPORTED integer -> SCORED, U/P UNKNOWN"
+    },
+    {
+      "check": "T62-X_comparative_score",
+      "status": "PASS",
+      "detail": "Independent arithmetic; explicitly derived SUPPORTED integer -> SCORED, U/P UNKNOWN"
+    },
+    {
+      "check": "T62-Y_comparative_score",
+      "status": "PASS",
+      "detail": "Independent arithmetic; explicitly derived SUPPORTED integer -> SCORED, U/P UNKNOWN"
+    },
+    {
+      "check": "T26-X_comparative_score",
+      "status": "PASS",
+      "detail": "Independent arithmetic; explicitly derived SUPPORTED integer -> SCORED, U/P UNKNOWN"
+    },
+    {
+      "check": "T26-Y_comparative_score",
+      "status": "PASS",
+      "detail": "Independent arithmetic; explicitly derived SUPPORTED integer -> SCORED, U/P UNKNOWN"
+    },
+    {
+      "check": "T17-Y_comparative_score",
+      "status": "PASS",
+      "detail": "Independent arithmetic; explicitly derived SUPPORTED integer -> SCORED, U/P UNKNOWN"
+    },
+    {
+      "check": "T17-X_comparative_score",
+      "status": "PASS",
+      "detail": "Independent arithmetic; explicitly derived SUPPORTED integer -> SCORED, U/P UNKNOWN"
+    },
+    {
+      "check": "T38-Y_comparative_score",
+      "status": "PASS",
+      "detail": "Independent arithmetic; explicitly derived SUPPORTED integer -> SCORED, U/P UNKNOWN"
+    },
+    {
+      "check": "T38-X_comparative_score",
+      "status": "PASS",
+      "detail": "Independent arithmetic; explicitly derived SUPPORTED integer -> SCORED, U/P UNKNOWN"
+    },
+    {
+      "check": "T94-Y_comparative_score",
+      "status": "PASS",
+      "detail": "Independent arithmetic; explicitly derived SUPPORTED integer -> SCORED, U/P UNKNOWN"
+    },
+    {
+      "check": "T94-X_comparative_score",
+      "status": "PASS",
+      "detail": "Independent arithmetic; explicitly derived SUPPORTED integer -> SCORED, U/P UNKNOWN"
+    },
+    {
+      "check": "comparative_no_story_edits",
+      "status": "PASS",
+      "detail": "No unreviewed candidate story changes"
+    },
+    {
       "check": "local_links",
       "status": "PASS",
       "detail": "All local link destinations exist; anchors not separately checked"
@@ -312,6 +397,106 @@
       "check": "private_path_scan",
       "status": "PASS",
       "detail": "No private absolute paths/credential patterns found in Round02 package; heuristic scan"
+    },
+    {
+      "check": "package_json_parse",
+      "status": "PASS",
+      "detail": "All package JSON files parse"
+    },
+    {
+      "check": "initial_review_input_freeze",
+      "status": "PASS",
+      "detail": "Draft manifest and both reviewer packets retain pre-review bytes"
+    },
+    {
+      "check": "C01_author_receipt",
+      "status": "PASS",
+      "detail": "Author delivery bound to completed execution and frozen brief"
+    },
+    {
+      "check": "C02_author_receipt",
+      "status": "PASS",
+      "detail": "Author delivery bound to completed execution and frozen brief"
+    },
+    {
+      "check": "C03_author_receipt",
+      "status": "PASS",
+      "detail": "Author delivery bound to completed execution and frozen brief"
+    },
+    {
+      "check": "C04_author_receipt",
+      "status": "PASS",
+      "detail": "Author delivery bound to completed execution and frozen brief"
+    },
+    {
+      "check": "C05_author_receipt",
+      "status": "PASS",
+      "detail": "Author delivery bound to completed execution and frozen brief"
+    },
+    {
+      "check": "C06_author_receipt",
+      "status": "PASS",
+      "detail": "Author delivery bound to completed execution and frozen brief"
+    },
+    {
+      "check": "all_attempts_accounted",
+      "status": "PASS",
+      "detail": "Six authors + two initial + comparison + Red Team completed; three failures retained"
+    },
+    {
+      "check": "resource_packet_caps",
+      "status": "PASS",
+      "detail": "Includes failed attempts; protocol packet limits retained"
+    },
+    {
+      "check": "resource_elapsed_cap",
+      "status": "PASS",
+      "detail": "Runtime monotonic elapsed <=900s each; known interrupted wall-clock discrepancy disclosed"
+    },
+    {
+      "check": "resource_concurrency",
+      "status": "PASS",
+      "detail": "Peak observed receipt interval concurrency 3; timestamps not active labor"
+    },
+    {
+      "check": "resource_receipt_bindings",
+      "status": "PASS",
+      "detail": "All 13 attempt packet hashes and character counts match"
+    },
+    {
+      "check": "redteam_input_preserved",
+      "status": "PASS",
+      "detail": "Exact pre-review candidate packet retained"
+    },
+    {
+      "check": "final_integration_binding",
+      "status": "PASS",
+      "detail": "All candidate before/final hashes and change dispositions recorded; no claim of independent final recheck"
+    },
+    {
+      "check": "redteam_findings_accounted",
+      "status": "PASS",
+      "detail": "Every raw finding has coordinator disposition"
+    },
+    {
+      "check": "no_new_story_revision",
+      "status": "PASS",
+      "detail": "All handed-over story editions unchanged after comparative/Red Team"
+    },
+    {
+      "check": "manifest_complete",
+      "status": "PASS",
+      "detail": "All delivered package files hashed except manifest itself and regenerable static validation receipt"
+    },
+    {
+      "check": "current_phase_binding",
+      "status": "PASS",
+      "detail": "Current phase entrypoint hash matches final package manifest"
+    },
+    {
+      "check": "authorized_change_scope",
+      "status": "PASS",
+      "detail": "Only Round02 package and current-phase differ from resumption baseline"
     }
   ],
   "not_run": [

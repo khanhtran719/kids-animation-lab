@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-02",
+  "frozen_utc": "2026-12-02T15:27:25.485712+00:00",
+  "task_id": "R02-COMPARE",
+  "raw_path": "reviews/raw/R02-COMPARE.json",
+  "raw_sha256": "94126cff55c75636a48c876422dfd4893b02a93d958e91cb4119811bd41b824d",
+  "last_message_sha256": "0cb45ce68179db658dd2d040acdfcf740f26c87f2f6db6c3e99d940701b4e2b1",
+  "message_part_count": 2,
+  "assembly": "Exact concatenation in event order with no separator; preserves all agent-message text; reasoning/tool logs excluded.",
+  "receipt_path": "evidence/execution-receipts/R02-COMPARE-attempt-1.json",
+  "receipt_sha256": "5c5e979e4a9efbed1eff4158553965a25474d8d7f48079cf1d0e0f36525c0fd6",
+  "packet_sha256": "f6c84c36628933d3210592e561b7e263fd0d5163f52144daa49c1640daf9fb85",
+  "item_types": [
+    "reasoning",
+    "agent_message"
+  ],
+  "scope": "Fresh execution; no tool items in observed events; model requested, not attested unless present in receipt."
+}

@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-02",
+  "integrated_utc": "2026-12-02T15:43:36.759881+00:00",
+  "owner": "coordinator",
+  "redteam_raw_sha256": "10a72fe7dc5132ce5af7a12ce23ae74da25dd83fc95c62e994a124d68a76230d",
+  "redteam_packet_sha256": "1a8ad467552ca36fc196ecba3dce1d931357003e2a467c2fb9a6aea3b6a75c2b",
+  "candidate_snapshot_location": "evidence/review-packets/R02-REDTEAM.txt",
+  "candidate_artifacts": [
+    {
+      "path": "human-reading/first-drafts-reading-packet.md",
+      "candidate_sha256": "34660f26a9db9bd724c2aadf5b9715d6883f2a1f84c6c825f1fcc7bfc02b9065",
+      "final_sha256": "34660f26a9db9bd724c2aadf5b9715d6883f2a1f84c6c825f1fcc7bfc02b9065",
+      "disposition": "UNCHANGED"
+    },
+    {
+      "path": "human-reading/edited-stories-reading-packet.md",
+      "candidate_sha256": "56812a84395fd3579ca208354451af8691ee2d1f8f90e6439c9a0b28ed64c909",
+      "final_sha256": "56812a84395fd3579ca208354451af8691ee2d1f8f90e6439c9a0b28ed64c909",
+      "disposition": "UNCHANGED"
+    },
+    {
+      "path": "reviews/first-draft-review.md",
+      "candidate_sha256": "4e0484cc47fd428fb21680738815d7788981411c091ea3b1f35716cda5f143cb",
+      "final_sha256": "4e0484cc47fd428fb21680738815d7788981411c091ea3b1f35716cda5f143cb",
+      "disposition": "UNCHANGED"
+    },
+    {
+      "path": "reviews/comparative-editorial-review.md",
+      "candidate_sha256": "98b4c71f18db338647a34d35fa31f3b91aef61b0f14631cee2a44b092b3be387",
+      "final_sha256": "98b4c71f18db338647a34d35fa31f3b91aef61b0f14631cee2a44b092b3be387",
+      "disposition": "UNCHANGED"
+    },
+    {
+      "path": "reviews/creative-scorecard.csv",
+      "candidate_sha256": "f2f8385f57b370c149b08f39a8ef46023df6407f384ce62c048ccc8920858ec0",
+      "final_sha256": "f2f8385f57b370c149b08f39a8ef46023df6407f384ce62c048ccc8920858ec0",
+      "disposition": "UNCHANGED"
+    },
+    {
+      "path": "reviews/comparative-scorecard.csv",
+      "candidate_sha256": "99037ddc35cd0a95e4ab5a219223702209053ad1d087894503ecd8771cfa1daa",
+      "final_sha256": "99037ddc35cd0a95e4ab5a219223702209053ad1d087894503ecd8771cfa1daa",
+      "disposition": "UNCHANGED"
+    },
+    {
+      "path": "evidence/editorial-change-record.json",
+      "candidate_sha256": "56ad3a02e9bdcdc840596737947ebbee133441a0101c360a32f159eacba3af29",
+      "final_sha256": "56ad3a02e9bdcdc840596737947ebbee133441a0101c360a32f159eacba3af29",
+      "disposition": "UNCHANGED"
+    },
+    {
+      "path": "analysis/narrative-diversity-analysis.md",
+      "candidate_sha256": "ba06cc2e1e0818094b7dc61f9b83d27a1212969640bf71032f3cef2111f6914c",
+      "final_sha256": "ba06cc2e1e0818094b7dc61f9b83d27a1212969640bf71032f3cef2111f6914c",
+      "disposition": "UNCHANGED"
+    },
+    {
+      "path": "analysis/knowledge-methodology-assessment.md",
+      "candidate_sha256": "32d3be57cec37d2d2e541827ab54710a51063c64fad5989e9ba49dd7a86163ea",
+      "final_sha256": "32d3be57cec37d2d2e541827ab54710a51063c64fad5989e9ba49dd7a86163ea",
+      "disposition": "UNCHANGED"
+    },
+    {
+      "path": "analysis/future-capability-requirements.md",
+      "candidate_sha256": "56388dce5ee38c61f31f9fc734a086fcc35c58bba07096ae6d82904a4c285564",
+      "final_sha256": "56388dce5ee38c61f31f9fc734a086fcc35c58bba07096ae6d82904a4c285564",
+      "disposition": "UNCHANGED"
+    },
+    {
+      "path": "analysis/production-feasibility.md",
+      "candidate_sha256": "83fe8dca32be69e1e68c9d2c6646da53d82f2597fb3406f15fb40b46196f4c4d",
+      "final_sha256": "83fe8dca32be69e1e68c9d2c6646da53d82f2597fb3406f15fb40b46196f4c4d",
+      "disposition": "UNCHANGED"
+    },
+    {
+      "path": "final-report.md",
+      "candidate_sha256": "ff2df9a50157c97fd14d109e74a5865218a71b22fc704499e69286230afe4ac8",
+      "final_sha256": "e9dc96ab8c226c3c23e06f0641c6eef1fd092c28315798757dd2a0ee2745daf0",
+      "disposition": "REPORT_ONLY: add Red Team dissent/counter-reading, correct requested-vs-attested wording, record final handover/resource/evidence status; no story or score change"
+    }
+  ],
+  "finding_dispositions": [
+    {
+      "id": "R02-RT01",
+      "status": "COUNTER_READING_INCLUDED",
+      "locator": "final-report.md: Chất lượng và thứ hạng; Q3/Q8",
+      "independent_recheck": "NOT_REQUIRED_REPORT_ONLY"
+    },
+    {
+      "id": "R02-RT02",
+      "status": "TRADEOFF_RETAINED_WITH_DISSENT",
+      "locator": "final-report.md: Chất lượng và thứ hạng; Q15; editorial verdict",
+      "independent_recheck": "NOT_REQUIRED_NO_STORY_CHANGE"
+    },
+    {
+      "id": "R02-RT03",
+      "status": "MINOR_REGRESSION_RETAINED_WITH_DISCLOSURE",
+      "locator": "final-report.md: Q15/Q18; reviews/independent-red-team.md",
+      "independent_recheck": "NOT_REQUIRED_NO_STORY_CHANGE"
+    },
+    {
+      "id": "R02-RT04",
+      "status": "CORRECTED_IN_REPORT_COORDINATOR_CHECKED",
+      "locator": "final-report.md: Q18 and resource section",
+      "independent_recheck": "NOT_REQUIRED_REPORT_ONLY"
+    }
+  ],
+  "post_comparative_story_changes": false,
+  "material_text_correction": false,
+  "final_integration_independently_reread": false,
+  "text_handover": "DELIVERED",
+  "human_review": "PENDING",
+  "human_acceptance": "PENDING",
+  "phase_01_3": "NOT_STARTED_PROPOSAL_ONLY",
+  "recheck_boundary": "Red Team required report-only coordinator checks for current findings, not a new execution. Any later material change needing independent recheck remains HOLD/PARTIAL until separately authorized scope/cap. No launch capacity remains."
+}

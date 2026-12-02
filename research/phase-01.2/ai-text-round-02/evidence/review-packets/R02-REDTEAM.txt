@@ -1,0 +1,975 @@
+TASK R02-REDTEAM. Independent bounded creative and research-integrity review. Generic remit, not author/human/configured kids agent. No tools/files/web/edits/delegation. Read complete story texts and candidate synthesis. You may disagree with all coordinator judgments. Audience brief ages5–7 understands everyday English is unvalidated. Vietnamese analysis, English excerpts when needed. Do not manufacture findings.
+Question: Are these stories compelling, distinctive and imaginative for their promises? Are gentle stories treated fairly, coherence mistaken for entertainment, or warmth treated as a defect? Are the three edits worth their costs, including the new C02 ellipsis? Are diversity/originality/methodology claims overstated, safety/resource limits mishandled, or future capabilities overengineered? Compare exact texts, scores/denominators and independence scope. No child/timing/production/rights/causal claims. You receive full first+edited stories, candidate reports, raw scorecards and selected raw findings/preferences; not all raw reviewer prose, separate character-analysis document or previous repository.
+Return one JSON object, no fence: {task_id,scope_and_limits,findings:[{id,severity:CRITICAL/MAJOR/MINOR/OPPORTUNITY,source_locators,observation,evidence,alternative_reading,minimum_correction,tradeoff,blocks_text_handover:boolean}],creative_judgment,editorial_judgment,methodology_judgment,verdict_review,recommendation,required_rechecks}. Concrete blocker -> HOLD, no offset with scores. Do not repeat all scores or retell all stories. Cap110000 characters, timeout900s, soft output<=7000 tokens, stop after result. Owner reviewer R02-REDTEAM, acceptance evidence-grounded counter-readings with locators; coordinator owns edits. No tools/edits/contact/delegation.
+
+
+=== ARTIFACT human-reading/first-drafts-reading-packet.md ===
+# Packet A — Complete First Drafts
+
+Sáu truyện tiếng Anh nguyên bản, trước external review. Hãy ghi nhận xét trước khi xem phân tích.
+
+
+# C01 — The Table Was Hungry
+
+**P01** Clover had everything for a picnic except a table. Then she found something round and low beside the garden path. It had a smooth, brown top. It was just the right size.
+
+**P02** She spread her yellow cloth over it. On went two cups, a plate of little sandwiches and a blue jug of daisies. Her basket hung over one arm, with a big bunch of lettuce sticking out.
+
+**P03** Under the cloth, a small green head appeared. Two nostrils twitched. Clover was busy straightening a daisy.
+
+**P04** She stepped back to admire her picnic. The table shuffled after her. One cup bumped her tummy.
+
+**P05** Clover blinked. She moved her stool further along the path. The table followed. She moved the stool back again. The table followed again. The daisies nodded at her.
+
+**P06** She walked round the stool. Round came the table. Clover stopped. The table stopped. She narrowed her eyes. Beneath the cloth, two other eyes narrowed back.
+
+**P07** Clover tucked the basket behind her back. The table came closer. She turned to look at it. It came round behind her. Now Clover was turning in a little circle, trying to look at a table that kept bumping her bottom.
+
+**P08** At last she planted the basket right in the middle of the cloth. A good, heavy basket. That would keep everything in place.
+
+**P09** The table stopped. Clover folded her arms and gave it a firm nod.
+
+**P10** A green nose poked up beside the basket. The lettuce was just out of reach. The nose stretched upwards. It stretched round the side. The table began to turn.
+
+**P11** Slowly, the cups went past Clover. Then the sandwiches. Then the daisies. She reached for a sandwich, but it sailed away. Here came the daisies again. Clover found herself walking round her picnic with one paw stretched out.
+
+**P12** Something wrinkly stepped on her foot. Clover looked down. Four little legs stood beneath the cloth. She crouched. A tortoise peered back at her, with a lettuce leaf dangling from his mouth.
+
+**P13** Clover looked at the tortoise. She looked at the cups on his back. Her ears slowly folded over her face.
+
+**P14** Then she lifted the basket onto the grass. The tortoise turned towards it at once. While he crunched, Clover took down the cups, the sandwiches and the daisies. Last came the yellow cloth.
+
+**P15** She spread the cloth on the grass and arranged the picnic again. This time she put a large plate of lettuce at one end. The tortoise settled behind it. Clover tucked a napkin beneath his chin.
+
+**P16** Before sitting down, she inspected her stool. She tapped the seat. She peered underneath. Four wooden legs. No nose. She sat.
+
+**P17** Across the picnic cloth, her former table was growing a splendid green moustache. Clover held her napkin to her face and shook with giggles. The tortoise crunched another leaf. His moustache grew sideways.
+
+
+# C02 — Bess's Little Surprise
+
+**P01** Bess put a bicycle bell on Gil's kitchen table. ‘It's for Rufus,’ she said. ‘But you mustn't tell him. It's a surprise.’
+
+**P02** ‘Didn't he ask for a bicycle bell?’ said Gil.
+
+‘Exactly. He'll be expecting one. So we need excellent wrapping.’
+
+**P03** Gil offered her a small square of blue paper. Bess held it round the bell. You could still see the round bell and the little lever.
+
+‘That wrapping is telling everybody,’ she said.
+
+**P04** She fetched an empty biscuit tin, put the bell inside and wrapped the tin. Then she tucked it into a cushion cover. Gil reached for the ribbon.
+
+‘Wait,’ said Bess. ‘Rufus knows I own cushions.’
+
+**P05** By lunchtime, the present included two cushions, a laundry basket and Bess's thick winter quilt. Bess tied a splendid red bow on top. The parcel was bigger than she was.
+
+**P06** ‘Now,’ she said, ‘he'll never guess.’
+
+Gil looked at the parcel. Then he looked at the door.
+
+‘Neither will the door.’
+
+**P07** They squeezed it through sideways. Bess pushed. Gil pulled. The bow came through last with a soft pop, and Gil sat down in a flowerpot.
+
+**P08** Bess brushed soil from his tail.
+
+‘Do you think that damaged the surprise?’
+
+‘Only my radishes,’ said Gil.
+
+**P09** They heaved the parcel onto Gil's handcart. He lifted the handles.
+
+DING.
+
+Bess froze.
+
+‘Perhaps Rufus won't hear,’ said Gil.
+
+DING-DING.
+
+**P10** Bess untied the bow and burrowed through the quilt. She opened the biscuit tin and held the bell's little lever still.
+
+Gil waited.
+
+‘Bess?’
+
+‘I have solved it,’ said the parcel.
+
+**P11** Her nose poked out between the cushions.
+
+‘Put the quilt over me. Loosely. I need to breathe.’
+
+‘You could carry the bell in your pocket.’
+
+‘And spoil all this wrapping?’
+
+**P12** Gil wheeled the parcel down the lane. It passed the bakery without a ding. It passed the pond without a ding.
+
+‘Mind the puddle,’ said the parcel.
+
+Gil steered round it.
+
+**P13** Rufus was waiting beside his bicycle.
+
+‘What a huge present!’ he said. ‘Can I open it?’
+
+‘Please,’ said Gil. ‘My arms would like that.’
+
+**P14** Rufus untied the bow. He lifted a corner of the quilt. Something sneezed.
+
+He lifted another corner.
+
+‘Bess?’
+
+**P15** Bess sat up, holding the bell. A cushion slid off her head.
+
+‘You weren't supposed to guess that part.’
+
+**P16** Rufus laughed so hard that Bess began to laugh too. Gil sat on the empty cart.
+
+‘A bicycle bell!’ said Rufus. ‘And you delivered it yourself!’
+
+‘Very thoroughly,’ said Gil.
+
+**P17** Rufus fixed the bell to his handlebars and rang it.
+
+DING-DING!
+
+Bess beamed. It sounded much better now that it was allowed.
+
+**P18** ‘Stay there,’ said Rufus. He went inside and returned with a plate beneath a tea towel.
+
+Bess leaned forward.
+
+‘What's under that?’
+
+Rufus lifted the towel. Three fat buns gleamed with icing.
+
+‘Oh!’ said Bess.
+
+She stared at the little tea towel.
+
+‘That was excellent wrapping.’
+
+
+# C03 — The Road That Rolled Home
+
+**P01** In Curling Dale, the roads were enormous green leaves. Rain unrolled them across streams and between hills. Sunshine curled them back towards their stems. On dry days, Orla played inside the hollow curls.
+
+**P02** One rainy morning, a road stretched out from her doorstep, crossed the stream and climbed a hill she had never visited. At the top stood a white rock with a hole through its middle. The wind blew through it. Hooooo. Then: wheeeeee!
+
+**P03** Orla put a bun and a flask of water in her basket. ‘I'm going to hear that up close,’ she told her dad. ‘Back for lunch,’ he said. She pulled on her boots and followed the shining road.
+
+**P04** The leaf felt springy underfoot. Water gathered in its grooves, and each step sent little streams racing ahead of her. Halfway across the brook, Orla stamped hard enough to splash her own chin.
+
+**P05** At the hilltop, she put her ear beside the hole. HOOOOOO! Her hair flew straight out. Orla laughed so hard that she had to sit down. She ate her bun beside the rock, listening to its whistles and rumbles.
+
+**P06** Then a warm patch of sunshine landed on her knee. The rain had stopped. Below her, the far end of the road lifted off the grass. Its tip bent over, making a small green curl.
+
+**P07** ‘Wait! I'm still here!’ Orla hurried down to it. She poured a little water onto the curling tip. It relaxed and lay flat. But the sunshine soon drank up the wet patch. The tip lifted again.
+
+**P08** Orla looked at the water left in her flask, then at the long road home. She could wet perhaps two more footsteps. The rest of the road stretched all the way down the hill and over the stream.
+
+**P09** The curl grew taller than her basket. Through its open side, she could see a hollow just like the ones she played in. She had sat inside a curled road hundreds of times. She had never sat inside a curling one.
+
+**P10** Orla put her basket into the hollow. The leaf turned. The basket slid to the bottom and stayed there while the green wall moved around it. Slowly, the whole curl rolled a little way towards home.
+
+**P11** ‘Room for me?’ Orla stepped inside. As the road rolled, she shuffled her boots to stay at the bottom. Swish, step. Swish, step. More leaf wound around the outside. Through the round opening, she watched the white rock grow smaller.
+
+**P12** Over the stream she went, tucked inside her green wheel. Water dripped from the leaf onto her nose. She wiped it with her sleeve and kept stepping. Swish, step. Swish, step. At last the curl gave one gentle wobble and stopped beside its stem, right outside her house.
+
+**P13** Dad looked out. ‘How was your walk?’ Orla climbed through the round opening with her basket. ‘The hill whistles,’ she said. ‘And I came home inside the road.’
+
+**P14** After lunch, they sat together in the cool green curl. Orla showed Dad how to make the hill's noise. Hooooo. Wheeeeee! A drop of water fell from the ceiling into his ear. Orla laughed. Dad moved over.
+
+
+# C04 — The Marble Thief
+
+**P01** Ada’s cardboard castle had two towers, a tunnel and a gate just big enough for a marble. She put a blue marble beside it. The first royal visitor was ready.
+
+**P02** Grandad came in from the rain and left his wet yellow umbrella behind her table. ‘I’ll make some tea,’ he said. ‘Then may I visit the castle?’
+
+**P03** ‘You’ll have to be very small.’ Ada glued a flag onto a tower. Then she reached for the blue marble. It had gone.
+
+**P04** She peered through the castle gate. She looked inside both towers and under her chair. No blue marble. ‘Visitors are supposed to use the entrance,’ she told the castle.
+
+**P05** Ada took a green marble from her bag and set it beside the castle. She turned to fetch a biscuit. Tick. When she turned back, the green marble had gone too.
+
+**P06** ‘Grandad! Something is taking my marbles!’ Grandad looked into his cup. ‘Well, it isn’t putting them in my tea.’
+
+**P07** Ada studied the table. There were no holes. She moved the glue pot to check beneath it. Her round pencil began to roll. She caught it with one finger.
+
+**P08** The pencil had rolled towards the castle—and the far edge of the table, hidden behind it. Ada bent down. The old tabletop sloped a little that way. She took a striped marble from her bag. This visitor would have someone watching.
+
+**P09** She went round to the far side, reached across and put the striped marble where the others had been. It rolled past the glue pot, disappeared behind a tower and dropped over the edge. Tick.
+
+**P10** Below the table sat Grandad’s umbrella, open and upside down like a great yellow bowl. The striped marble circled inside it. The blue and green marbles lay together beside a spoke. Ada lifted them out. ‘I’ve found the thief. It has a handle.’
+
+**P11** Grandad came to look. ‘Shall I move it?’ Ada glanced from the umbrella to the castle gate. ‘Wait. I think it can help.’
+
+**P12** She fetched a long strip of cardboard and folded up its sides. One end went beneath the castle gate. The other pointed down into the umbrella. She moved her bag of marbles into a cup so they would stay put.
+
+**P13** ‘Now you can visit,’ she told Grandad. He chose the green marble and sent it through the tunnel. It emerged at the gate, rattled down the new slide and spun round the yellow bowl.
+
+**P14** ‘A castle with a lake!’ said Grandad. Ada sent the blue marble after it. ‘A lake where you can’t get wet.’
+
+**P15** They tried every marble in the bag. When the tea was ready, Grandad stood up. ‘Where’s my biscuit?’ Ada checked the umbrella. ‘Not this time,’ she said. It was in his other hand.
+
+
+# C05 — A Long Way in Blue
+
+**P01** Etta was hunting for a matching sock when something splashed inside the sock she already had.
+
+**P02** She held it by the toe. A tiny whale was swimming round its blue stripe. Whenever it reached the heel, it disappeared behind the sock and came round again.
+
+**P03** Etta spread the sock flat on the floor. The whale stopped. It looked at her with one shiny eye. ‘Excuse me,’ it said. ‘Is there any more sea?’
+
+**P04** ‘That’s my sock,’ said Etta. The whale looked down. ‘Oh. That explains the heel.’ It swam another circle. Etta watched its little tail pass the same loose thread twice. There wasn’t much exploring to do in a sock.
+
+**P05** She knew where there was a sea. In her biggest picture book, a blue ocean stretched across two whole pages. There were cliffs at one end and a ship far away. She opened the book on the floor. ‘How about that?’
+
+**P06** The whale lifted its head. ‘Oh,’ it whispered. Then it splashed so hard that Etta’s thumb got wet.
+
+**P07** But the book was across the room. Etta fetched a red ribbon and laid one end against the stripe. ‘You could swim along this.’ The whale nudged the ribbon. Its nose made a tiny bumping sound. It tried again, sideways. Bump.
+
+**P08** Etta studied the sock. The whale could pass the heel and the loose thread, but it never crossed the white wool above the stripe. ‘Perhaps you need blue.’ Under the table lay her long blue scarf. Yesterday it had been a dragon’s tail.
+
+**P09** She tucked one end against the stripe. The whale’s nose slipped into the scarf. Then its fins. Then—swish!—its whole body followed. It raced down the blue wool, leaving a trail of little dark spots.
+
+**P10** Etta hurried ahead and spread the scarf towards the book. At the edge of the page, the whale stopped again. Between its nose and the ocean lay a strip of white paper.
+
+**P11** ‘Wait.’ Etta slid the scarf over the white edge until its woolly tip touched a painted wave. The whale wriggled forward. For a moment, its tail was wool-blue and its nose was ocean-blue. Then it dived.
+
+**P12** The flat painted sea puckered into waves. The distant ship rocked. Far beneath it, a small dark shape turned a wonderful, enormous circle.
+
+**P13** Etta reached for her scarf. Then she left it where it was. She fetched a cushion instead and lay beside the open book. After a while, the whale returned to the edge of the page. It blew a tiny fountain, just for her.
+
+**P14** A little wave ran down the scarf and tickled Etta’s toes. She tucked her feet closer. She had never been to the seaside in her slippers before.
+
+
+# C06 — The Dragon in the Freezer
+
+**P01** On the snowy afternoon, Em made two dragons. Hers had a long tail. The one for Kit had a crooked horn and a mouth wide enough to swallow a mountain.
+
+**P02** But Kit was away. Em played with her dragon until its tail broke off and its head became a snowball. Then she put Kit’s dragon in a box and carried him indoors.
+
+**P03** Mum found a place for him in the freezer, beside the peas.
+
+**P04** Every day, Em lifted the lid. There was his crooked horn. There was his enormous mouth. She shut the box quickly.
+
+**P05** By Saturday, the snow in the garden had gone. Kit came through the gate carrying a pine cone. Em met him before he reached the door. ‘I saved you something.’
+
+**P06** At the kitchen table, she opened the box. Kit bent so low that his nose almost touched the dragon’s. ‘He needs a mountain,’ he said.
+
+**P07** Em fetched an upside-down bowl. Kit put his pine cone beside it. ‘This is mine. She’s got spikes all over.’ He walked her up the bowl, but she slipped off. Through the window, he spotted the heap of earth beside Mum’s new flower bed. ‘That mountain!’
+
+**P08** Em put the lid back on. ‘He has to stay cold.’
+
+**P09** ‘We could play out there for a bit.’ Kit waited, holding his cone. Em pressed each corner of the lid until it clicked. ‘He’ll melt.’
+
+**P10** Kit looked at the box, then out at the garden. ‘I’m going to try mine.’ He pulled on his boots. Em carried the box back to the freezer.
+
+**P11** Outside, Kit made a path up the earth heap. His dragon climbed it backwards. She tumbled down, bounced off his boot and disappeared into a tuft of grass. Kit lay flat to find her.
+
+**P12** Em stood with her hand on the freezer door. Then she opened it again.
+
+**P13** She fetched an old baking tray and a clean tea towel. She tucked the towel around the snow dragon, leaving his head poking out. At the back door, she stopped to look at his horn. Then she carried him outside.
+
+**P14** Kit scrambled up. ‘Where does he want to go?’ Em pointed to the very top.
+
+**P15** They leaned the tray against the heap. Em unwrapped the dragon and set him on it. ‘Ready?’ Kit cupped his hands at the bottom. Em let go. The dragon shot down the tray, straight into Kit’s muddy palms.
+
+**P16** They gave him another go. Then Kit’s dragon raced him. They dug a cave and made a twig bridge. Water dripped from the snow dragon’s tail. Em moved him into the shade while they finished the bridge.
+
+**P17** By the time the shadows reached the flower bed, his crooked horn was gone. His wide mouth had closed. Em held the last small lump on the tea towel. Kit sat beside her without touching it.
+
+**P18** ‘One more slide,’ Em said.
+
+**P19** She tipped the tray a little steeper. The lump slid all the way down, leaving a wet line behind it. This time, when Em reached for him, there was only a thin piece of ice. She laid it at the cave entrance.
+
+**P20** Kit put his pine cone at the top of the tray. He kept one finger against her spikes. ‘Your go.’ Em wiped her hands on her trousers and reached up. Kit hurried to the bottom, ready to catch.
+
+
+
+=== ARTIFACT human-reading/edited-stories-reading-packet.md ===
+# Packet B — Complete Edited Stories
+
+Sáu bản sau lượt biên tập; có thể gồm bản giữ nguyên. Ghi nhận xét trước khi xem phân tích.
+
+# C01 — The Table Was Hungry
+
+**P01** Clover had everything for a picnic except a table. Then she found something round and low beside the garden path. It had a smooth, brown top. It was just the right size.
+
+**P02** She spread her yellow cloth over it. On went two cups, a plate of little sandwiches and a blue jug of daisies. Her basket hung over one arm, with a big bunch of lettuce sticking out.
+
+**P03** Under the cloth, a small green head appeared. Two nostrils twitched. Clover was busy straightening a daisy.
+
+**P04** She stepped back to admire her picnic. The table shuffled after her. One cup bumped her tummy.
+
+**P05** Clover blinked. She moved her stool further along the path. The table followed. She moved the stool back again. The table followed again. The daisies nodded at her.
+
+**P06** She walked round the stool. Round came the table. Clover stopped. The table stopped. She narrowed her eyes. Beneath the cloth, two other eyes narrowed back.
+
+**P07** Clover tucked the basket behind her back. The table came closer. She turned to look at it. It came round behind her. Now Clover was turning in a little circle, trying to look at a table that kept bumping her bottom.
+
+**P08** At last she planted the basket right in the middle of the cloth. A good, heavy basket. That would keep everything in place.
+
+**P09** The table stopped. Clover folded her arms and gave it a firm nod.
+
+**P10** A green nose poked up beside the basket. The lettuce was just out of reach. The nose stretched upwards. It stretched round the side. The table began to turn.
+
+**P11** Slowly, the cups went past Clover. Then the sandwiches. Then the daisies. She reached for a sandwich, but it sailed away. Here came the daisies again. Clover found herself walking round her picnic with one paw stretched out.
+
+**P12** Something wrinkly stepped on her foot. Clover looked down. Four little legs stood beneath the cloth. She crouched. A tortoise peered back at her, with a lettuce leaf dangling from his mouth.
+
+**P13** Clover looked at the tortoise. She looked at the cups on his back. Her ears slowly folded over her face.
+
+**P14** Then she lifted the basket onto the grass. The tortoise turned towards it at once. While he crunched, Clover took down the cups, the sandwiches and the daisies. Last came the yellow cloth.
+
+**P15** She spread the cloth on the grass and arranged the picnic again. This time she put a large plate of lettuce at one end. The tortoise settled behind it. Clover tucked a napkin beneath his chin.
+
+**P16** Before sitting down, she inspected her stool. She tapped the seat. She peered underneath. Four wooden legs. No nose. She sat.
+
+**P17** Across the picnic cloth, her former table was growing a splendid green moustache. Clover held her napkin to her face and shook with giggles. The tortoise crunched another leaf. His moustache grew sideways.
+
+
+# C02 — Bess's Little Surprise
+
+**P01** Bess put a bicycle bell on Gil's kitchen table. ‘It's for Rufus,’ she said. ‘But you mustn't tell him. It's a surprise.’
+
+**P02** ‘Didn't he ask for a bicycle bell?’ said Gil.
+
+‘Exactly. He'll be expecting one. So we need excellent wrapping.’
+
+**P03** Gil offered her a small square of blue paper. Bess held it round the bell. You could still see the round bell and the little lever.
+
+‘That wrapping is telling everybody,’ she said.
+
+**P04** She fetched an empty biscuit tin, put the bell inside and wrapped the tin. Then she tucked it into a cushion cover. Gil reached for the ribbon.
+
+‘Wait,’ said Bess. ‘Rufus knows I own cushions.’
+
+**P05** By lunchtime, the present included two cushions, a laundry basket and Bess's thick winter quilt. Bess tied a splendid red bow on top. The parcel was bigger than she was.
+
+**P06** ‘Now,’ she said, ‘he'll never guess.’
+
+Gil looked at the parcel. Then he looked at the door.
+
+‘Neither will the door.’
+
+**P07** They squeezed it through sideways. Bess pushed. Gil pulled. The bow came through last with a soft pop, and Gil sat down in a flowerpot.
+
+**P08** Bess brushed soil from his tail.
+
+‘Do you think that damaged the surprise?’
+
+‘Only my radishes,’ said Gil.
+
+**P09** They heaved the parcel onto Gil's handcart. He lifted the handles. Inside the tin, the bell tipped and its little lever caught against the side.
+
+DING.
+
+Bess froze.
+
+‘Perhaps Rufus won't hear,’ said Gil.
+
+DING-DING.
+
+**P10** Bess untied the bow and burrowed through the quilt. She opened the biscuit tin and held the bell's little lever still.
+
+Gil waited.
+
+‘Bess?’
+
+‘I have solved it,’ said the parcel.
+
+**P11** Her face poked out between the cushions.
+
+‘Just my back,’ said Bess. ‘Leave my face out.’
+
+‘You could carry the bell in your pocket.’
+
+‘And spoil all this wrapping?’
+
+**P12** Gil wheeled the parcel down the lane. It passed the bakery without a ding. It passed the pond without a ding.
+
+‘Mind the puddle,’ said the parcel.
+
+Gil steered round it.
+
+**P13** Rufus was waiting beside his bicycle.
+
+‘What a huge present!’ he said. ‘Can I open it?’
+
+‘Please,’ said Gil. ‘My arms would like that.’
+
+**P14** Rufus untied the bow. He lifted a corner of the quilt. Something sneezed.
+
+He lifted another corner.
+
+‘Bess?’
+
+**P15** Bess sat up, holding the bell. A cushion slid off her head.
+
+‘You weren't supposed to guess that part.’
+
+**P16** Rufus laughed so hard that Bess began to laugh too. Gil sat on the empty cart.
+
+‘A bicycle bell!’ said Rufus. ‘And you delivered it yourself!’
+
+‘Very thoroughly,’ said Gil.
+
+**P17** Rufus fixed the bell to his handlebars and rang it.
+
+DING-DING!
+
+Bess beamed. It sounded much better now that it was allowed.
+
+**P18** ‘Stay there,’ said Rufus. He went inside and returned with a plate beneath a tea towel.
+
+Bess leaned forward.
+
+‘What's under that?’
+
+Rufus lifted the towel. Three fat buns gleamed with icing.
+
+‘Oh!’ said Bess.
+
+She stared at the little tea towel.
+
+‘That was excellent wrapping.’
+
+
+# C03 — The Road That Rolled Home
+
+**P01** In Curling Dale, the roads were enormous green leaves. Rain unrolled them across streams and between hills. Sunshine curled them back towards their stems. On dry days, Orla played inside the hollow curls.
+
+**P02** One rainy morning, a road stretched out from her doorstep, crossed the stream and climbed a hill she had never visited. At the top stood a white rock with a hole through its middle. The wind blew through it. Hooooo. Then: wheeeeee!
+
+**P03** Orla put a bun and a flask of water in her basket. ‘I'm going to hear that up close,’ she told her dad. ‘Back for lunch,’ he said. She pulled on her boots and followed the shining road.
+
+**P04** The leaf felt springy underfoot. Water gathered in its grooves, and each step sent little streams racing ahead of her. Halfway across the brook, Orla stamped hard enough to splash her own chin.
+
+**P05** At the hilltop, she put her ear beside the hole. HOOOOOO! Her hair flew straight out. Orla laughed so hard that she had to sit down. She ate her bun beside the rock, listening to its whistles and rumbles.
+
+**P06** Then a warm patch of sunshine landed on her knee. The rain had stopped. Below her, the far end of the road lifted off the grass. Its tip bent over, making a small green curl.
+
+**P07** ‘Wait! I'm still here!’ Orla hurried down to it. She poured a little water onto the curling tip. It relaxed and lay flat. But the sunshine soon drank up the wet patch. The tip lifted again.
+
+**P08** Orla looked at the water left in her flask, then at the long road home. She could wet perhaps two more footsteps. The rest of the road stretched all the way down the hill and over the stream.
+
+**P09** The curl grew taller than her basket. Through its open side, she could see a hollow just like the ones she played in. She had sat inside a curled road hundreds of times. She had never sat inside a curling one.
+
+**P10** Orla put her basket into the hollow. The leaf turned. The basket slid to the bottom and stayed there while the green wall moved around it. Slowly, the whole curl rolled a little way towards home.
+
+**P11** ‘Room for me?’ Orla stepped inside. As the road rolled, she shuffled her boots to stay at the bottom. Swish, step. Swish, step. More leaf wound around the outside. Through the round opening, she watched the white rock grow smaller.
+
+**P12** Over the stream she went, tucked inside her green wheel. Water dripped from the leaf onto her nose. She wiped it with her sleeve and kept stepping. Swish, step. Swish, step. At last the curl gave one gentle wobble and stopped beside its stem, right outside her house.
+
+**P13** Dad looked out. ‘How was your walk?’ Orla climbed through the round opening with her basket. ‘The hill whistles,’ she said. ‘And I came home inside the road.’
+
+**P14** After lunch, they sat together in the cool green curl. Orla showed Dad how to make the hill's noise. Hooooo. Wheeeeee! A drop of water fell from the ceiling into his ear. Orla laughed. Dad moved over.
+
+
+# C04 — The Marble Thief
+
+**P01** Ada’s cardboard castle had two towers, a tunnel and a gate just big enough for a marble. She put a blue marble beside it. The first royal visitor was ready.
+
+**P02** Grandad came in from the rain and left his wet yellow umbrella behind her table. ‘I’ll make some tea,’ he said. ‘Then may I visit the castle?’
+
+**P03** ‘You’ll have to be very small.’ Ada glued a flag onto a tower. Then she reached for the blue marble. It had gone.
+
+**P04** She peered through the castle gate. She looked inside both towers and under her chair. No blue marble. ‘Visitors are supposed to use the entrance,’ she told the castle.
+
+**P05** Ada took a green marble from her bag and set it beside the castle. She turned to fetch a biscuit. Tick. When she turned back, the green marble had gone too.
+
+**P06** ‘Grandad! Something is taking my marbles!’ Grandad looked into his cup. ‘Well, it isn’t putting them in my tea.’
+
+**P07** Ada studied the table. There were no holes. She moved the glue pot to check beneath it. Her round pencil began to roll. She caught it with one finger.
+
+**P08** The pencil had rolled towards the castle—and the far edge of the table, hidden behind it. Ada bent down. The old tabletop sloped a little that way. She took a striped marble from her bag. This visitor would have someone watching.
+
+**P09** She went round to the far side, reached across and put the striped marble where the others had been. It rolled past the glue pot, disappeared behind a tower and dropped over the edge. Tick.
+
+**P10** Below the table sat Grandad’s umbrella, open and upside down like a great yellow bowl. The striped marble circled inside it. The blue and green marbles lay together beside a spoke. Ada lifted them out. ‘I’ve found the thief. It has a handle.’
+
+**P11** Grandad came to look. ‘Shall I move it?’ Ada glanced from the umbrella to the castle gate. ‘Wait. I think it can help.’
+
+**P12** She fetched a long strip of cardboard and folded up its sides. One end went beneath the castle gate. The other pointed down into the umbrella. She moved her bag of marbles into a cup so they would stay put.
+
+**P13** ‘Now you can visit,’ she told Grandad. He chose the green marble and sent it through the tunnel. It emerged at the gate, rattled down the new slide and spun round the yellow bowl.
+
+**P14** ‘A castle with a lake!’ said Grandad. Ada sent the blue marble after it. ‘A lake where you can’t get wet.’
+
+**P15** They tried every marble in the bag. When the tea was ready, Grandad stood up. ‘Where’s my biscuit?’ Ada checked the umbrella. ‘Not this time,’ she said. It was in his other hand.
+
+
+# C05 — A Long Way in Blue
+
+**P01** Etta was hunting for a matching sock when something splashed inside the sock she already had.
+
+**P02** She held it by the toe. A tiny whale was swimming round its blue stripe. Whenever it reached the heel, it disappeared behind the sock and came round again.
+
+**P03** Etta spread the sock flat on the floor. The whale stopped. It looked at her with one shiny eye. ‘Excuse me,’ it said. ‘Is there any more sea?’
+
+**P04** ‘That’s my sock,’ said Etta. The whale looked down. ‘Oh. That explains the heel.’ It swam another circle. Etta watched its little tail pass the same loose thread twice. There wasn’t much exploring to do in a sock.
+
+**P05** She knew where there was a sea. In her biggest picture book, a blue ocean stretched across two whole pages. There were cliffs at one end and a ship far away. She opened the book on the floor. ‘How about that?’
+
+**P06** The whale lifted its head. ‘Oh,’ it whispered. Then it splashed so hard that Etta’s thumb got wet.
+
+**P07** ‘I’ll make you a river,’ said Etta. She fetched a red ribbon and laid one end against the stripe. ‘You could swim along this.’ The whale nudged the ribbon. Its nose made a tiny bumping sound. It tried again, sideways. Bump.
+
+**P08** Etta studied the sock. The whale could pass the heel and the loose thread, but it never crossed the white wool above the stripe. ‘Perhaps you need blue.’ Under the table lay her long blue scarf. Yesterday it had been a dragon’s tail.
+
+**P09** She tucked one end against the stripe. The whale’s nose slipped into the scarf. Then its fins. Then—swish!—its whole body followed. It raced down the blue wool, leaving a trail of little dark spots.
+
+**P10** Etta hurried ahead and spread the scarf towards the book. At the edge of the page, the whale stopped again. Between its nose and the ocean lay a strip of white paper.
+
+**P11** ‘Wait.’ Etta slid the scarf over the white edge until its woolly tip touched a painted wave. The whale wriggled forward. For a moment, its tail was wool-blue and its nose was ocean-blue. Then it dived.
+
+**P12** The flat painted sea puckered into waves. The distant ship rocked. Far beneath it, a small dark shape turned a wonderful, enormous circle.
+
+**P13** Etta reached for her scarf. Then she left it where it was. She fetched a cushion instead and lay beside the open book. After a while, the whale returned to the edge of the page. It blew a tiny fountain, just for her.
+
+**P14** A little wave ran down the scarf and tickled Etta’s toes. She tucked her feet closer. She had never been to the seaside in her slippers before.
+
+
+# C06 — The Dragon in the Freezer
+
+**P01** One snowy afternoon, Em made two dragons. Hers had a long tail. The one for Kit had a crooked horn and a mouth wide enough to swallow a mountain.
+
+**P02** But Kit was away. Em played with her dragon until its tail broke off and its head became a snowball. Then she put Kit’s dragon in a box and carried him indoors.
+
+**P03** Mum found a place for him in the freezer, beside the peas.
+
+**P04** Every day, Em lifted the lid. There was his crooked horn. There was his enormous mouth. She shut the box quickly.
+
+**P05** By Saturday, the snow in the garden had gone. Kit came through the gate carrying a pine cone. Em met him before he reached the door. ‘I saved you something.’
+
+**P06** At the kitchen table, she opened the box. Kit bent so low that his nose almost touched the dragon’s. ‘He needs a mountain,’ he said.
+
+**P07** Em fetched an upside-down bowl. Kit put his pine cone beside it. ‘This is mine. She’s got spikes all over.’ He walked her up the bowl, but she slipped off. Through the window, he spotted the heap of earth beside Mum’s new flower bed. ‘That mountain!’
+
+**P08** Em put the lid back on. ‘He has to stay cold.’
+
+**P09** ‘We could play out there for a bit.’ Kit waited, holding his cone. Em pressed each corner of the lid until it clicked. ‘He’ll melt.’
+
+**P10** Kit looked at the box, then out at the garden. ‘I’m going to try mine.’ He pulled on his boots. Em carried the box back to the freezer.
+
+**P11** Outside, Kit made a path up the earth heap. His dragon climbed it backwards. She tumbled down, bounced off his boot and disappeared into a tuft of grass. Kit lay flat to find her.
+
+**P12** Em stood with her hand on the freezer door. Then she opened it again.
+
+**P13** She fetched an old baking tray and a clean tea towel. She tucked the towel around the snow dragon, leaving his head poking out. At the back door, she stopped to look at his horn. Then she carried him outside.
+
+**P14** Kit scrambled up. ‘Where does he want to go?’ Em pointed to the very top.
+
+**P15** They leaned the tray against the heap. Em unwrapped the dragon and set him on it. ‘Ready?’ Kit cupped his hands at the bottom. Em let go. The dragon shot down the tray, straight into Kit’s muddy palms.
+
+**P16** They gave him another go. Then Kit’s dragon raced him. They dug a cave and made a twig bridge. Water dripped from the snow dragon’s tail. Em moved him into the shade while they finished the bridge.
+
+**P17** By the time the shadows reached the flower bed, his crooked horn was gone. His wide mouth had closed. Em held the last small lump on the tea towel. Kit sat beside her without touching it.
+
+**P18** ‘One more slide,’ Em said.
+
+**P19** She tipped the tray a little steeper. The lump slid all the way down, leaving a wet line behind it. This time, when Em reached for him, there was only a thin piece of ice. She laid it at the cave entrance.
+
+**P20** Kit put his pine cone at the top of the tray. He kept one finger against her spikes. ‘Your go.’ Em wiped her hands on her trousers and reached up. Kit hurried to the bottom, ready to catch.
+
+
+
+=== ARTIFACT reviews/first-draft-review.md ===
+# First drafts — kết quả hai review độc lập
+
+Ngày 02/12/2026. Hai executions thực sự, không peer exposure trước submission. Cả hai đọc đủ sáu bản với neutral IDs và creative directions; không author rationale/knowledge mapping/expected winner. Coordinator biết mapping, không blind. Nguồn nguyên văn: [CRAFT](raw/R02-CRAFT.json) và [LANGUAGE](raw/R02-LANGUAGE.json); [freeze](../evidence/first-assessment-freeze.json), [scorecard](creative-scorecard.csv), [calculation](score-summary.json). “Độc lập” ở execution/context, không đa dạng model, reviewer người thật hoặc bằng chứng không có shared bias. Runtime không attest model.
+
+## Điểm và target đã freeze
+
+Điểm 1–5 là phán đoán biên tập. S = weighted subtotal; K = known weight; A = applicable weight; normalized = 100×S/K; coverage = K/A. Cả hai review chấm tám dimensions, U/P UNKNOWN nên **K=90, A=100, coverage=90%** cho mọi hàng. U/P không được thay bằng điểm “phù hợp tuổi” hoặc “dễ sản xuất”. N/A không dùng để bỏ điểm yếu. Cả sáu đủ eligibility trong rubric; không thấy major coherence/critical text flag ở hai reviews, mỗi truyện có memorable moment. Rights/child/render clearance vẫn UNKNOWN.
+
+|Hạng điểm mô tả|Truyện|CRAFT S/K → normalized|LANGUAGE S/K → normalized|Mean / mức|
+|---|---|---|---|---|
+|1|C02 — Bess's Little Surprise|86/90 → 95,56|86/90 → 95,56|95,56 — EXCELLENT|
+|2|C06 — The Dragon in the Freezer|85,6/90 → 95,11|82,6/90 → 91,78|93,44 — EXCELLENT|
+|3|C05 — A Long Way in Blue|83,4/90 → 92,67|78/90 → 86,67|89,67 — GOOD|
+|4|C01 — The Table Was Hungry|77/90 → 85,56|78,6/90 → 87,33|86,44 — GOOD|
+|5|C03 — The Road That Rolled Home|74,4/90 → 82,67|74,4/90 → 82,67|82,67 — GOOD|
+|6|C04 — The Marble Thief|74,4/90 → 82,67|68,4/90 → 76,00|79,33 — ACCEPTABLE|
+
+**Target đạt trong phạm vi rubric text:** median sáu means **88,06 ≥80**; **5/6 GOOD trở lên**, không loại truyện thấp. Không làm tròn C04 thành 80 để nâng mức. Đây là editorial targets tự đặt trước, không ngưỡng khoa học hay industry benchmark.
+
+Sở thích tổng thể khác bảng điểm: CRAFT đặt **C02=C05 > C06=C01 > C03 > C04**; LANGUAGE đặt **C06 > C02 > C05=C01 > C03 > C04**. C06 đứng đầu LANGUAGE dù điểm C02 cao hơn là khác biệt hợp lệ giữa holistic preference và profile dimensions. Không chỉnh raw scores để ép khớp ranking.
+
+## Findings có locator và disposition
+
+Các judgments dưới là **SUPPORTED ở exact first-draft text**; expected editorial benefit là **HYPOTHESIS**. Source finding phải ghép reviewer+ID vì ID có thể trùng giữa hai outputs. Mapping: N71=C01, N24=C02, N86=C03, N13=C04, N59=C05, N42=C06.
+
+|Truyện|Bằng chứng mạnh / moment|Finding và quyết định editorial|
+|---|---|---|
+|C01 P04–P17|Clover từ bị bàn đuổi thành đuổi sandwich; kiểm tra ghế và ria rau là hai tag khác nhau. Cả hai đánh H=5.|CRAFT N71-F1: vòng xoay chưa mô tả rõ hình học; LANGUAGE N71-F1: sightline phải giữ dramatic irony. **Giữ nguyên**: rùa cố ngoái và Clover bám giả định sai là cách đọc hợp lệ. Không thêm giải thích cơ học vào gag khi chưa thấy failure từ staging.|
+|C02 P02–P18|Bess bác cách mang chuông trong túi và trở thành một phần quà; Gil có dry replies. Cả hai I/V/H/E=5.|Cả hai N24-F1: tác nhân chạm lever chưa rõ. N24-F2: quilt/parcel cần mặt thoáng, lời nhắc thở không clearance. **Sửa P09/P11**, giữ lựa chọn của Bess và câu phản biện Gil. Lộ mặt có thể giảm surprise; comparison phải kiểm trade-off.|
+|C03 P01/P06–P14|Nắng cuộn con đường đã trải vì mưa; Orla thử giỏ rồi dùng chính curl để về. Cả hai O/H=5, V=3.|Cả hai N86-F1: support qua stream chưa đầy đủ, có thể đi trên phần lá chưa cuộn. **Giữ nguyên text**, ghi requirement cho probe; thêm physics không cần thiết có thể giảm wonder. LANGUAGE N86-F2 không yêu cầu thêm thoại Dad.|
+|C04 P07–P15|Pencil clue→watched marble→umbrella→castle lake; Ada giải bằng thử, Grandad không giải hộ.|CRAFT N13-F1 và LANGUAGE N13-F1: reveal hợp lý, clue visibility cần bố trí. LANGUAGE N13-F2: cup có thể rỗng trước tea ready. **Giữ nguyên** vì không có contradiction bắt buộc; không lộ umbrella sớm để chạy theo một sở thích puzzle.|
+|C05 P07–P14|Whale chuyển wool-blue→ocean-blue, biển phẳng nổi sóng, Etta để cầu lại. Cả hai O/H/L=5.|LANGUAGE N59-F1: book có thể chuyển tới sock, nên khoảng cách không tự là obstacle bắt buộc. **Sửa P07** thành ý muốn làm river; không thêm luật giả cấm di chuyển sách. CRAFT N59-F1/F2 và LANGUAGE N59-F2: bảo vệ transition/bridge/quiet ending.|
+|C06 P09–P20|Em vẫn chăm vật sau khi quyết định chơi; “One more slide” rồi Kit mời lượt mới. Cả hai I/A/H/M/L=5.|LANGUAGE N42-F1: definite article ở opening hơi khựng. **Sửa P01**. CRAFT N42-F1 và LANGUAGE N42-F2: giữ Kit chờ, không ép lời trấn an/moral vào đoạn kết.|
+
+## Dissent cần giữ
+
+Theo threshold ≥1 điểm/dimension: C01 khác L (4/5); C04 khác A (5/4), V (4/3), M (4/3); C05 khác E và A (5/4); C06 khác E (5/4). C02/C03 không khác numeric dimensions, không có nghĩa agreement chứng minh quality khách quan. Không truyện nào lệch ≥8 normalized points. C04 vẫn là nơi bất đồng rộng nhất về mức trọn vẹn, voice và warmth; ranking cuối nhóm không tương đương thất bại.
+
+Cả sáu có constraints về vật thể/không gian và ending ấm; sáu narrative engines phân biệt được nhưng không phải creative range vô hạn. Không evidence trẻ cười, ghi nhớ, hiểu English, muốn xem lại hoặc learning. Tests là text interpretation; speaker-identification đã biết nguồn, không blind accuracy. Các gates không phát hiện critical text flag, không phải chứng nhận an toàn/quyền.
+
+Editorial pass là một pass của coordinator, **4 paragraph changes / 3 stories**, ba bản exact carry-forward. [Before/after đầy đủ](../evidence/editorial-change-record.json) giữ lý do và trade-offs. Không structural rewrite, không ghi đè first drafts. Sở thích bản sau chờ independent comparative review, không suy từ lượng sửa.
+
+
+
+=== ARTIFACT reviews/comparative-editorial-review.md ===
+# First draft và edited — comparative disposition
+
+Ngày 02/12/2026. [Raw review](raw/R02-COMPARE.json), [exact mapping](../evidence/comparative-mapping.json), [input freeze](../evidence/comparative-input-freeze.json), [scorecard](comparative-scorecard.csv), [derived summary](comparative-summary.json). Một execution riêng đọc đủ 12 sides; không edition mapping, prior scores/findings hoặc editorial rationale. Coordinator biết mapping. Che nhãn không ngăn suy bản sửa, không double-blind.
+
+|Truyện / pair|Preference và confidence|Điều reviewer thấy / quyết định coordinator|
+|---|---|---|
+|C01 / T51|IDENTICAL, cao|P01–P17 byte-equivalent prose. T51-F01 MINOR: lettuce ngoài tầm ở P10, trong miệng ở P12, chưa kể lần ngoạm. Giữ nguyên: có thể xảy ra giữa beats; ghi yêu cầu nối action khi phân cảnh. Không gọi identical là improvement.|
+|C02 / T62|EDITED X PREFERRED, vừa|P09 rõ lever chạm tin; P11 mặt để thoáng rõ hơn. T62-F01 MINOR mới ở X: “Just my back” không có action/lời phủ chăn ngay trước; Y có yêu cầu tự đủ hơn. **Giữ edited với trade-off**, câu này có thể đọc là chỉ dẫn chủ động ngắn của Bess. Không thêm cử chỉ hậu review, không báo mọi câu đều tốt hơn. T62-F02 về lever ở first là finding cũ được sửa trong X.|
+|C03 / T26|IDENTICAL, cao|Setup curled/curling, basket trial và green wheel giữ nguyên; stream/leaf geometry cần staging. Không thêm physics hoặc Dad subplot để lấy điểm voice.|
+|C04 / T17|IDENTICAL, cao|Clue/test/reuse và umbrella reveal giữ nguyên. Cup có thể chưa có tea; không có contradiction bắt buộc. Không biến preference về puzzle fair-play thành yêu cầu spoil reveal.|
+|C05 / T38|EDITED Y PREFERRED, thấp|P07 “I’ll make you a river” thêm playful intent. Mất chỉ dẫn khoảng cách trực tiếp, nhưng P05/P10 vẫn cho vị trí; core experience không đổi. Giữ transition P11–P12 và scarf P13.|
+|C06 / T94|EDITED Y PREFERRED, thấp|Chỉ P01 “One snowy afternoon” tự nhiên hơn khi mở cảnh. First không sai ngữ pháp nghiêm trọng; không nâng thành cải thiện cảm xúc/ending. Giữ toàn bộ action P02–P20.|
+
+Tổng: **3 prefer edited / 3 identical / 0 prefer first / 0 mixed / 0 inconclusive**. Không major regression hoặc unresolved serious coherence được reviewer xác định; đây là SUPPORTED scoped judgment, không proof không còn lỗi. C02 còn minor regression/trade-off về ellipsis, không che bằng preferred verdict. Quyền, child suitability, render safety, timing, production cost vẫn UNKNOWN.
+
+## Điểm riêng của comparative reader
+
+Mọi profile A=100, K=90, coverage=90%; U/P UNKNOWN. First và edited có **cùng numeric profile trong từng cặp**: C01 S=76,6/90→85,11; C02 80/90→88,89; C03 83,4/90→92,67; C04 76,4/90→84,89; C05 83,4/90→92,67; C06 82,6/90→91,78. Điểm ordinal integer chưa phân giải những preference nhỏ; delta=0 không chứng minh equivalence.
+
+Không so những điểm này với hai initial reviewers để tính hiệu quả biên tập. Đặc biệt C04 không trở thành “đã cải thiện qua biên tập” khi comparative reader chấm cao hơn, vì C04 **giữ nguyên**. Target first drafts chỉ dùng hai initial profiles đã freeze.
+
+Schema deviation: reviewer dùng `status: SUPPORTED` cho các score integer thay `SCORED`. Raw giữ nguyên; derived calculator chỉ map tám integer statuses ấy sang SCORED, giữ U/P UNKNOWN và mọi số điểm. Không tự tạo missing scores. Hai agent-message chunks được nối exact theo events, giống quy trình hai initial reviews. Runtime usage được báo nguyên trạng, không suy số token toàn prose từ con số cuối của runtime.
+
+Không sửa tác phẩm sau comparative; hash [edited candidates](../evidence/edited-candidates.json) vẫn khớp. Không sử dụng lượt recheck mới: ba lần service failure trước đã hết headroom trong tổng cap 13 attempts. Việc giữ text dựa trên minor trade-off có cách đọc hợp lệ, không dùng resource shortage để bỏ qua major finding. Nếu Red Team phát hiện material blocker cần sửa/recheck, phần phụ thuộc phải HOLD/PARTIAL.
+
+
+
+=== ARTIFACT reviews/creative-scorecard.csv ===
+story_id,reviewer,neutral_id,E,I,O,A,V,H,M,L,U,P,subtotal_S,known_weight_K,applicable_weight_A,coverage_K_over_A,normalized,eligible,gate_status
+C01,R02-CRAFT,N71,5,4,4,4,4,5,4,4,,,77.0,90,100,0.9,85.55555555555557,True,NO_CRITICAL_TEXT_FLAG_IDENTIFIED; rights/child/render remain UNKNOWN
+C01,R02-LANGUAGE,N71,5,4,4,4,4,5,4,5,,,78.6,90,100,0.9,87.33333333333334,True,NO_CRITICAL_TEXT_FLAG_IDENTIFIED; rights/child/render remain UNKNOWN
+C02,R02-CRAFT,N24,5,5,4,5,5,5,4,5,,,86.0,90,100,0.9,95.55555555555556,True,NO_CRITICAL_TEXT_FLAG_IDENTIFIED; rights/child/render remain UNKNOWN
+C02,R02-LANGUAGE,N24,5,5,4,5,5,5,4,5,,,86.0,90,100,0.9,95.55555555555556,True,NO_CRITICAL_TEXT_FLAG_IDENTIFIED; rights/child/render remain UNKNOWN
+C03,R02-CRAFT,N86,4,4,5,4,3,5,4,4,,,74.4,90,100,0.9,82.66666666666667,True,NO_CRITICAL_TEXT_FLAG_IDENTIFIED; rights/child/render remain UNKNOWN
+C03,R02-LANGUAGE,N86,4,4,5,4,3,5,4,4,,,74.4,90,100,0.9,82.66666666666667,True,NO_CRITICAL_TEXT_FLAG_IDENTIFIED; rights/child/render remain UNKNOWN
+C04,R02-CRAFT,N13,4,4,4,5,4,4,4,4,,,74.4,90,100,0.9,82.66666666666667,True,NO_CRITICAL_TEXT_FLAG_IDENTIFIED; rights/child/render remain UNKNOWN
+C04,R02-LANGUAGE,N13,4,4,4,4,3,4,3,4,,,68.4,90,100,0.9,76.00000000000001,True,NO_CRITICAL_TEXT_FLAG_IDENTIFIED; rights/child/render remain UNKNOWN
+C05,R02-CRAFT,N59,5,4,5,5,4,5,4,5,,,83.4,90,100,0.9,92.66666666666667,True,NO_CRITICAL_TEXT_FLAG_IDENTIFIED; rights/child/render remain UNKNOWN
+C05,R02-LANGUAGE,N59,4,4,5,4,4,5,4,5,,,78.0,90,100,0.9,86.66666666666667,True,NO_CRITICAL_TEXT_FLAG_IDENTIFIED; rights/child/render remain UNKNOWN
+C06,R02-CRAFT,N42,5,5,4,5,4,5,5,5,,,85.6,90,100,0.9,95.11111111111111,True,NO_CRITICAL_TEXT_FLAG_IDENTIFIED; rights/child/render remain UNKNOWN
+C06,R02-LANGUAGE,N42,4,5,4,5,4,5,5,5,,,82.6,90,100,0.9,91.77777777777777,True,NO_CRITICAL_TEXT_FLAG_IDENTIFIED; rights/child/render remain UNKNOWN
+
+
+
+=== ARTIFACT reviews/comparative-scorecard.csv ===
+story_id,pair_id,side,edition,E,I,O,A,V,H,M,L,U,P,subtotal_S,known_K,applicable_A,coverage,normalized,raw_numeric_status,derived_numeric_status
+C01,T51,X,edited,5,4,4,4,4,4,4,5,,,76.6,90,100,0.9,85.11111111111111,SUPPORTED,SCORED
+C01,T51,Y,first,5,4,4,4,4,4,4,5,,,76.6,90,100,0.9,85.11111111111111,SUPPORTED,SCORED
+C02,T62,X,edited,5,5,4,4,5,4,4,4,,,80.0,90,100,0.9,88.88888888888891,SUPPORTED,SCORED
+C02,T62,Y,first,5,5,4,4,5,4,4,4,,,80.0,90,100,0.9,88.88888888888891,SUPPORTED,SCORED
+C03,T26,X,edited,5,4,5,5,4,5,4,5,,,83.4,90,100,0.9,92.66666666666667,SUPPORTED,SCORED
+C03,T26,Y,first,5,4,5,5,4,5,4,5,,,83.4,90,100,0.9,92.66666666666667,SUPPORTED,SCORED
+C04,T17,Y,edited,4,4,4,5,4,5,4,4,,,76.4,90,100,0.9,84.8888888888889,SUPPORTED,SCORED
+C04,T17,X,first,4,4,4,5,4,5,4,4,,,76.4,90,100,0.9,84.8888888888889,SUPPORTED,SCORED
+C05,T38,Y,edited,5,4,5,5,4,5,4,5,,,83.4,90,100,0.9,92.66666666666667,SUPPORTED,SCORED
+C05,T38,X,first,5,4,5,5,4,5,4,5,,,83.4,90,100,0.9,92.66666666666667,SUPPORTED,SCORED
+C06,T94,Y,edited,4,5,4,5,4,5,5,5,,,82.6,90,100,0.9,91.77777777777777,SUPPORTED,SCORED
+C06,T94,X,first,4,5,4,5,4,5,5,5,,,82.6,90,100,0.9,91.77777777777777,SUPPORTED,SCORED
+
+
+
+=== ARTIFACT evidence/editorial-change-record.json ===
+{
+  "date": "2026-12-02",
+  "owner": "coordinator; self-editor, not blind or independent",
+  "single_pass": true,
+  "source_assessment_freeze_sha256": "57bc3ae181f4851a879e06acb203efeca59edba892a8bf21a914c85c3687262b",
+  "changes": [
+    {
+      "story_id": "C02",
+      "paragraph_id": "P09",
+      "before": "They heaved the parcel onto Gil's handcart. He lifted the handles.\n\nDING.\n\nBess froze.\n\n‘Perhaps Rufus won't hear,’ said Gil.\n\nDING-DING.",
+      "after": "They heaved the parcel onto Gil's handcart. He lifted the handles. Inside the tin, the bell tipped and its little lever caught against the side.\n\nDING.\n\nBess froze.\n\n‘Perhaps Rufus won't hear,’ said Gil.\n\nDING-DING.",
+      "type": "line/action-clarity edit; not structural rewrite",
+      "source_finding": "CRAFT N24-F1; LANGUAGE N24-F1",
+      "reason": "Cụ thể hóa tác nhân làm chuông kêu ở bước ngoặt, giữ surprise sau hành động nâng xe.",
+      "expected_improvement": "HYPOTHESIS: Cụ thể hóa tác nhân làm chuông kêu ở bước ngoặt, giữ surprise sau hành động nâng xe.",
+      "potential_tradeoff": "Một câu giải thích cơ học thêm có thể báo trước DING và làm nhịp chậm hơn; không chứng minh bell physics bằng prose."
+    },
+    {
+      "story_id": "C02",
+      "paragraph_id": "P11",
+      "before": "Her nose poked out between the cushions.\n\n‘Put the quilt over me. Loosely. I need to breathe.’\n\n‘You could carry the bell in your pocket.’\n\n‘And spoil all this wrapping?’",
+      "after": "Her face poked out between the cushions.\n\n‘Just my back,’ said Bess. ‘Leave my face out.’\n\n‘You could carry the bell in your pocket.’\n\n‘And spoil all this wrapping?’",
+      "type": "line/action-clarity edit; not structural rewrite",
+      "source_finding": "CRAFT N24-F2; LANGUAGE N24-F2",
+      "reason": "Chuyển safeguard từ chỉ nhắc thở sang phạm vi phủ cụ thể, giữ quyết định vô lý của Bess và đối đáp với Gil.",
+      "expected_improvement": "HYPOTHESIS: Chuyển safeguard từ chỉ nhắc thở sang phạm vi phủ cụ thể, giữ quyết định vô lý của Bess và đối đáp với Gil.",
+      "potential_tradeoff": "Mặt lộ có thể làm surprise nhận ra Bess yếu hơn; cần sightline khi dựng. Đây không phải safety clearance."
+    },
+    {
+      "story_id": "C05",
+      "paragraph_id": "P07",
+      "before": "But the book was across the room. Etta fetched a red ribbon and laid one end against the stripe. ‘You could swim along this.’ The whale nudged the ribbon. Its nose made a tiny bumping sound. It tried again, sideways. Bump.",
+      "after": "‘I’ll make you a river,’ said Etta. She fetched a red ribbon and laid one end against the stripe. ‘You could swim along this.’ The whale nudged the ribbon. Its nose made a tiny bumping sound. It tried again, sideways. Bump.",
+      "type": "line/action-clarity edit; not structural rewrite",
+      "source_finding": "LANGUAGE N59-F1",
+      "reason": "Thể hiện việc xây đường là lựa chọn chơi của Etta, không giả khoảng cách là trở ngại không thể giải bằng di chuyển sách.",
+      "expected_improvement": "HYPOTHESIS: Thể hiện việc xây đường là lựa chọn chơi của Etta, không giả khoảng cách là trở ngại không thể giải bằng di chuyển sách.",
+      "potential_tradeoff": "Giảm cảm giác obstacle bắt buộc và tăng một lời nói về ý định; vẫn giữ red/blue trial và white margin."
+    },
+    {
+      "story_id": "C06",
+      "paragraph_id": "P01",
+      "before": "On the snowy afternoon, Em made two dragons. Hers had a long tail. The one for Kit had a crooked horn and a mouth wide enough to swallow a mountain.",
+      "after": "One snowy afternoon, Em made two dragons. Hers had a long tail. The one for Kit had a crooked horn and a mouth wide enough to swallow a mountain.",
+      "type": "line/action-clarity edit; not structural rewrite",
+      "source_finding": "LANGUAGE N42-F1",
+      "reason": "Mở một thời điểm mới tự nhiên hơn khi chưa có buổi chiều được xác định trước.",
+      "expected_improvement": "HYPOTHESIS: Mở một thời điểm mới tự nhiên hơn khi chưa có buổi chiều được xác định trước.",
+      "potential_tradeoff": "Mất chút giọng hồi tưởng về một buổi chiều cụ thể; không đổi sự kiện."
+    }
+  ],
+  "unchanged": [
+    "C01",
+    "C03",
+    "C04"
+  ],
+  "retained_tradeoffs": [
+    "C01 rotational geometry/sightlines",
+    "C03 support under leaf curl over stream",
+    "C04 umbrella reveal and unspecified cup state"
+  ],
+  "post_review_changes": []
+}
+
+
+
+=== ARTIFACT analysis/narrative-diversity-analysis.md ===
+# Range sáng tác và các điểm còn giống nhau
+
+Ngày 02/12/2026. [Fingerprints](narrative-fingerprints.json) do coordinator rút từ frozen first drafts; đối chiếu độc lập tại raw reviews `cross_story_diversity` và `stories[*].tests`. Phân loại **SUPPORTED text interpretation**, không originality clearance, spontaneous range hoặc chứng minh engine series dài hạn.
+
+|Truyện|Nguồn tạo diễn biến|Phân bố thông tin / choice / ending|
+|---|---|---|
+|C01|Dramatic irony và appetite-driven pursuit|Người đọc thấy head trước Clover; cô cố ổn định sai đối tượng rồi tổ chức lại picnic. Sandwich chase và stool/moustache tags.|
+|C02|Preference của Bess làm giải pháp ngày càng bất tiện|Mọi người biết món quà, chờ hệ quả của effort giấu quà. Bess từ chối pocket; người tặng thành surprise; tea towel đảo tiêu chuẩn wrapping.|
+|C03|World cycle mở đường rồi rút đường|Orla biết hollow tĩnh, thử basket động rồi đi cùng transformation. Mối đe dọa trở thành phương tiện về; chia tiếng đá với Dad.|
+|C04|Tìm nguyên nhân của mất đồ bằng thử nghiệm|Người đọc và Ada phát hiện qua pencil/marble, không có thủ phạm ác. Reveal mở sang trò chơi bằng vật hứng.|
+|C05|Khám phá luật đi qua màu và bề mặt|Etta thử sai, nối các bề mặt; một thế giới trong sách mở ra và nối lại với phòng. Mục đích khám phá/wonder, không về nhà hoặc phá án.|
+|C06|Giữ hình dạng món quà xung đột với cùng chơi|Mất hình dạng không đảo ngược; Em tự cho lần trượt cuối, Kit trao một lượt mới. Emotion không cần lời moral hoặc happy magical restoration.|
+
+Ba cặp dễ bị gọi nhầm là trùng: **C01/C04** đều có reveal nhưng phân bố thông tin khác (dramatic irony vs cùng điều tra); **C03/C05** đều học luật nhưng một truyện dùng environmental retraction để về, truyện kia nối surface để mở nơi mới; **C02/C06** đều có món dành cho người khác nhưng comedy tự gây bất tiện khác irreversible preservation/play choice. Không chỉ đổi nouns, nhưng cũng không sáu mẫu hoàn toàn không họ hàng.
+
+**Recurring fingerprints:** cả sáu dựa nhiều vào movable objects, vật liệu/không gian, goal nhỏ và kết ấm qua chơi/ăn/ở cùng. Các explorers Orla/Ada/Etta cùng giải bằng quan sát và thử; chưa có đối kháng xã hội mạnh, ensemble lớn, absurd linguistic comedy hoặc long-form plotting. Đây là giới hạn phạm vi, không yêu cầu thêm truyện ngoài sáu brief hoặc phạt gentle stories.
+
+So với bốn premises Round01, batch này cho thấy **range được giao rộng hơn đã có đầu ra cụ thể**, gồm wordless physical comedy, deliberate comic stubbornness, magic world và mystery. Round01/02 khác prompt, authoring/context, length và editorial pipeline; không có matched control, nên **REJECTED** kết luận “method mới làm quality/range tăng X%”. Sáu directions đã có trong brief; không claim authors tự phát minh danh mục range. Title/genre labels không được dùng như oracle của diversity.
+
+Originality: các motifs nhầm animal thành vật, món quà bọc quá nhiều, vật tuyết tan hoặc thế giới trong sách đều có thể quen thuộc; tổ hợp riêng trong văn bản có imagination nhưng chưa so exhaustive corpus. Không phát hiện distinctive copying trong scope đọc không tương đương rights clearance. Không thay tên/props từ Round01; không bê sequence dựng máy pizza từ Shaun. Không chọn series từ bảng này.
+
+
+
+=== ARTIFACT analysis/knowledge-methodology-assessment.md ===
+# Tri thức và phương pháp: đã dùng gì, chứng minh được gì?
+
+Ngày 02/12/2026. Source scope: frozen author packets, sáu `evidence/Cxx-author-delivery.json`, first drafts Cxx/Pxx và các review bind với exact text. **VERIFIED** packet delivery/bytes không đồng nghĩa VERIFIED cognitive use. `inputs_used` là self-report; output locators cho phép đối chiếu nhưng không chứng minh causal effect. Những nhãn dưới là assessment trong Round02, không nâng cấp knowledge base lịch sử.
+
+## Trace từ input tới tác phẩm
+
+|Knowledge / purpose|Delivery, self-report và output evidence|Assessment / positive và negative evidence|Giới hạn, counterexample|
+|---|---|---|---|
+|K01 / P01: choice thể hiện preference|C02 tự báo K01/P01: P10–P11 Bess chọn giữ việc gói thay vì dùng túi; C06 tự báo K01: P10–P13/P18–P19 Em chấp nhận thay đổi vật mình giữ.|**POSITIVE EVIDENCE** về khả năng triển khai hai preference khác nhau trong text.|Không kiểm cùng premise không có K01. Một choice không chứng minh character identity bền qua series. P01 được cung cấp cho C06 nhưng không có self-report riêng, không tự bổ sung.|
+|K02 / P02: nhu cầu không trùng nhau|C06 tự báo K02, P07–P12/P20: giữ nguyên món quà vs chơi; Kit tự chơi và sau đó mời Em.|**POSITIVE EVIDENCE**: không cần một người giảng giải, không ép cả hai lập tức đồng ý.|Một emotional story, chưa phân biệt tác dụng K02 với brief; P02 delivered nhưng usage riêng không attested. C01 solo/focal comic arc không cần conflict giữa hai nhu cầu ngang nhau.|
+|K03 / P03: giải pháp tạo trở ngại tiếp|C01 tự báo K03 P08–P11: để giỏ lên bàn làm dừng bàn rồi quay vòng để tìm rau.|**MIXED EVIDENCE**: có causal escalation, nhưng reach/lettuce continuity cần đọc kỹ; pattern chỉ là khung, không bảo đảm staging rõ.|P03 được gửi nhưng không tự báo riêng. C06 dùng loss/acceptance, không cần escalation kiểu này; không ép tất cả có ba lần thất bại.|
+|K04 / P04: thông tin đổi lựa chọn|C04 tự báo K04/P04 P07–P13, pencil→test→umbrella→game; C05 tự báo K04/P04 P07–P11, red fails→blue connects→margin crossed.|**POSITIVE EVIDENCE** về clue-to-action; **MIXED** ở khả năng tạo nhân vật riêng, vì cơ chế khám phá không tự tạo voice.|Mystery và wonder cùng causal family thử/nhận ra quy luật; không gọi hai labels là hai phương pháp đã độc lập chứng minh. Giải quyết đơn giản ngay sau finding có thể đủ; không ép post-reveal game cho mọi mystery.|
+|K05 / P05: world property làm đổi cách đi|C03 tự báo K05/P05 P06–P12: nước không đủ, hollow curl trở thành phương tiện về.|**POSITIVE EVIDENCE** cho world-dependent solution trong text.|Rolling mechanics, safety và clarity trên animation chưa kiểm. Chưa phải paper material simulation hoặc proof differentiation thương mại.|
+|K06 / P06: factual knowledge thay đổi hành động|C05 được cung cấp cả hai, không self-report đã dùng. Whale/blue là fictional rule, không lesson khoa học.|**NOT EXERCISED** như factual/educational method; không đánh dấu failure vì tác giả chọn fantasy hợp brief.|Không có learning outcome, fact-control comparison hoặc expert factual review. Không thêm educational requirement để cứu coverage.|
+|K07 / P07: phân thông tin giữa action và lời|Cả sáu tự báo K07; C02/C04 tự báo P07. C01 không thoại; C02 P06/P08/P11 có verbal contrast; C06 P08–P20 dùng hành động và lời ngắn; C03/P05 lời phản ứng bổ sung world experience.|**POSITIVE EVIDENCE** cho range text; **INSUFFICIENT EVIDENCE** về lợi thế một format hoặc spoken performance.|Mọi author đều nhận K07, không có đối chứng; narrated prose vẫn chứa thông tin không tự trở thành hình. C05 whale reply có identity riêng, Etta ít distinctive hơn; không coi tất cả voice đều tốt như nhau.|
+|K08: fantasy không miễn safety|C01 tự báo K08. Không có claim đo laughter/imitability. C02 P10–P14 lại tạo demand review cho người trong parcel; K08 không được gửi riêng cho C02, common brief có safety constraint.|**MIXED EVIDENCE** cho safeguard bằng prompt; review độc lập vẫn cần theo hành động cụ thể.|Không suy K08 gây/giải quyết risk; không có text flag không phải safety clearance. Không lấy comedy làm lý do bỏ finding hoặc cấm mọi sự nghịch ngợm.|
+|K09 / P08: đổi causal problem|Không được đưa vào sáu selected author packets. Coordinator dùng fingerprints để so range.|**NOT EXERCISED** như author intervention; **POSITIVE EVIDENCE** cho usefulness của analysis lens, không causal writing improvement.|Sáu directions do brief quy định trước, không chứng minh spontaneous diversity. Không có multi-episode series test.|
+|K10: promise cần performance đọc được|Không selected cho author; dùng trong downstream production analysis.|**NOT EXERCISED** như writing intervention; **INSUFFICIENT EVIDENCE** cho actual adaptation.|Source controls không bằng scene test. Đặt imagination trước, đánh dấu demands sau là lựa chọn phạm vi, chưa measured workflow advantage.|
+
+P03/P05/P07 có thể hiện ra trong output mà tác giả không gọi tên. Cần giữ ba mức: **supplied**, **self-reported**, **text-consistent**; không gộp chúng thành “skill executed”. Các global skills chỉ hỗ trợ coordinator routing, không có kids-specific SKILL.md hoặc custom author agent được cài/gọi.
+
+## Điều gì nên giữ hoặc thử tiếp?
+
+1. Giữ câu hỏi về **choice, consequence và information**, không biến thành quota beats. Bess/Em và Orla/Etta cho thấy chúng có thể phục vụ aims khác nhau; không chứng minh formula chung thắng.
+2. Identity/voice cần evidence riêng: mô tả “curious” hoặc một câu phản ứng không đủ. Character swap và stripped dialogue chỉ là interpretive tests; reviewer đã biết truyện, không đo blind identification accuracy.
+3. State/prop review nhỏ có ích sau authoring: ai đang cầm gì, vật đi từ đâu tới đâu, rule có giải thích được payoff. Không yêu cầu author lập cả database trước khi viết.
+4. K06 còn nguyên câu hỏi. Chỉ mở factual discovery experiment khi có mục đích thực sự; không lấy fantasy C05 làm bằng chứng learning efficacy.
+5. Nếu muốn causal methodology comparison, cần briefs/effort/conditions tương xứng và predeclared outcomes trong task khác. Round01 vs Round02 khác brief, cast, length và execution, nên không thể tính improvement effect.
+
+Author-side internal reread là thông lệ đã được cả sáu self-report trước first delivery; “first draft” không có nghĩa zero editing. Không biết số phương án nội bộ, không suy hidden generation count hoặc chỉ lưu best-of-N từ suy đoán. Lỗi dịch vụ không có complete text; không retry truyện yếu.
+
+## Trả lời mười câu hỏi phương pháp
+
+1. **Giá trị sử dụng rõ:** K01, K04, K05 có text-consistent choices và payoff cụ thể; K07 có nhiều cách phân thông tin. Giá trị implementability, chưa causal efficacy.
+2. **Quá chung nếu đứng một mình:** K07 “action/words” và K09 “diversity” cần exact story/locator mới hữu ích; một khẩu hiệu không tạo voice hoặc novelty.
+3. **Chưa chuyển hóa ở vòng này:** K06/P06 không được exercise như fact-based discovery; K10 chưa có performance probe. Không gọi NOT EXERCISED là NEGATIVE EVIDENCE.
+4. **Character identity:** K01/P01 ứng với Bess, K01/K02 ứng với Em/Kit; chưa chứng minh trait→choice intervention tốt hơn alternative.
+5. **Visual storytelling:** K07 liên hệ wordless C01 và action-led C06; narration→image conversion vẫn cần công, không đã thành animation.
+6. **Humor:** K03 hỗ trợ mô tả escalation C01; C02 mạnh từ preference được duy trì. Chưa evidence timing, tiếng cười hoặc một comedy formula chung.
+7. **Diversity:** phân công sáu creative challenges tạo cơ hội khác engines; K09 hữu ích khi audit, không được thử như author input. Không quy toàn bộ range cho knowledge.
+8. **Nguy cơ formula:** clue→test→reuse có thể làm C03/C04/C05 gần nhau; mandatory peaceful repair/moral/catchphrase sẽ làm hẹp hơn. Không biến những commonalities hợp lệ thành defect tự động.
+9. **Constraints quá nhiều:** chưa có counterfactual để kết luận brief làm giảm imagination. Nguy cơ hiện tại là thêm tất cả findings thành luật bắt buộc; giữ localized editorial decisions và không ép sửa cả sáu.
+10. **Năng lực còn thiếu bằng chứng:** stable character voice qua nhiều tình huống, comedy timing, rendered emotion, world mechanics, factual discovery và audience response. [Capability requirements](future-capability-requirements.md) chỉ đề xuất đóng gói sau thử nghiệm, không tạo hệ thống mới.
+
+
+
+=== ARTIFACT analysis/future-capability-requirements.md ===
+# Failure modes còn mở và năng lực cần thử tiếp
+
+Ngày 02/12/2026. Requirement discovery cho Phase03, **không implementation plan đã được duyệt**. Nguồn là Cxx/Pxx, hai raw reviews và [production evidence](production-feasibility.md). Các proposed benefits/acceptance dưới là **HYPOTHESIS**; không tạo SKILL.md, custom agents, runtime hoặc một role riêng cho từng hàng.
+
+|Năng lực / problem|Evidence thực tế|Trách nhiệm, tri thức cần và input→output|Acceptance đề xuất và risk|Nơi đặt / thử thêm|
+|---|---|---|---|---|
+|Character identity và intentful voice|C02 P04/P08/P11 mạnh; C03 V=3 ở cả hai; C04 V=4/3; C05 Etta ít nét ngoài nhiệm vụ. FM02 còn mở.|Giữ choices của từng nhân vật, phân biệt voice bằng intent thay catchphrase. K01/K02/K07 + brief, complete draft → targeted alternatives và swap/voice rationale.|Reader giải thích khác biệt qua quyết định/câu cụ thể, không chỉ role label; giữ natural English. Risk: ép mọi nhân vật quirky/bướng bỉnh hoặc xóa functional dialogue.|Tích hợp methodology và English/story reviewer hiện có; **chưa cần skill riêng**. Thử cùng character qua 2–3 situations với quyền/cap riêng, không suy series identity từ một truyện.|
+|Visual comedy và prop continuity|C01 rotation/sightline; C02 bell/parcel; C04 rolling path. FM10 về performance chưa đóng.|K03/K07/K08 và text→state sequence có actor/prop/visibility/causal cue tối thiểu; giữ joke mechanics thay thêm narration.|Một bounded scene được đọc đúng cause/reveal bởi adult reviewer; ghi cả thất bại, timing, revisions và active effort. Risk: kiểm máy móc làm chậm gag, “đúng physics” mất visual play.|Knowledge/checklist ngắn + reviewer remit; chỉ cân nhắc skill sau probe tái diễn được. C01/C04 là proposals trong Phase01.3, chưa chạy.|
+|World/mystery consistency và fair information|C03 leaf support, C04 clue/reveal, C05 blue bridge và book-movement alternative. FM07 chưa thấy major nhưng vẫn là review need.|K04/K05 + full draft/rule facts→few-state rule/clue map, alternative valid reading, minimal fix hoặc retain.|Payoff dựa setup hiện diện; distinction unknown vs contradiction; cho phép magic. Risk: world bible quá sớm, thêm luật để vá author convenience hoặc spoil reveal.|Tích hợp editorial method; **không cần database/agent mới**. Matched scene/reader retell nếu được giao; không dùng silent proxy làm child comprehension.|
+|Emotion-preserving editorial comparison|C06 P12–P20 có hesitation và Kit chờ; C05 giữ scarf; Round01 v3 từng mixed ở S04. FM04/FM11 nguy cơ sửa quá tay.|K01/K02/K07, first/edited full text→trade-off record và preference có locator; quyền giữ first draft.|Không có major regression; bản cũ được chọn khi tốt hơn, giữ disagreement. Risk: rút gọn thành lời moral hoặc chuẩn hóa voice để tăng clarity score.|Reviewer role/explicit remit, dùng existing execution mechanism. **Chưa đóng gói thành agent mới**; thêm reader độc lập/human trước kết luận workflow benefit.|
+|Child-media safety theo hành động cụ thể|C02 P10–P14 quilt/parcel; C01 tải đồ trên animal; C03 crossing; C04 marbles; C06 loss/freezer. Không critical text flag trong hai reviews, không clearance.|K08 + exact version/storyboard/render context→finding severity, imitable action, framing, uncertainty, minimum repair; tách text/render gate.|Concrete critical finding → HOLD, không bù score. Risk: blanket bans làm mất creativity; ngược lại “fantasy” không loại bỏ risk. Chưa thu dữ liệu trẻ.|Remit bắt buộc của review, không một “safe for kids” scorer. Render review cần evidence mới và phạm vi riêng.|
+|Production-aware evidence và lựa chọn probe|C03 curling/C05 surface transfer/C06 melt chưa tested; bốn source modules chỉ có pose/path/camera/audio controls.|K10 + exact script demand/source snapshot→SOURCE-SUPPORTED/POTENTIALLY FEASIBLE/REQUIRES PROBE/LIKELY UNSUPPORTED/UNKNOWN với locator.|Không claim production-ready từ source; probe ghi output, version, review và công thật. Risk: khóa imagination theo renderer giả định hoặc sửa renderer để cứu mọi ý tưởng.|Knowledge và technical liaison remit hiện có; **chưa orchestration/production skill**. Tối đa ba probes đề xuất, user quyết định sau handover.|
+|Factual discovery / educational writing|K06/P06 được gửi C05 nhưng tác giả chọn fantasy và không report dùng; không evidence factual lesson.|Fact source + creative goal→factual claims ledger và text chỉ khi fact thật sự thay choice; specialist audit khi cần.|Nguồn gốc cho claim trọng yếu, không learning efficacy từ text. Risk: biến entertainment-first thành bài giảng để lấp coverage.|**Chưa cần triển khai**; NOT EXERCISED. Chỉ thử khi người dùng có mục tiêu factual riêng.|
+
+## Các failure modes không được che bởi điểm cao
+
+- **FM02 — identity ngoài tình huống:** exploratory protagonists có thể hoán đổi phần lớn temperament; chưa multi-story consistency. Giữ những gì phù hợp promise, không bắt sửa để đa dạng cưỡng ép.
+- **FM06 — range có cùng màu cảm xúc:** sáu engines khác nhưng đều vật thể, goal nhỏ, ending ấm; chưa test ensemble, sustained opposition hoặc long-form. Briefs giao range trước nên không spontaneous-diversity proof.
+- **FM07/FM10 — từ chữ sang hành động:** apparent coherence không kiểm balance, contact, occlusion, cloth, melt hoặc blue-surface transitions. Claim “ít assets nên rẻ” **REJECTED**.
+- **FM09 — safety theo rendering:** C02 sửa mặt để thoáng không đóng mọi risk; không có child observation, render review hay suitability clearance.
+- **Evaluation bias:** cùng model request/platform và rubric có thể cùng thiên về coherent warmth; hai executions không có human diversity. Giá trị của humor/imagination chưa đo với audience.
+- **Integrity/operation:** output chia chunks cần lưu nguyên văn đủ; soft token overruns và service failures phải báo. Resource cap còn có thể ngăn recheck; không nhận bài reviewer chưa hoàn chỉnh là review hoàn tất.
+
+Không có bằng chứng cần “mỗi capability một agent”. Ưu tiên refinement trong phương pháp, một reviewer có remit rõ và các examples có locator; chỉ cân nhắc packaging khi nhiều nhiệm vụ độc lập cho thấy một quy trình tái dùng giúp cụ thể và không làm mất creative voice.
+
+
+
+=== ARTIFACT analysis/production-feasibility.md ===
+# Chuyển thể: yêu cầu của truyện và giới hạn đã kiểm
+
+Ngày 02/12/2026. Nguồn tác phẩm: sáu [first drafts](../first-drafts/), locators Cxx/Pxx; đây là ORIGINAL_FICTIONAL_TEXT. Yêu cầu chuyển thể dưới đây là **SUPPORTED bằng văn bản**; giải pháp dựng là **HYPOTHESIS**, chưa chọn camera, diễn xuất hoặc sound design chính thức. Không đã xem/nghe/render các truyện.
+
+[Snapshot source](../evidence/production-source-snapshot.json) ghim Papercraft HEAD `c82922d2422b0af91d1c1a58ff801089ddf59bd9` tại lần kiểm. Bốn file được đọc vẫn cùng hash với Round01; không suy toàn upstream không đổi. Không sửa/test/render/commit upstream.
+
+## Năng lực nền có source
+
+Prefix source: `films/validation-retail/pilot/` trong Papercraft Studio. **SOURCE-SUPPORTED** nghĩa là implementation hiện diện ở đúng file, không chứng minh scene mới chạy được.
+
+|Locator|Quan sát / interpretation|Giới hạn|
+|---|---|---|
+|`assets.js:101–125`|Hai mouth silhouettes; gaze, head yaw/tilt, brow, arm targets: SOURCE-SUPPORTED cho pose controls.|Không có finger articulation trong ellipse-hand rig được đọc. Exact fingers LIKELY UNSUPPORTED ở rig này; không claim toàn engine. Animal/child rigs UNKNOWN.|
+|`motion.mjs:21–29,43–64`|Clock mapping, authored object paths, ownership/contact targets: SOURCE-SUPPORTED cho phối hợp prop/pose được lập trước.|Không chứng minh physics, cloth, water hoặc dynamic deformation.|
+|`scene.js:6–7,34–37`; `motion.mjs:12–18`|Camera/light và authored framing: SOURCE-SUPPORTED.|Clue visibility, gag timing, subtle emotion chưa được kiểm.|
+|`sound.mjs:6–20`|Đặt cue theo clock, synth và xuất WAV: SOURCE-SUPPORTED.|Không đánh giá multi-voice English, lip sync, intelligibility hoặc hiệu quả nhạc/tiếng.|
+
+## Sáu tác phẩm
+
+|Truyện / locator|Nhân vật, môi trường, assets có thể dùng lại|Tương tác, acting, camera readability|Dialogue / sound / VFX / cơ chế thế giới|Đánh giá sơ bộ|
+|---|---|---|---|---|
+|C01 P01–P17|Clover và rùa; đường vườn, bộ picnic, khăn, giỏ, rau, ghế. Reuse cùng set/props giữa các vòng đi.|Bàn/rùa theo giỏ, xoay dưới chén; contact chân, giấu rồi lộ đầu; tai/mặt Clover tạo reaction. Framing phải cho khán giả thấy nguyên nhân mà Clover chưa thấy.|Không thoại; bước, chén và nhai là sound options, chưa cần chốt. Khăn che/reveal và rau đổi hình là demands mới.|POTENTIALLY FEASIBLE qua authored paths; **REQUIRES TECHNICAL PROBE** cho animal rig, balance/occlusion và gag. Không có proof một khăn trên rùa diễn được tự nhiên.|
+|C02 P03–P18|Bess, Gil, Rufus; bếp/cửa/lối đi; nhiều lớp gói, chuông, xe kéo, chậu, buns. Reuse package states có thể, không mặc định tiết kiệm.|Gói tăng kích thước, chen cửa, bốc lên xe, Bess xuất hiện; body contact và khuôn mặt khi che khuất. Framing cần hiểu vị trí người/đạo cụ và giữ gag surprise.|Lời thoại tạo contrast logic Bess/Gil; DING đúng lúc là causal cue. Cloth/cushion occlusion, unwrap nhiều lớp; không cần simulation nếu states đủ rõ.|**REQUIRES TECHNICAL PROBE**; cloth/hidden-character staging và multi-voice chưa được chứng minh. Safety review riêng cho việc che người trong gói; không dùng câu “need to breathe” làm clearance.|
+|C03 P01–P14|Orla, Dad; nhà, stream, hill/whistling rock, leaf road, basket/flask. Reuse leaf/home states nhưng geometry thay mạnh.|Leaf mở/cuộn, nhân vật bước bên trong, crossing stream và giữ contact. Cần thấy đường cuộn về stem chứ không teleports hoặc nghiền nhân vật.|Sparse dialogue; wind/leaf/water cues có thể giúp nhưng chưa chọn audio. Dynamic curling là narrative engine, không chỉ paper look.|**REQUIRES TECHNICAL PROBE**; leaf deformation/contact UNKNOWN. LIKELY UNSUPPORTED bởi *unmodified retail scene*, không kết luận Papercraft platform bất khả thi.|
+|C04 P01–P15|Ada, Grandad; một bàn, castle, marbles, umbrella, pencil, cardboard slide, cup. Nhiều prop nhưng cùng set.|Pencil/marble roll, occlusion sau tower, umbrella catch; eye-line và reveal giữ clue fairness. Tiny object manipulation và glue/slide states.|Lời đùa bổ sung identity; tick là clue, cần nhìn/âm thanh không mâu thuẫn. Authored paths là phương án, không cần giả physics simulation đã có.|**POTENTIALLY FEASIBLE** như bounded clue-path probe; **REQUIRES TECHNICAL PROBE** cho visibility/contact và timing. Không đồng nghĩa đây là truyện tốt nhất hoặc đã production-ready.|
+|C05 P01–P14|Etta và whale; phòng, sock, ribbon, scarf, book/painted ocean, cushion. Reuse room, nhiều representation của whale/water.|Whale đi trên wool, dừng ở red/white, nối scarf vào wave; scale/2D→3D/texture transitions. Framing phải truyền continuity cùng một whale.|Ít thoại nhưng whale có dry voice. Splash, dark spots, ship/waves/water dọc scarf; sound là option. Colour accessibility và reading of blue rule chưa kiểm.|**REQUIRES TECHNICAL PROBE**; material/surface transfer UNKNOWN, fluid/morph không được bốn source modules chứng minh. Bỏ transformation sẽ đổi creative promise.|
+|C06 P01–P20|Em, Kit, Mum; snowy garden→kitchen/freezer→garden; hai dragons, hộp, bowl, tray/towel, cave/bridge. Snow dragon có nhiều trạng thái tan.|Giữ/đóng hộp, do dự, đưa dragon chơi, catch và chia lượt; pose/gaze phải cho thấy attachment. Camera đọc được horn/mouth/tail giảm, không lẫn với lỗi continuity.|Dialogue ngắn; silence và pauses là nhu cầu diễn xuất chưa có timing proof. Melting có thể authored replacement states, không cần giả water sim.|**REQUIRES TECHNICAL PROBE** cho emotion qua action và melt-state continuity. Exact hand grips LIKELY UNSUPPORTED trong ellipse-hand rig; representation khác chỉ là đề xuất.|
+
+Không chấm điểm P từ bảng này: cả sáu vẫn UNKNOWN về actual production feasibility, labor, retries, cost và child comprehension. Ít assets không có nghĩa ít công. Text safety không thay render safety; commercial rights chưa clearance.
+
+## Tối đa ba probe đề xuất cho Phase 01.3
+
+1. **Clue và reveal (C04 P07–P10):** một đường pencil/marble→occlusion→umbrella, có before/after state rõ. Adult reader độc lập chỉ ra clue và nguyên nhân từ bản trình diễn; giữ riêng visibility và suy luận. Đo công thực, số sửa, thiếu capability. Stop nếu không giữ được clue fairness trong scope/cap được người dùng duyệt.
+2. **Hài không thoại (C01 P04–P12):** giỏ dẫn chuyển động, một vòng chuyển vị trí rồi lộ rùa. Kiểm tracking, contact, reveal và khả năng hiểu cause; không gọi adult interpretation là trẻ cười. Nếu cần đổi toàn gag để medium diễn được, báo trade-off, không âm thầm sửa premise.
+3. **Emotion và object state (C06 P12–P20):** do dự→chơi→vật biến đổi→nhận lượt chơi mới. Kiểm đọc được lựa chọn và continuity, không chấm cảm xúc chỉ bằng số keyframes. Không cần dựng trọn phim.
+
+Đây là proposals, **NOT_RUN**, không quyền tự bắt đầu Phase01.3. Leaf road và blue-surface transitions có giá trị sáng tạo nhưng demands mới cao; có thể thay một probe sau quyết định của người dùng, không mở thêm probes ngoài cap.
+
+
+
+=== ARTIFACT final-report.md ===
+# Round 02 — năng lực sáng tác, biên tập và đề xuất tiếp theo
+
+Ngày 02/12/2026. Candidate synthesis trước Red Team cuối. Sáu first drafts hoàn chỉnh, sáu edited candidates (ba giữ nguyên), hai initial reviewers riêng và một comparative reviewer riêng đã hoàn tất. Chưa human feedback/acceptance; chưa Phase01.3. Phase01.1 vẫn PARTIAL về nền tảng AV. Đây là capability benchmark theo sáu briefs, không old/new skills comparison hoặc causal methodology experiment.
+
+Đọc truyện trước: [A — first drafts](human-reading/first-drafts-reading-packet.md), [B — edited](human-reading/edited-stories-reading-packet.md), [C — X/Y che nhãn](human-reading/comparative-reading-packet.md), [hướng dẫn sáu câu hỏi](human-reading/reading-guide.md). Nếu muốn góp ý ít bị AI dẫn dắt, đọc C trước A/B và các báo cáo. Brief 5–7 tuổi/hiểu English sinh hoạt do người dùng chọn, không chứng nhận suitability.
+
+## Chất lượng và thứ hạng
+
+Nguồn: [hai initial reviews và dissent](reviews/first-draft-review.md), [scorecard](reviews/creative-scorecard.csv), [comparative disposition](reviews/comparative-editorial-review.md). K=90/A=100, coverage=90% ở tất cả profiles; U/P UNKNOWN. Số normalized dưới là judgment, không measured superiority. Hai cột điểm đến từ hai assessment scopes khác nhau, **không lấy hiệu hai cột làm improvement**.
+
+|Hạng điểm first draft|Truyện / direction|Mean hai initial reviewers|Edited: một comparative reader|Comparative preference|
+|---|---|---|---|---|
+|1|C02 — Bess's Little Surprise / character comedy|95,56 — EXCELLENT|88,89 — GOOD profile|Edited preferred, vừa; còn minor ellipsis trade-off|
+|2|C06 — The Dragon in the Freezer / emotion through action|93,44 — EXCELLENT|91,78 — EXCELLENT profile|Edited preferred, thấp; chỉ opening article|
+|3|C05 — A Long Way in Blue / discovery & imagination|89,67 — GOOD|92,67 — EXCELLENT profile|Edited preferred, thấp; playful river intent|
+|4|C01 — The Table Was Hungry / visual comedy|86,44 — GOOD|85,11 — GOOD profile|IDENTICAL|
+|5|C03 — The Road That Rolled Home / world adventure|82,67 — GOOD|92,67 — EXCELLENT profile|IDENTICAL|
+|6|C04 — The Marble Thief / mini mystery|79,33 — ACCEPTABLE|84,89 — GOOD profile|IDENTICAL|
+
+First-draft target: **median 88,06; 5/6 GOOD+; 6/6 eligible**, không exclusion. Mỗi truyện có memorable moment theo cả hai reviewers, không major/critical text finding được phát hiện. Đạt targets biên tập đã freeze, chưa child outcome. CRAFT thích C02=C05 nhất; LANGUAGE thích C06 nhất. Giữ ties và dissent; thứ hạng số không thay sở thích tổng thể.
+
+## Trả lời 22 câu hỏi
+
+1. **Sáu truyện chất lượng thế nào?** Đủ sức phát triển tiếp như original short texts trong scope: năm GOOD+ và một ACCEPTABLE. Creative promise có đầu ra cụ thể, không chỉ synopsis. Chưa xác nhận entertainment thực với trẻ.
+2. **Tốt nhất?** C02 theo mean/rubric và character comedy; C06 theo holistic preference của LANGUAGE. Không một winner khách quan; C05 đồng hạng đầu trong CRAFT.
+3. **Yếu nhất?** C04 đứng cuối batch theo cả hai preferences; vẫn có clue/test/reuse rõ ở P07–P14. Voice/ending tương đối quen hơn, không cần biến gentle mystery thành thriller.
+4. **Thú vị nhất?** C02 nổi về nhân vật tự gây tình huống; C01 nổi về pursuit/rotation không thoại; C05 nổi về wonder. Đây là sở thích có locator, không dữ liệu laughter/attention.
+5. **Nhân vật đáng nhớ nhất?** Bess: P04/P08/P11 liên tục ưu tiên surprise hơn convenience; Em: P04/P09/P13/P16 vẫn gìn giữ khi đã chọn chơi. Chỉ salience lúc đọc, không delayed-memory test.
+6. **Visual storytelling tốt nhất?** C01 là candidate rõ nhất cho wordless comic chain; C06 mạnh về silent emotional choices; C03/C05 mạnh về world/material transformation. Các reviews chấm nhiều H=5 nên không ép một người thắng tuyệt đối. Actual timing/acting UNKNOWN.
+7. **Viết pure comedy được không?** Có **SUPPORTED text capability** ở C01 P04–P17: lettuce-driven movement, đảo vai đuổi sandwich và ria rau, không cần moral/thoại. C02 bổ sung character comedy. Trẻ có cười chưa biết.
+8. **World-driven storytelling được không?** Có support C03 P01/P06–P12: rain/sun rule tạo cả route, obstacle và solution; ordinary fixed road không giữ được plot. C05 cũng dùng surface rule. Rendering chưa kiểm.
+9. **Mystery và satisfying reveal?** C04 có pencil clue, watched marble trial, umbrella reveal và lake reuse. Satisfying là editorial judgment; đã gieo umbrella nhưng tư thế bowl chỉ lộ ở P10, nên không claim puzzle có mọi dữ kiện để đoán trước.
+10. **Cảm xúc qua hành động?** C06 là evidence rõ nhất: đóng nắp, đứng ở freezer, mang rồng ra, giữ bóng râm, xin slide cuối, nhận pine cone. Không cần narrator nói bài học hoặc phép màu hồi phục rồng.
+11. **Identity đa dạng hơn chưa?** Batch có organiser Clover, committed-wrapper Bess, local explorer Orla, investigator/play-maker Ada, bridge-maker Etta, protective Em. Range mô tả rộng hơn Round01, nhưng briefs/length/contexts khác nên không causal improvement. Orla/Ada/Etta vẫn gần nhau về temperament.
+12. **Voices khác nhau?** Bess/Gil rõ nhất qua intent và dry replies. Whale có dry literal humour. Em/Kit phân biệt nhiều bằng action; Orla/Dad và Ada/Grandad còn phụ thuộc role. C01 không thoại, speaker test N/A; không đồng nhất quiet với thiếu identity.
+13. **Lặp narrative engine?** Không chỉ đổi props: dramatic irony, self-escalation, environmental return, investigation, surface discovery và preservation/play khác nhau. Vẫn cùng physical-object problems, small goals, warmth. [Fingerprints và counter-readings](analysis/narrative-diversity-analysis.md).
+14. **First drafts đủ tốt trước feedback?** Đạt target 5/6 GOOD+ trước external editorial feedback; cả sáu authors self-report internal reread, nên “first draft” không phải zero-edit text. Ba service failures không có complete draft, không reroll vì quality.
+15. **Biên tập cải thiện hoặc giảm ở đâu?** Bốn paragraphs ở ba stories, không structural rewrite. Comparative reader ưu tiên edited cả ba nhưng thấp/vừa; C02 rõ lever/face hơn, song “Just my back” hơi thiếu cue. C05 mất explicit distance để được playful intent; C06 chỉ mở câu tự nhiên hơn. Ba identical không tính là improvements; mọi within-pair integer score delta bằng 0.
+16. **Knowledge hữu ích?** K01 choice, K04 clue→choice, K05 world constraint và K07 information split có output-consistent usage và locators. K06/P06 factual discovery NOT EXERCISED; K09/K10 không tested như author inputs. Không quy truyện hay cho entry chỉ vì nó được gửi. [Trace đầy đủ](analysis/knowledge-methodology-assessment.md).
+17. **Phương pháp còn thiếu gì?** Stable voice qua nhiều tình huống, discrimination giữa clarity và entertainment, actual staging/timing, world mechanics và real reader response. Không cần thêm quota moral/catchphrase/three failures hoặc character bible trước khi có need.
+18. **Failure modes còn lại?** Generic explorer temperament; shared warm-object pattern; physical/sightline continuity; minor ellipsis C02; unsafe staging có thể xuất hiện khi render; same-model/rubric bias; chunked-output collection và coverage uncertainty. [Failure modes và requirements](analysis/future-capability-requirements.md).
+19. **Cần research/experiments nữa không?** Có, nhưng bounded: human editorial reading đã được người dùng dự định; decisive scene probes sau scope/cap mới; matched conditions nếu muốn causal methodology claim. Không mở thêm text batch chỉ để đạt điểm đẹp hơn.
+20. **Năng lực nào thành agents/skills tương lai?** Trước hết tích hợp character/voice, rule/prop continuity và emotion-preserving comparison vào methodology/reviewer remit. Safety/production evidence cần reviewer responsibility riêng trong mỗi task. Chưa bằng chứng mỗi capability cần agent/skill; factual-discovery capability defer. [Acceptance/risk/input-output từng candidate](analysis/future-capability-requirements.md).
+21. **Truyện nào có tiềm năng Papercraft?** C04 là bounded clue-path candidate, C01 là visual comedy candidate, C06 là emotion/state candidate. C03/C05 có sáng tạo mạnh nhưng demands deformation/surface transfer mới. Chỉ source controls được kiểm, không scene nào production-ready. [Demands/source locators](analysis/production-feasibility.md).
+22. **Chuyển Phase01.3 không?** **CONDITIONAL GO như recommendation cho bounded research**, không tự khởi chạy. Người dùng đọc và quyết định; cần scope/cap/probe acceptance riêng. Không chọn series, pilot, video hoặc sửa renderer từ kết quả này.
+
+## Acceptance recommendation — năm verdict riêng
+
+|Trục|Verdict đề xuất|Phạm vi / lý do|
+|---|---|---|
+|Creative Writing Capability|**GOOD**|Hai independent initial reviews, 5/6 GOOD+, promise/choice/payoff có locator. Không claim studio-standard hoặc toàn bộ năng lực lab đã EXCELLENT.|
+|Creative Range|**STRONG trong sáu challenges được giao**|Sáu tổ chức goal/choice/resolution phân biệt; temperament và warmth còn tập trung. Không spontaneous range, series longevity hoặc unlimited genres.|
+|Knowledge & Writing Methodology|**PARTIALLY SUPPORTED**|Implementability/usage trace có evidence; causal efficacy, K06 factual, K09/K10 author interventions thiếu evidence.|
+|Editorial Capability|**ACCEPTABLE**|Ba small preferences, ba exact carry-forward, không major regression; C02 còn minor trade-off. Không suy nhiều sửa hoặc điểm delta=0 thành strong efficacy.|
+|Readiness for Phase01.3|**CONDITIONAL GO**|Chỉ đề xuất bounded probes sau quyết định scope/cap; không production approval.|
+
+Các verdict trên là **recommendation của coordinator**, chưa human acceptance. Independent Red Team còn chờ trong candidate snapshot này; material blocker mới sẽ buộc HOLD/PARTIAL cho phần phụ thuộc, không giấu để hoàn tất.
+
+## Next-phase proposal và stop
+
+Người dùng đọc truyện và gửi sáu câu hỏi trong guide; có thể dùng X/Y trước khi xem mapping. Không cần voice files hoặc thu thập dữ liệu trẻ. Chưa gửi packets cho bất kỳ ai.
+
+Sau quyết định của người dùng, tối đa ba probe candidates: C04 clue-path/reveal, C01 pursuit/rotation/reveal, C06 choice/melt-state/turn exchange. Mỗi probe chỉ một decisive sequence, exact source/candidate version, adult interpretation review, safety check phù hợp và ghi active effort/retries. Cap chưa chốt trong Round02; không suy token/wall-clock thành money/labor. C03/C05 có thể thay một candidate nếu ưu tiên world mechanics, không tự tăng số probe.
+
+Không tạo Round01 v4, không sửa historical research, upstream, agents/skills hoặc runtime; không animation/video/publication. Dừng ở bàn giao Round02 để người dùng đọc và quyết định. Phase01.1 PARTIAL, human review PENDING, human acceptance PENDING; thiếu AV/cost/rights/audience evidence vẫn giữ nguyên.
+
+
+
+=== SELECTED RAW REVIEW FINDINGS ===
+{"task": "R02-CRAFT", "stories": [{"id": "N13", "findings": [{"finding_id": "N13-F1", "severity": "OPPORTUNITY", "paragraphs": ["P08", "P09", "P10"], "observation": "Lời giải có nguyên nhân hợp lý; cơ hội tự đoán chính xác phụ thuộc lúc độc giả thấy độ nghiêng và tư thế ô.", "alternative_reading": "Mini mystery có thể chủ ý để độc giả khám phá cùng Ada; không cần thành câu đố cạnh tranh.", "minimum_change_if_needed": "Không bắt buộc sửa. Nếu muốn tăng khả năng tự đoán, cho lộ một phần lòng ô trước P10.", "tradeoff": "Lộ ô sớm làm giảm độ bật của hình ảnh chiếc bát vàng."}]}, {"id": "N71", "findings": [{"finding_id": "N71-F1", "severity": "MINOR", "paragraphs": ["P10", "P11", "P12"], "observation": "Động cơ xoay có ít thông tin hình học hơn động cơ đi theo giỏ: giỏ và đầu cùng thuộc một hệ đang xoay.", "alternative_reading": "Rùa đói có thể đi vòng vô ích; chính sự không hiệu quả làm Clover phải đi theo.", "minimum_change_if_needed": "Nếu storyboard đọc khó, cho thấy rùa bước vòng trong lúc cố ngoái tới lá chìa ra; không cần thêm giải thích thoại.", "tradeoff": "Giải thích cơ học quá kỹ có thể làm chậm gag sandwich trôi đi."}]}, {"id": "N42", "findings": [{"finding_id": "N42-F1", "severity": "OPPORTUNITY", "paragraphs": ["P10", "P11", "P17", "P20"], "observation": "Kit ra chơi riêng trước khi Em quyết định; cách thể hiện có thể quyết định đó là cho không gian hay thiếu kiên nhẫn.", "alternative_reading": "Lời mời trước đó và sự chờ đón sau đó đã hỗ trợ cách đọc ân cần; văn bản không đòi sửa.", "minimum_change_if_needed": "Giữ biểu cảm trung tính, không chế giễu hay giục Em khi chuyển sang P11; chỉ thêm dấu mời nếu thử cảnh cho thấy hiểu nhầm.", "tradeoff": "Trấn an quá rõ sẽ làm Kit thành người nói hộ thông điệp và giảm khoảng lặng."}]}, {"id": "N86", "findings": [{"finding_id": "N86-F1", "severity": "MINOR", "paragraphs": ["P10", "P11", "P12"], "observation": "Cơ chế ở trong cuộn được giải thích tốt hơn cơ chế cuộn còn được đỡ khi qua suối; đây là điểm không gian dễ phát sinh câu hỏi nhất.", "alternative_reading": "Cuộn có thể đi trên phần lá chưa cuộn vẫn làm cầu; văn bản không phủ nhận cách dựng này.", "minimum_change_if_needed": "Cho một hình hoặc mệnh đề ngắn thấy phần lá còn trải dưới cuộn ở đoạn suối, nếu đó là cơ chế định dùng.", "tradeoff": "Chốt cơ học quá chi tiết sẽ hạn chế vẻ kỳ ảo và lựa chọn tạo hình."}]}, {"id": "N24", "findings": [{"finding_id": "N24-F1", "severity": "MINOR", "paragraphs": ["P09", "P10"], "observation": "Tiếng chuông là bước ngoặt buộc Bess chui vào quà; tác nhân làm cần gạt chuyển động chưa được mô tả.", "alternative_reading": "Đồ lỏng trong tin bị xóc là suy luận đủ tự nhiên cho một truyện hài.", "minimum_change_if_needed": "Nếu cần, một hình cho lever va thành tin khi xe nâng lên; không thêm bài giải thích chuông.", "tradeoff": "Nhấn quá lâu sẽ làm khựng cú DING và phản ứng đông cứng của Bess."}, {"finding_id": "N24-F2", "severity": "OPPORTUNITY", "paragraphs": ["P11", "P12", "P14"], "observation": "Gag người dưới quilt là điểm có bất định an toàn bắt chước rõ nhất trong bộ; lời nhắc thở không thay thế kiểm tra suitability.", "alternative_reading": "Bess vẫn nói, ló mũi và yêu cầu phủ lỏng; cách đọc mặc định có thể là chơi giả tưởng thoáng, không bị trói kín.", "minimum_change_if_needed": "Chưa kết luận cần sửa chữ. Khi thiết kế hình, giữ mặt/lối thoáng đọc được và tránh tạo cảm giác bị buộc kín.", "tradeoff": "Lộ mặt quá rõ từ đầu sẽ giảm cú Rufus nhận ra Bess; cần cân nhắc bằng thử cảnh và đánh giá phù hợp riêng."}]}, {"id": "N59", "findings": [{"finding_id": "N59-F1", "severity": "OPPORTUNITY", "paragraphs": ["P07", "P08", "P10", "P11"], "observation": "Luật xanh và tiếp xúc bề mặt là chốt của cả hai lần giải; bản chữ có đủ dấu hiệu, nhưng màu hoặc khoảng trắng không rõ trong hình có thể làm giải pháp trông tùy tiện.", "alternative_reading": "Độc giả nghe câu 'Perhaps you need blue' có thể theo kịp ngay mà không cần nhấn ranh giới thêm; phép màu không đòi sơ đồ kỹ thuật.", "minimum_change_if_needed": "Chưa cần sửa chữ. Nếu phát triển hình, giữ thấy rõ nose chạm ribbon đỏ, giới hạn white wool và khoảng giấy trắng trước khi scarf vượt qua.", "tradeoff": "Nhấn luật quá lâu sẽ biến khám phá thành bài hướng dẫn và làm chậm cú dived. Lợi ích của thay đổi là HYPOTHESIS cho tới khi thử cảnh."}, {"finding_id": "N59-F2", "severity": "OPPORTUNITY", "paragraphs": ["P12", "P13", "P14"], "observation": "Etta không lấy scarf về; whale trở lại và nước đi ngược cầu. Đây là phần kết có agency và quan hệ, không chỉ một hình đại dương đẹp.", "alternative_reading": "Một người đọc có thể xem fountain và wave chủ yếu là hai phép màu trang trí sau khi nhiệm vụ đã xong; văn bản không nói whale hiểu quyết định giữ cầu.", "minimum_change_if_needed": "Không cần thêm giải thích hay lời cảm ơn. Giữ rõ nhịp Etta định lấy scarf rồi chọn cushion, trước khi whale quay lại.", "tradeoff": "Cắt nhịp này sẽ nhanh hơn nhưng làm yếu cầu nối giữa giải pháp thực dụng và sự đồng hành; kéo dài nó quá mức có thể áp ý nghĩa cảm động lên một kết thúc nhẹ."}]}], "ranking_with_ties": {"basis": "Sở thích biên tập về mức độ premise đi xuyên lựa chọn, hình ảnh và payoff; không phải thứ hạng trẻ thích, không phải phép cộng điểm và không khẳng định khoảng cách nhỏ là ưu thế đo được.", "tiers": [{"rank": 1, "ids": ["N24", "N59"], "locators": ["N24/P02–P11, P14–P18", "N59/P07–P14"], "reason": "N24 có động cơ sai mà trìu mến, liên tục tự sinh comedy và tự sửa tiêu chuẩn wrapping ở cuối. N59 có luật tưởng tượng sinh cả đường đi lẫn mối liên hệ cuối. Hai cách giải trí khác nhau nhưng đều có consequence và payoff đặc biệt cô đọng.", "alternative_preference": "Người thích tình cảm ít lời có thể đặt N42 trước cả hai; người thích hành động ít phụ thuộc thoại có thể ưu tiên N71. Không cần điều chỉnh điểm để ép đồng thuận."}, {"rank": 3, "ids": ["N42", "N71"], "locators": ["N42/P09–P20", "N71/P04–P17"], "reason": "N42 cho Em quyết định thật và giữ mất mát không bị đảo ngược; N71 duy trì choreography của hiểu nhầm rồi cho Clover phục hồi thế chủ động bằng lòng hiếu khách và tự cười. Tie phản ánh hai thành công khó quy về cùng thang sở thích.", "alternative_preference": "N42 có thể đứng đầu nếu trọng tâm là emotional storytelling qua hành động; N71 có thể đứng đầu nếu ưu tiên visual comedy. Không trừ N42 vì thiếu gag."}, {"rank": 5, "ids": ["N86"], "locators": ["N86/P01, P06–P12, P14"], "reason": "Luật đường co tạo chuyến phiêu lưu và giải pháp cùng nguồn, với thử basket giúp lựa chọn có cơ sở. So với các lựa chọn trên, dấu ấn Orla hiện chủ yếu qua tò mò và khả năng thích nghi, ít mâu thuẫn nội tâm hoặc đối đáp riêng hơn.", "alternative_preference": "Người ưu tiên world-based wonder có thể đặt N86 cao nhất; solo và việc không có villain không phải điểm yếu. Cách lăn qua stream vẫn cần kiểm tra bố cục trong bản dựng."}, {"rank": 6, "ids": ["N13"], "locators": ["N13/P07–P15"], "reason": "Mini mystery có manh mối, phép thử và tái sử dụng umbrella đáng yêu. Trong lựa chọn cá nhân này, slope giải thích hiện tượng khá gọn và ít tạo biến đổi về lựa chọn/quan hệ bằng các payoff còn lại; đây là vị trí tương đối, không phủ nhận truyện hoàn thành promise.", "alternative_preference": "Người thích lời giải đời thường có thể xếp N13 cao hơn các phép màu. Gentle stakes, quan hệ Grandad–Ada êm và cấu trúc điều tra ngắn đều phù hợp mục tiêu riêng."}], "relation_to_scores": "Điểm dimension mô tả các mặt của từng truyện; thứ hạng này là sở thích tổng thể riêng. Không tính total, normalized, coverage, eligible count hoặc GOOD/EXCELLENT thay coordinator; không dùng thứ hạng để sửa profile điểm."}}
+
+=== SELECTED RAW REVIEW FINDINGS ===
+{"task": "R02-LANGUAGE", "stories": [{"id": "N59", "findings": [{"finding_id": "N59-F1", "severity": "MINOR", "paragraphs": ["P05", "P07", "P08"], "observation": "N59/P05–P08: ‘But the book was across the room’ trình bày khoảng cách như trở ngại dù sách có vẻ di chuyển được.", "alternative_reading": "Etta thích xây một con đường; không có lời khẳng định chỉ tồn tại một giải pháp.", "minimum_change_if_needed": "Có thể đổi trọng tâm sang ý muốn chơi: ‘Let’s make you a river.’ Không cần thêm luật cấm di chuyển sách.", "tradeoff": "Tăng agency chơi đùa nhưng giảm cảm giác đang giải quyết trở ngại."}, {"finding_id": "N59-F2", "severity": "OPPORTUNITY", "paragraphs": ["P11", "P13", "P14"], "observation": "N59/P11–P14: chiếc khăn vừa là công cụ giải quyết vừa là đường cho sự đáp lại, tạo kết thúc hơn một cuộc giải cứu đơn thuần.", "alternative_reading": "Người đọc thiên về khám phá có thể coi việc biển nổi sóng ở P12 mới là cao trào.", "minimum_change_if_needed": "Không cần sửa; khi chuyển thể nên giữ cả chuyển tiếp màu và sóng trở về.", "tradeoff": "Giữ đoạn lắng sau biến hình cần nhịp riêng; hiệu quả thực tế chưa được xem."}]}, {"id": "N24", "findings": [{"finding_id": "N24-F1", "severity": "MINOR", "paragraphs": ["P09", "P10"], "observation": "N24/P09–P10: tiếng chuông kích hoạt bước ngoặt nhưng vật chạm lever không được xác định.", "alternative_reading": "Người đọc có thể tự suy ra các lớp gói ép vào chuông; hiệu quả bất ngờ có lợi hơn giải thích trước.", "minimum_change_if_needed": "Khi dựng, cho một cạnh tin hoặc lớp vải dịch chuyển chạm lever; không nhất thiết thêm câu văn.", "tradeoff": "Cận cảnh cơ chế quá lâu sẽ báo trước gag và làm chậm nhịp."}, {"finding_id": "N24-F2", "severity": "MINOR", "paragraphs": ["P10", "P11", "P12"], "observation": "N24/P10–P12: cách giấu người dưới quilt được đóng khung như giải pháp thành công; câu nhắc thở chưa xác định đầy đủ điều kiện nhìn thấy.", "alternative_reading": "Mũi lộ và từ ‘Loosely’ đã chủ động giảm cảm giác bị bịt kín; đây là hài phóng đại, không hướng dẫn trò chơi.", "minimum_change_if_needed": "Giữ toàn bộ mặt thoáng và khả năng tự chui ra rõ trong chuyển thể.", "tradeoff": "Giảm độ bí mật của kiện có thể làm Rufus đoán ra sớm hơn; cần góc nhìn hợp lý."}]}, {"id": "N86", "findings": [{"finding_id": "N86-F1", "severity": "MINOR", "paragraphs": ["P01", "P11", "P12"], "observation": "N86/P11–P12: diễn tiến qua suối dễ hiểu ở cấp mục tiêu nhưng chưa mô tả đầy đủ điểm tựa và đường chạy của cuộn.", "alternative_reading": "Đường lá vốn là cầu chịu lực trong thế giới này; không cần áp vật lý vật liệu thật để kết luận bất khả thi.", "minimum_change_if_needed": "Chuyển thể cho thấy cuộn còn đi trên phần lá chưa cuộn khi vượt suối; chỉ sửa văn bản nếu minh họa vẫn không đủ.", "tradeoff": "Giải cơ học quá kỹ sẽ lấy thời gian khỏi niềm vui ngồi trong đường."}, {"finding_id": "N86-F2", "severity": "OPPORTUNITY", "paragraphs": ["P03", "P13", "P14"], "observation": "N86/P03, P13–P14: lời Dad chủ yếu đặt giờ về và hỏi chuyến đi; chemistry nằm ở chia sẻ chỗ ngồi và giọt nước hơn wording.", "alternative_reading": "Đúng promise solo adventure, Dad không cần thành nhân vật gây hài hay có subplot.", "minimum_change_if_needed": "Không bắt buộc sửa; có thể giữ sự ít lời và nhấn phản ứng riêng của Dad khi nghe Orla bắt chước đá.", "tradeoff": "Thêm thoại riêng dễ kéo trọng tâm khỏi Orla và thế giới."}]}, {"id": "N42", "findings": [{"finding_id": "N42-F1", "severity": "MINOR", "paragraphs": ["P01"], "observation": "N42/P01: definite article trong ‘On the snowy afternoon’ hơi presuppose một mốc chưa giới thiệu.", "alternative_reading": "Có thể là một buổi chiều được người kể ngầm xác định; câu vẫn dễ hiểu.", "minimum_change_if_needed": "‘One snowy afternoon, Em made two dragons.’", "tradeoff": "Mất chút cảm giác người kể đang nhớ lại một buổi chiều cụ thể; không đổi sự kiện."}, {"finding_id": "N42-F2", "severity": "OPPORTUNITY", "paragraphs": ["P16", "P17", "P18", "P20"], "observation": "N42/P16–P20: Em còn tìm bóng râm trước khi tự xin lượt cuối; Kit không chạm lump rồi chủ động chia rồng của mình. Chuyển biến được làm bằng hành vi, không xóa tính cách cũ.", "alternative_reading": "Có thể xem các hành vi là chăm đồ chơi và luân phiên thông thường, không phải biểu tượng mất mát sâu hơn.", "minimum_change_if_needed": "Không cần sửa; tránh thêm lời kết giải nghĩa bài học.", "tradeoff": "Giữ khoảng lặng và subtext để lại nhiều cách hiểu hơn, đồng thời cần diễn xuất chính xác khi chuyển thể."}]}, {"id": "N71", "findings": [{"finding_id": "N71-F1", "severity": "OPPORTUNITY", "paragraphs": ["P03", "P06", "P10", "P12"], "observation": "SUPPORTED: mắt và mũi xuất hiện trước reveal; hiệu quả hài cần người xem hiểu Clover chưa có cùng thông tin hoặc đang bám chặt giả định table.", "alternative_reading": "Dramatic irony là chủ đích hợp lý: người xem biết trước và thích chờ Clover nhận ra. Không có bằng chứng bắt buộc phải giấu tortoise tới P12.", "minimum_change_if_needed": "Không cần đổi text; khi storyboard, phân biệt thông tin khán giả thấy với hướng nhìn Clover ở từng lần đầu ló ra.", "tradeoff": "Giấu quá kỹ sẽ giảm trò người xem biết trước; lộ trực diện quá lâu có thể khiến Clover trông vô lý."}]}, {"id": "N13", "findings": [{"finding_id": "N13-F1", "severity": "OPPORTUNITY", "paragraphs": ["P02", "P08", "P09", "P10", "P12", "P13"], "observation": "SUPPORTED: lời giải cần umbrella hứng đúng đường rơi, và slide mới cần nhận marble từ gate. Text mô tả đủ chức năng nhưng không cho sơ đồ hoàn chỉnh.", "alternative_reading": "Prose mini mystery có quyền giữ hình dạng umbrella tới reveal; thêm hết chi tiết sớm sẽ làm mất câu hỏi. Đây là yêu cầu chuyển thể, không phải evidence của severe continuity failure.", "minimum_change_if_needed": "Không bắt buộc sửa prose; storyboard cần một sơ đồ kiểm được đường pencil, marble và slide trước khi chọn góc giấu reveal.", "tradeoff": "Góc quá rõ có thể lộ lời giải sớm; góc quá kín khiến reveal trông như đồ mới xuất hiện."}, {"finding_id": "N13-F2", "severity": "MINOR", "paragraphs": ["P02", "P06", "P15"], "observation": "SUPPORTED: Grandad đi pha tea, nhìn vào cup giữa truyện, rồi tea mới ready ở cuối; trạng thái cup không xác định.", "alternative_reading": "Cup có thể rỗng trong lúc ông chờ tea, nên không có contradiction bắt buộc. Câu đùa vẫn hiểu được.", "minimum_change_if_needed": "Chỉ nếu bản dựng khiến ông uống tea ở P06: để cup chưa có đồ uống, hoặc đổi mốc cuối thành lời mời nghỉ uống tea.", "tradeoff": "Giải thích cup trong prose có thể nặng hơn lợi ích; sửa bằng staging tiết kiệm hơn."}]}], "ranking_with_ties": {"status": "SUPPORTED_EDITORIAL_PREFERENCE", "basis": "Ưu tiên sức sống trong promise, lựa chọn có identity, English và payoff; không phải kết quả tính tổng hoặc measured superiority. Chênh nhỏ không có ý nghĩa đo lường.", "groups": [{"rank": 1, "ids": ["N42"], "reason": "N42/P12–P20: quyết định của Em và cách Kit chờ tạo payoff cảm xúc qua vật đang đổi dạng; ending tiếp tục quan hệ bằng hành động rất tiết kiệm. Không xếp đầu vì truyện cảm xúc mặc nhiên cao hơn comedy."}, {"rank": 2, "ids": ["N24"], "reason": "N24/P02–P11, P15–P18: logic riêng của Bess và phản ứng Gil làm escalation có giọng; tea towel trả premise bằng bất ngờ ngắn, rõ."}, {"rank": 3, "ids": ["N59", "N71"], "reason": "N59/P08–P14 nổi ở khám phá quy tắc và dư âm thân mật; N71/P07–P17 nổi ở chuỗi chuyển động và đảo vai gây cười. Hai ưu thế khác nhau không cho một ưu tiên đủ chắc để phá tie."}, {"rank": 5, "ids": ["N86"], "reason": "N86/P09–P14: Orla giải đường về bằng kinh nghiệm đã setup, hình ảnh green wheel mạnh. Lời thoại và nét riêng ngôn ngữ ít nổi hơn các lựa chọn trên; solo adventure không bị phạt vì thiếu chemistry."}, {"rank": 6, "ids": ["N13"], "reason": "N13/P07–P14: mystery công bằng và phần reuse đáng thích; clue dốc bàn làm lời giải dễ dự đoán, voice ít riêng hơn. Đứng cuối nhóm không đồng nghĩa thất bại về craft."}], "disagreement_note": "Tie N59/N71 là so sánh ưu tiên giữa wonder và comedy, không ép hai profile điểm phải bằng nhau. Mọi thứ hạng ở đây chỉ thuộc reviewer này; không biết reviewer khác và không tạo dissent giả."}}
+
+=== RAW COMPARATIVE PREFERENCES AND FINDINGS ===
+[{"pair_id": "T38", "preference": "prefer Y", "confidence": "Thấp: khác biệt nhỏ, phần trải nghiệm chính giống nhau.", "findings": [], "serious_blocker": false}, {"pair_id": "T62", "preference": "prefer X", "confidence": "Vừa: X có lợi thế cụ thể về cơ chế và tư thế, nhưng cũng có một câu kém tự đủ hơn Y.", "findings": [{"id": "T62-F01", "severity": "MINOR", "side": "X", "paragraphs": ["T62-X/P10", "T62-X/P11"], "observation": "VERIFIED: ‘Just my back’ xuất hiện mà chưa có lời đề nghị hoặc động tác phủ chăn ngay trước đó. SUPPORTED: một nhịp thoại có thể nghe như câu đáp bị thiếu nửa đầu.", "alternative_reading": "Bess đang tự đưa chỉ dẫn ngắn cho Gil; khuôn mặt ló ra đã cung cấp đủ tình huống cho một số người đọc.", "minimum_repair": "Nếu chỉnh, làm rõ Bess đang chỉ phần cần phủ hoặc thêm một cử chỉ chuẩn bị phủ chăn; giữ câu cộc lốc.", "tradeoff": "Thêm lời giải thích dài sẽ làm giảm tốc độ và sự tự tin buồn cười của Bess."}, {"id": "T62-F02", "severity": "MINOR", "side": "Y", "paragraphs": ["T62-Y/P09", "T62-Y/P10"], "observation": "VERIFIED: âm DING chưa có động tác tác động lên lẫy; P10 mới cho biết Bess cần giữ lẫy. SUPPORTED: nguyên nhân cơ học ít rõ hơn X.", "alternative_reading": "Người đọc có thể tự suy ra kiện hàng nghiêng và chuông bị gạt khi Gil nâng xe; không làm mất mạch truyện.", "minimum_repair": "Chỉ cần một chi tiết nhìn thấy được cho biết lẫy bị gạt trong hộp khi kiện nghiêng.", "tradeoff": "Chi tiết kỹ thuật quá dài sẽ chen ngang khoảng dừng trước DING."}], "serious_blocker": false}, {"pair_id": "T17", "preference": "identical", "confidence": "Cao: hai phía trùng toàn bộ văn bản P01–P15.", "findings": [], "serious_blocker": false}, {"pair_id": "T94", "preference": "prefer Y", "confidence": "Thấp: chỉ khác cách mở câu P01, không khác diễn biến hoặc payoff.", "findings": [], "serious_blocker": false}, {"pair_id": "T51", "preference": "identical", "confidence": "Cao: hai phía trùng toàn bộ văn bản P01–P17.", "findings": [{"id": "T51-F01", "severity": "MINOR", "side": "BOTH", "paragraphs": ["T51-X/P10", "T51-X/P12", "T51-Y/P10", "T51-Y/P12"], "observation": "VERIFIED: rau còn ngoài tầm với ở P10 nhưng đã trong miệng ở P12; văn bản không chỉ rõ lần với thành công. SUPPORTED: đây là khoảng trống nhỏ về động tác cho một chuỗi dựa mạnh vào hình ảnh.", "alternative_reading": "Rùa đã ngoạm được giữa hai nhịp; chiếc lá trong miệng là payoff đủ dùng, không cần mọi động tác đều được kể.", "minimum_repair": "Khi phân cảnh, xác định một lần với tới hoặc một lá rủ xuống. Có thể giữ nguyên prose nếu hình ảnh nối được nhịp.", "tradeoff": "Thêm mô tả dài vào văn bản sẽ trì hoãn phát hiện của Clover và làm mất nhịp hài."}], "serious_blocker": false}, {"pair_id": "T26", "preference": "identical", "confidence": "Cao: hai phía trùng toàn bộ văn bản P01–P14.", "findings": [], "serious_blocker": false}]
+
+EXECUTION STATUS: 12 launch attempts; 9 completed executions (6 authors,2 initial reviewers,1 comparative),3 service failures without drafts. This is attempt13, cap exhausted afterward; no reserved recheck. Material correction requiring independent recheck => dependent acceptance PARTIAL/HOLD. Runtime requested model gpt-6.1-sol/high not attested. Comparative raw integer score status SUPPORTED explicitly mapped to SCORED only in derived scorecard; raw kept. Review outputs split into two consecutive agent_messages, exact concatenation parses successfully. Billed cost and actual labor UNKNOWN.

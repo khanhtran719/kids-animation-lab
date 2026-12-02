@@ -1,0 +1,166 @@
+{
+  "task_id": "R02-REDTEAM",
+  "scope_and_limits": {
+    "owner": "R02-REDTEAM",
+    "scope": "Đã đọc toàn bộ sáu first drafts, sáu edited candidates và các báo cáo, scorecards, trích đoạn raw được cung cấp. Đây là phản biện sáng tạo và tính toàn vẹn của diễn giải bằng chứng; coordinator sở hữu quyết định sửa.",
+    "independence": "Phán đoán riêng trong lượt này, nhưng không blind: tôi biết edition mapping, điểm, sở thích và lý do biên tập. Không phải tác giả, human reviewer hay configured kids agent. Không dùng công cụ, nguồn ngoài hoặc delegation.",
+    "limits": "Đối chiếu nội dung hiển thị, không xác minh hashes, lịch sử executions, freeze timestamps hay toàn bộ raw reviewer prose. Không có rubric đầy đủ kèm trọng số, separate character analysis hoặc repository trước. Brief audience được tiếp nhận như giả định chưa kiểm chứng. Không đưa ra kết luận mới về trẻ, timing, production, quyền hoặc hiệu quả nhân quả."
+  },
+  "findings": [
+    {
+      "id": "R02-RT01",
+      "severity": "OPPORTUNITY",
+      "source_locators": [
+        "Packet A/B: C03 P02–P05, P09–P14",
+        "Packet A/B: C04 P01–P04, P11–P15",
+        "R02-CRAFT ranking_with_ties: N86, N13",
+        "final-report.md: Q3, Q8, Q9, Q12"
+      ],
+      "observation": "C03 có sức hút lớn hơn vị trí thứ năm gợi ra; phần giải thích thứ hạng hơi ưu tiên giọng thoại, mâu thuẫn nội tâm và biến đổi quan hệ hơn pleasure riêng của world adventure. Với C04, clue/test/reuse hợp lý chưa tự chứng minh giải trí; nét vui đáng bảo vệ nằm ở trò royal visitor và cách hai người cùng tiếp tục chơi. Đây là counter-reading về tiêu chí ưu tiên, không phải bằng chứng raw scores sai.",
+      "evidence": "C03 cho niềm vui ngay trước khi có trở ngại: Orla tự làm nước bắn lên cằm, nghe đá thổi tóc dựng ra và bật cười. 'Swish, step' tiếp tục biến luật thế giới thành trải nghiệm; P14 trả lại tiếng đá trong quan hệ với Dad. C04 mở lời mời Grandad thăm lâu đài bằng câu 'You’ll have to be very small', rồi trả lời mời ấy bằng marble visitor. Những chi tiết này làm truyện sống hơn một sơ đồ giải quyết vấn đề.",
+      "alternative_reading": "Reviewer hoàn toàn có thể thích Bess hoặc Em hơn vì nét riêng trong lựa chọn. C04 cũng có thể tạo ít bất ngờ hơn cho người đã đoán được độ dốc. Các raw preferences đã thừa nhận những cách đọc này; không có bằng chứng họ tự động phạt gentle stories.",
+      "minimum_correction": "Giữ nguyên điểm và sở thích gốc. Trong synthesis cuối, bổ sung counter-reading rằng C03 có thể thuộc nhóm mạnh nhất theo promise của nó, và mô tả sức vui của C04 ngoài việc lời giải hợp lý. Không cần thêm thoại, xung đột hay stakes.",
+      "tradeoff": "Đánh giá theo promise giúp đối xử công bằng với truyện nhẹ; vẫn cần giữ quyền nhận xét một truyện rõ ràng nhưng ít hấp dẫn với một người đọc cụ thể.",
+      "blocks_text_handover": false
+    },
+    {
+      "id": "R02-RT02",
+      "severity": "MINOR",
+      "source_locators": [
+        "Packet A/B: C02 P09–P10",
+        "editorial-change-record.json: C02 P09",
+        "R02-CRAFT N24-F1",
+        "R02-LANGUAGE N24-F1",
+        "R02-COMPARE T62-F02"
+      ],
+      "observation": "Câu cơ học thêm ở P09 tăng độ tường minh nhưng có chi phí sáng tạo thực: nó giải thích trước cú DING vốn đột ngột. Tôi không xem first draft có chỗ đứt mạch bắt buộc phải sửa. Lợi ích ròng của riêng thay đổi này chưa rõ.",
+      "evidence": "First đi thẳng từ 'He lifted the handles' sang 'DING'. Edited chen 'Inside the tin, the bell tipped and its little lever caught against the side.' P10 của cả hai bản đã cho Bess giữ lever. Hai initial reviewers đều cho phép suy luận chuông bị xóc, và đề xuất của họ không bắt buộc thêm câu văn.",
+      "alternative_reading": "Vì chuông kêu dẫn trực tiếp tới lựa chọn chui vào parcel, một người đọc có thể thích tác nhân được chỉ rõ ngay. Comparative reader đã chọn lợi ích này một cách có lý.",
+      "minimum_correction": "Không bắt buộc đổi candidate để bàn giao. Synthesis nên giữ đây là đánh đổi giữa độ tường minh và sự đột ngột, thay vì trình bày như repair cần thiết. Nếu có lượt chỉnh riêng sau này, có thể cân nhắc bớt chi tiết cơ học; chưa cần mở lượt sửa mới chỉ vì nhận xét này.",
+      "tradeoff": "Giữ câu thêm giúp nối hành động cụ thể; bỏ hoặc rút nó trả lại khoảng trống hài cho tiếng chuông. Hai cách đều có cách đọc hợp lệ.",
+      "blocks_text_handover": false
+    },
+    {
+      "id": "R02-RT03",
+      "severity": "MINOR",
+      "source_locators": [
+        "Packet A/B: C02 P10–P15",
+        "editorial-change-record.json: C02 P11",
+        "R02-COMPARE T62-F01",
+        "comparative-editorial-review.md: C02/T62"
+      ],
+      "observation": "Ellipsis mới là một regression nhỏ có thật: 'Just my back' thiếu động từ hoặc hành động phủ chăn ngay trước để làm điểm tựa. Bản cũ có chỉ dẫn tự đủ hơn. Việc đổi nose thành face cũng làm cú Rufus nhận ra Bess cần nhiều suy luận về hướng nhìn hơn, dù chưa tạo contradiction.",
+      "evidence": "P10 kết bằng 'I have solved it'. Edited P11 chuyển sang 'Her face poked out' rồi 'Just my back ... Leave my face out.' Không ai vừa đề nghị phủ chăn. First nói trực tiếp 'Put the quilt over me'. P14 vẫn có Rufus nhấc chăn và nhận ra 'Bess?', còn P15 có cushion trượt khỏi đầu.",
+      "alternative_reading": "Bess có thể tự phát lệnh ngắn, đúng tính tự tin và sốt sắng của cô. Mặt ló ra không buộc Rufus phải nhìn thấy nó trước P14. Vì vậy, tôi không nâng khoảng trống này thành lỗi mạch truyện nghiêm trọng.",
+      "minimum_correction": "Không có sửa chữ bắt buộc cho bàn giao đọc. Nếu coordinator chọn chỉnh ở lượt được giao sau, khôi phục một động từ chỉ việc phủ chăn lên lưng là đủ; không cần thêm đoạn giải thích. Giữ finding hiện tại trong disposition.",
+      "tradeoff": "Chỉ dẫn đầy đủ hơn sẽ bớt cộc lốc. Giữ ellipsis bảo toàn sự nhanh nhảu của Bess nhưng chấp nhận một nhịp thoại kém tự đủ. Riêng câu chữ mới không xác lập clearance nào.",
+      "blocks_text_handover": false
+    },
+    {
+      "id": "R02-RT04",
+      "severity": "MINOR",
+      "source_locators": [
+        "final-report.md: Q18, 'same-model/rubric bias'",
+        "first-draft-review.md: giới hạn independence/model",
+        "future-capability-requirements.md: Evaluation bias",
+        "EXECUTION STATUS: requested model not attested"
+      ],
+      "observation": "Cụm 'same-model/rubric bias' trong synthesis ngắn đi xa hơn metadata đã cung cấp. Cùng requested model không xác lập actual model của các executions. Đây là vấn đề độ chính xác của nhãn, không phủ nhận nguy cơ shared bias.",
+      "evidence": "Execution status ghi requested gpt-6.1-sol/high nhưng không attested. Báo cáo chi tiết đã dùng cách nói chính xác hơn: 'cùng model request/platform'.",
+      "alternative_reading": "Có thể người viết dùng 'same-model' như cách gọi tắt điều kiện yêu cầu. Nhưng cách gọi tắt này dễ bị đọc thành một thuộc tính runtime đã xác minh.",
+      "minimum_correction": "Đổi thành 'shared requested model/platform/rubric; actual model không được attested'. Giữ phân biệt independence theo execution/context với sự đa dạng nguồn phán đoán.",
+      "tradeoff": "Câu dài hơn một chút nhưng tránh biến cấu hình yêu cầu thành bằng chứng thực thi.",
+      "blocks_text_handover": false
+    }
+  ],
+  "creative_judgment": {
+    "overall": "Sáu truyện có sức hút và imagination cụ thể trong văn bản, vượt khỏi việc chỉ coherent. Những phần mạnh làm thay đổi trải nghiệm đọc: picnic tự chạy khỏi Clover, tiêu chuẩn wrapping của Bess, đường trở thành nơi ngồi, chiếc ô thành lake, đường màu xanh nối hai thế giới và lượt chơi được trao ở cuối C06. Đây là judgments biên tập của lượt đọc này.",
+    "promise_assessments": [
+      {
+        "story": "C01",
+        "judgment": "Đạt promise visual comedy. Việc người đọc biết trước Clover tạo khoảng chờ vui; P11 đảo người bị đuổi thành người đuổi sandwich. Kiểm tra stool và green moustache là hai kiểu trả gag khác nhau. Khoảng trống về lần ngoạm rau không đủ làm hỏng chuỗi này."
+      },
+      {
+        "story": "C02",
+        "judgment": "Character comedy nổi bật nhất nhờ preference của Bess được duy trì qua nhiều quyết định và Gil phản ứng bằng logic khác. Tea towel cuối truyện trả premise gọn và trìu mến. Bản sửa có lợi ích địa phương nhưng không hoàn toàn thắng về câu chữ."
+      },
+      {
+        "story": "C03",
+        "judgment": "Thuộc nhóm mạnh nhất của tôi về sự thấm xuyên của promise vào trải nghiệm. Tiếng đá, nước trong rãnh lá và nhịp bước trong curl đều thú vị trước khi xét lời giải. Ít nét riêng trong thoại không làm cuộc phiêu lưu này thiếu sức sống."
+      },
+      {
+        "story": "C04",
+        "judgment": "Đạt một mini mystery nhẹ. Lời giải có thể được đoán trước, nhưng việc đổi cách nhìn chiếc ô từ thief sang bộ phận trò chơi đem lại phần thưởng riêng. Quan hệ Ada–Grandad được thể hiện bằng việc cùng nhập vai; không cần biến đổi quan hệ lớn để hợp thức hóa ending."
+      },
+      {
+        "story": "C05",
+        "judgment": "Wonder rất thuyết phục nhờ chi tiết cảm giác và sự liên tục của phép màu. P11–P12 có bước chuyển hình ảnh đặc sắc; P13 giữ một lựa chọn nhỏ nhưng có nghĩa. Câu scarf từng là dragon’s tail cũng cho thấy Etta đã có đời sống tưởng tượng ngoài nhiệm vụ hiện tại."
+      },
+      {
+        "story": "C06",
+        "judgment": "Mạnh về cảm xúc qua hành vi: Em chọn chơi nhưng vẫn tìm bóng râm, và Kit mời lượt mới bằng đồ chơi của mình. Đoạn kết cho phép cả cách đọc sâu hơn lẫn cách đọc đơn giản về cùng chơi và chăm đồ vật; không cần áp một bài học mất mát lên nó."
+      }
+    ],
+    "fairness_to_gentle_stories": "Không thấy bằng chứng warmth bị coi là khuyết điểm: C06 đứng rất cao, C05 được CRAFT đồng hạng đầu, và raw prose bảo vệ các kết nhẹ. Điểm cần cảnh giác là lấy mức độ thay đổi nội tâm, quan hệ hoặc độ nổi thoại làm chuẩn chung cho mọi promise. Ngược lại, sự ấm áp cũng không tự bảo đảm một truyện hấp dẫn.",
+    "distinctiveness": "Các truyện phân biệt được bằng cách phân phối thông tin, mục đích lựa chọn và phần thưởng cuối. Chúng vẫn chia sẻ một họ lớn: quan sát vật thể, thử cách dùng, mở khả năng chơi và kết bằng sự gần gũi. Tôi chấp nhận range mạnh trong tập nhiệm vụ này, không đọc sáu engine như sáu họ hoàn toàn tách biệt."
+  },
+  "editorial_judgment": {
+    "exact_scope": "Nội dung được dán cho thấy bốn paragraph changes ở ba truyện: C02 P09/P11, C05 P07, C06 P01. C01/C03/C04 giữ nguyên nội dung hiển thị. Không có structural rewrite.",
+    "C02": "MIXED trong phán đoán của tôi. Edited tăng tường minh ở hai chỗ, nhưng P09 bớt đột ngột và P11 kém tự đủ. Tôi không có ưu tiên tổng thể đủ rõ để gọi cả gói sửa là thắng. Điều này là dissent mới, không thay raw preference của comparative reviewer.",
+    "C05": "Ưu tiên edited nhẹ. 'I’ll make you a river' hợp với tinh thần chơi và với chi tiết scarf từng là dragon’s tail. Mất chỉ dẫn khoảng cách có chi phí nhỏ: P10 vẫn cho Etta trải khăn tới book. First cũng hợp lệ; không có yêu cầu nhân vật phải chọn cách di chuyển sách đơn giản nhất.",
+    "C06": "Ưu tiên edited rất nhẹ. 'One snowy afternoon' mở cảnh tự nhiên hơn với chi phí gần như chỉ ở sắc thái hồi tưởng. Không có cơ sở gán cho thay đổi này một thành công cảm xúc mới.",
+    "overall": "Các quyết định giữ nguyên nhìn chung đúng tỷ lệ. Giữ khoảng trống nhỏ có cách đọc hợp lệ tốt hơn việc bắt mọi động tác phải được kể. Tuy nhiên, C02 cho thấy tăng độ tường minh có thể tạo chi phí mới; ACCEPTABLE là mức tổng kết hợp lý hơn một tuyên bố biên tập luôn cải thiện."
+  },
+  "methodology_judgment": {
+    "scores_and_denominators": "Từ các S đã cung cấp, normalization S/90×100 và các means nhất quán; median sáu means là 88,06. Theo mức phân loại đã báo, 5/6 GOOD+ đúng và C04 vẫn dưới 80. K=90, A=100, coverage=90% được giữ rõ; U/P không bị điền điểm hoặc loại khỏi A. Không có bảng trọng số đầy đủ để tôi xác minh độc lập cách hình thành từng S hoặc thiết kế rubric.",
+    "comparative_evidence": "Raw comparative có ba edited preferences và ba identical; mọi within-pair integer profile giữ nguyên. Đây là sở thích nhỏ với độ phân giải điểm hạn chế, không phải điểm chứng minh hiệu quả sửa. Không được lấy chênh giữa initial và comparative readers làm thay đổi chất lượng; báo cáo đã xử lý đúng điểm này. Sau lượt này nên thêm dissent MIXED của Red Team cho C02, giữ nguyên thống kê của execution comparative gốc.",
+    "independence": "Theo metadata được báo, hai initial reviewers tách execution/context và comparative reader không nhận edition mapping hay rationale. Tôi không xác minh các điều kiện đó từ logs. Che nhãn không ngăn đoán edition; nhiều executions trên cùng môi trường yêu cầu không tạo đa dạng người đọc. Lượt Red Team này biết synthesis nên có independence về judgment, không có blindness.",
+    "diversity_and_originality": "Fingerprint analysis được văn bản hiện tại hỗ trợ và đã thừa nhận phần chung. Các nhãn STRONG cần luôn đi cùng phạm vi sáu challenges được giao. Những đối chiếu với Round01 hoặc sequence Shaun không thể được lượt này xác nhận vì thiếu nguồn đối chiếu; tôi không coi việc thiếu nguồn trong packet này là bằng chứng chúng sai.",
+    "knowledge_claims": "Phân biệt supplied, self-reported và text-consistent là phù hợp. Các locators cho thấy những mô hình lựa chọn/thông tin có thể nhận diện trong tác phẩm. Packet hiện tại không cho phép tôi nâng delivery metadata thành xác minh việc sử dụng tri thức. K06, K09 và K10 được giữ giới hạn tương đối thận trọng; không cần tạo thêm yêu cầu giáo dục để lấp coverage.",
+    "safety_and_resource_handling": "Các báo cáo đã giữ ranh giới UNKNOWN và không dùng điểm cao thay cho giải quyết blocker. Tôi không xác định được concrete text blocker từ những đoạn được cung cấp. Việc hết cap không tự tạo ra lý do phải sửa hoặc phải bỏ qua lỗi; ở đây giữ text có cơ sở từ severity nhỏ và alternative readings. Nếu có material correction cần independent recheck, cap hiện tại không cho phép gọi phần phụ thuộc là đã hoàn tất.",
+    "future_capabilities": "Chưa thấy overengineering thành hệ thống thực tế. Tài liệu ưu tiên phương pháp/reviewer hiện có, defer packaging và không coi mỗi capability là một agent. Bảng năng lực nên tiếp tục là danh mục chọn theo nhu cầu, không thành checklist bắt buộc cho mọi truyện hoặc điều kiện bổ sung để bàn giao sáu văn bản này."
+  },
+  "verdict_review": [
+    {
+      "axis": "Creative Writing Capability",
+      "assessment": "Đồng ý GOOD như judgment giới hạn ở sáu văn bản. Có bằng chứng sáng tạo ngoài việc hoàn thành rubric."
+    },
+    {
+      "axis": "Creative Range",
+      "assessment": "Đồng ý STRONG trong sáu challenges được giao, với các engine có họ hàng và màu cảm xúc tập trung."
+    },
+    {
+      "axis": "Knowledge & Writing Methodology",
+      "assessment": "Đồng ý PARTIALLY SUPPORTED; trace diễn giải có ích, các mức supplied/self-report/text-consistency cần tiếp tục tách biệt."
+    },
+    {
+      "axis": "Editorial Capability",
+      "assessment": "Đồng ý ACCEPTABLE, thêm dissent C02 MIXED. Hai sửa còn lại có lợi thế nhỏ; ba bản giữ nguyên không phải improvements."
+    },
+    {
+      "axis": "Readiness for Phase01.3",
+      "assessment": "Không được xác nhận trong scope lượt này. Có thể giữ CONDITIONAL GO như đề xuất của coordinator, với quyết định tiếp theo vẫn để người dùng thực hiện."
+    }
+  ],
+  "recommendation": {
+    "verdict": "GO — bàn giao văn bản để đọc và nhận xét",
+    "basis": "Không tìm thấy blocker cụ thể buộc HOLD. Kết luận dựa trên exact texts và tính nhỏ, có cách đọc hợp lệ của các trade-offs; không dựa vào điểm để bù lỗi.",
+    "report_actions": "Sửa cách gọi same-model và bổ sung dissent biên tập của Red Team về C02. Giữ nguyên raw scores, preferences và lịch sử bản thảo.",
+    "text_actions": "Không yêu cầu sửa truyện mới trong lượt này. Các gợi ý C02 là lựa chọn editorial cho coordinator, không phải điều kiện bắt buộc trước bàn giao.",
+    "acceptance_boundary": "Đây là kết luận review văn bản, chưa phải human acceptance hoặc quyết định mở công việc tiếp theo."
+  },
+  "required_rechecks": [
+    {
+      "scope": "Synthesis cuối",
+      "requirement": "Coordinator kiểm lại wording về model và ghi dissent C02 của Red Team bên cạnh kết quả comparative gốc.",
+      "status": "REPORT_ONLY; thực hiện từ bằng chứng hiện có, không cần execution mới",
+      "blocks_text_handover": false
+    },
+    {
+      "scope": "Chỉ khi có material correction mới",
+      "requirement": "Nếu sửa mới làm thay đổi đáng kể hành động, thông tin hoặc payoff và cần independent recheck, đánh giá lại exact version đó. Với cap đã hết, giữ acceptance phụ thuộc ở HOLD/PARTIAL cho đến khi có recheck được cho phép.",
+      "status": "CONDITIONAL; không phát sinh từ các findings hiện tại",
+      "blocks_text_handover": false
+    }
+  ]
+}

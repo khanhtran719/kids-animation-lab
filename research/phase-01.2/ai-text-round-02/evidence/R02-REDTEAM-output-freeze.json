@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-02",
+  "frozen_utc": "2026-12-02T15:39:32.484052+00:00",
+  "task_id": "R02-REDTEAM",
+  "raw_path": "reviews/raw/R02-REDTEAM.json",
+  "raw_sha256": "10a72fe7dc5132ce5af7a12ce23ae74da25dd83fc95c62e994a124d68a76230d",
+  "last_message_sha256": "10a72fe7dc5132ce5af7a12ce23ae74da25dd83fc95c62e994a124d68a76230d",
+  "message_part_count": 3,
+  "structured_message_indices": [
+    2
+  ],
+  "commentary_message_indices": [
+    0,
+    1
+  ],
+  "assembly": "Structured JSON is exact concatenation of the contiguous payload suffix in event order with no separator. All agent messages including preceding commentary are preserved in message-parts; reasoning/tool logs excluded.",
+  "receipt_path": "evidence/execution-receipts/R02-REDTEAM-attempt-1.json",
+  "receipt_sha256": "7edd48171529d005a214e596e95455232674a3111309570c6806a327b94b9d98",
+  "packet_sha256": "1a8ad467552ca36fc196ecba3dce1d931357003e2a467c2fb9a6aea3b6a75c2b",
+  "item_types": [
+    "agent_message",
+    "reasoning"
+  ],
+  "scope": "Fresh execution; no tool items in observed events; model requested, not attested unless present in receipt."
+}
