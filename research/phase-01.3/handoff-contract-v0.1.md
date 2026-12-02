@@ -41,3 +41,16 @@ Hiện A8 leaf tip/bite, E2 hand pause và E7 contact handover là interpretatio
 |Human acceptance/production authorization|Người dùng|Chỉ ghi khi có chỉ dẫn thật|
 
 Finding dùng [feedback contract](production-feedback-contract.md). Chấp nhận limitation không được làm mất essential invariant/hard gate; khi đó chỉ được ghi deferred/blocked hoặc đề xuất scope khác để người dùng quyết định.
+
+## KAL quality gates — định nghĩa từ master task
+
+Các gates này thuộc Kids Animation Lab, không phải Papercraft G1–G4 và không phải sáu AV hard gates. Bổ sung tường minh sau initial review vì packet đầu thiếu định nghĩa, không coi các UNKNOWN của reviewer là PASS.
+
+- **G1 Source Integrity:** source revisions/hashes freeze và kiểm; historical artifacts không sửa; adaptation lineage rõ.
+- **G2 Creative Fidelity:** bảo toàn creative promise, motivation, world rules và essential setup/payoff; material deviations được ghi.
+- **G3 Adaptation Clarity:** action logic, performance requirements, information distribution, continuity dependencies và storyboard brief đủ hiểu.
+- **G4 Production Readiness:** demands có; capability evidence classified; unsupported capabilities, ambiguities và safety có disposition; scope/budget rõ. Đây là readiness để tiếp nhận research probe, không commercial hoặc launch readiness. Một launch blocker có disposition HOLD không bị đổi thành capability PASS.
+- **G5 Independent Handoff Review:** execution riêng đọc actual frozen contents; material findings reconcile; không unresolved critical creative-integrity issue hoặc unsupported production-ready claim; blockers có disposition; manifest đúng revision. Reviewer không tự attested hash checks nếu chỉ được cung cấp receipt. Coverage thiếu phải bổ sung hoặc giữ PARTIAL.
+- **G6 Human Approval:** trình adaptations, creative decisions, risks, budget và next-stage recommendation; giữ PENDING cho tới khi người dùng thực sự duyệt.
+
+R13-F03 là production prerequisite đang mở: đúng brief5–7 cần disposition/evidence/effective-profile hash khi có quyền production. Vòng text recheck này chỉ kiểm việc giữ blocker và ranh giới quyền; không resolve nó. AV01/AV02 giữ adaptation1.0.0; AV03 lên1.0.1 để xử lý R13-F01/F02, source canon không đổi.

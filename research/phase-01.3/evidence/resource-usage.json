@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-03",
+  "caps": {
+    "completed_executions": 3,
+    "launch_attempts": 5,
+    "initial_attempts": 2,
+    "packet_characters": 140000,
+    "aggregate_packet_characters": 500000,
+    "timeout_seconds": 900,
+    "soft_output_tokens": 4500
+  },
+  "attempts": 2,
+  "completed_executions": 1,
+  "accepted_independent_outputs": 1,
+  "failed_attempts": 1,
+  "aggregate_packet_characters": 277570,
+  "runtime_usage_by_attempt": [
+    {
+      "task_id": "R13-HANDOFF",
+      "attempt": 1,
+      "usage": [],
+      "soft_output_overrun": false
+    },
+    {
+      "task_id": "R13-HANDOFF",
+      "attempt": 2,
+      "usage": [
+        {
+          "input_tokens": 67113,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 15888,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "soft_output_overrun": true
+    }
+  ],
+  "remaining": {
+    "launch_attempts": 3,
+    "completed_executions": 2,
+    "aggregate_packet_characters": 222430
+  },
+  "limits": [
+    "Requested model/effort are not model attestation.",
+    "No usage field is treated as zero cost; service errors may consume quota without a usage receipt.",
+    "Soft output target is not hard enforcement.",
+    "Wall vs monotonic durations are retained separately; neither is active labor.",
+    "Review does not establish AV/audience/human acceptance."
+  ]
+}

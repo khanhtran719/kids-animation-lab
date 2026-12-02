@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-03",
+  "probe_id": "EXP-AV03",
+  "from_revision": "1.0.0",
+  "to_revision": "1.0.1",
+  "initial_package_commit": "8e171cfe3f6729882494446de6e41c9ac347118b",
+  "source_unchanged": true,
+  "changes": [
+    {
+      "finding": "R13-F01",
+      "classification": "ADAPTATION INTERPRETATION",
+      "beat": "W1",
+      "before": "The tiny whale circles the blue stripe of Etta’s sock. An open picture book lies nearby: a painted blue ocean, cliffs and a distant ship. Etta looks from the whale to the page.",
+      "after": "The tiny whale circles the blue stripe of Etta’s sock. An open picture book lies nearby: a painted blue ocean, cliffs and a distant ship. The whale stops and lifts its head towards the painted sea. Etta follows its gaze from the small stripe to the wide ocean.",
+      "impact": "Synchronize existing goal cue and add future observation criterion; no new motivation/dialogue/timing/world rule."
+    },
+    {
+      "finding": "R13-F02",
+      "classification": "REGISTER CLARIFICATION",
+      "beats": [
+        "W7",
+        "W8"
+      ],
+      "impact": "Add OCEAN_ENTERED; W7 completes dive, W8 environmental response only. Screen sequence W7/W8 unchanged."
+    }
+  ],
+  "recheck_status": "PENDING",
+  "human_acceptance": "PENDING"
+}

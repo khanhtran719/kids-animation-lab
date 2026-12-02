@@ -1,0 +1,131 @@
+{
+  "task_id": "R13-HANDOFF",
+  "scope_and_limitations": {
+    "revision": "Frozen package commit 8e171cfe3f6729882494446de6e41c9ac347118b",
+    "review_scope": "Review độc lập về sáng tạo và bàn giao, chỉ dựa trên ba source stories và các nội dung được cung cấp. Reviewer chỉ trả findings; coordinator sở hữu việc sửa.",
+    "evidence_limits": "Không dùng công cụ, không kiểm hash hay chạy lại tests. Các SHA, equality checks và test receipts là bằng chứng được cung cấp, không phải phép kiểm độc lập của reviewer. Không xem/nghe animatic hoặc render; không có quan sát adult readers hay trẻ em. Không suy năng lực production, hiệu quả cảm xúc hoặc khả năng hiểu của trẻ từ code.",
+    "coverage_exclusions": "Chưa review standalone phase-01.3.2-production-brief.md. Các thân file được lược bỏ chỉ được xem xét qua phần semantics được cung cấp; không xác nhận toàn bộ repository hoặc historical logs.",
+    "phase_and_authority": "Phase01.1 vẫn PARTIAL; Phase01.3.2 chưa được phép. Brief giữ nguyên 5–7 tuổi, hiểu English sinh hoạt. G6 human acceptance vẫn PENDING."
+  },
+  "probe_assessments": [
+    {
+      "probe_id": "EXP-AV01",
+      "creative_quality": "Tốt ở cấp thiết kế văn bản: escalation có nguyên nhân và payoff riêng rõ.",
+      "fidelity": "Giữ appetite của rùa, thói quen sắp xếp của Clover, knowledge split, false success và sandwich chase. A8 bổ sung bite event có khai báo, nối khoảng trống P10–P12 mà không đổi động cơ.",
+      "clarity": "Đủ rõ để giao dựng board/pose thử nghiệm. A1–A9 phân biệt điều audience và Clover biết; A10 kết thúc việc chất đồ lên rùa. Framing linh hoạt dưới các điều kiện thông tin và continuity, không khóa thành shotlist.",
+      "launch_readiness": "Chưa sẵn sàng khởi chạy: profile bị chặn, production chưa được phép, animal rig/cloth/bite chưa có matching-scene evidence.",
+      "reasons": [
+        "C01 P04–P12 → A2–A9 giữ chuỗi following → organiser thử giải pháp → rotation → người đuổi sandwich → recognition.",
+        "Acting có mục tiêu: Clover nhìn đồ ăn nên bỏ lỡ đầu rùa; rùa theo lettuce, không diễn prankster. Khả năng đọc được các gaze/contact này vẫn phải kiểm trên board và motion.",
+        "Không đưa P15–P17 vào probe là giới hạn được khai đúng; probe không chứng minh picnic ending hoặc moustache gag hoạt động.",
+        "Safeguards xử lý premise animal-as-furniture bằng cartoon staging, không restraint, contact nhẹ và unloading bắt buộc; chưa thay thế clearance trên hình/âm thực tế."
+      ]
+    },
+    {
+      "probe_id": "EXP-AV02",
+      "creative_quality": "Tốt ở cấp văn bản: tiết chế, có agency và reciprocity thay cho lời giải thích cảm xúc.",
+      "fidelity": "Giữ Em tự chọn lượt cuối, mất mát không được phục hồi, Kit chờ rồi mời bằng đồ của mình. E2 pause và E7 handover là các interpretations hợp lý, được khai rõ.",
+      "clarity": "Đủ rõ cho thử nghiệm đoạn kết có context. Card cho biết lịch sử món quà nhưng không nói hộ choice hoặc cảm xúc; protocol tách thông tin từ card khỏi evidence acting.",
+      "launch_readiness": "Chưa sẵn sàng khởi chạy: ngoài blocker chung còn thiếu evidence cho subtle acting, English delivery và identity của remnant qua biến đổi.",
+      "reasons": [
+        "C06 P17–P20 → E1–E7 giữ thứ tự care/wait → decision → consequence → placement → invitation → Em tham gia.",
+        "Hands clear của Kit, release của Em và ice còn ở cave bảo vệ ý nghĩa; không yêu cầu tears, nhạc buồn hoặc moral narration.",
+        "Chỉ có hai source lines; yêu cầu audition English chưa được chứng minh bằng audio pipeline hoặc voice approval ở bối cảnh khác.",
+        "Đây là probe của lựa chọn cuối, không phải phép kiểm toàn bộ attachment arc hoặc quyết định ở freezer P12. Việc giới hạn như vậy được khai nhất quán."
+      ]
+    },
+    {
+      "probe_id": "EXP-AV03",
+      "creative_quality": "Tốt về discovery và wonder; phần mở động cơ cần đồng bộ thêm giữa các artifact.",
+      "fidelity": "Giữ red/white boundaries, thử nghiệm của Etta, contact trước crossing, wool-tail/ocean-nose và living-ocean payoff. Không tự mở rộng thành luật mọi vật màu xanh đều là nước.",
+      "clarity": "Cơ chế và tiêu chí thất bại rõ; còn hai lệch chỉ dẫn cục bộ ở W1 và mốc kết thúc crossing cần coordinator xử lý.",
+      "launch_readiness": "Chưa sẵn sàng khởi chạy. Core transfer và ocean response đều cần technical probe; chưa có bằng chứng đạt hoặc vượt cap.",
+      "reasons": [
+        "W2–W6 giữ observation → hypothesis → thử contact → gặp boundary mới → sửa route; không biến Etta thành người đọc đáp án.",
+        "W7–W8 bảo vệ payoff đặc trưng, không chấp nhận fade che transition hoặc biển tĩnh để thuận renderer.",
+        "Source C05 P03–P06 cho whale một mong muốn chủ động. W1 trong adapted-sequence hiện chỉ ghi gaze của Etta, trong khi beat map còn yêu cầu whale hướng về sách; xem R13-F01.",
+        "Representation được để mở hợp lý; checkpoint ≤3 active-hours, fallback không tự kích hoạt và không được tính thay cho fantasy objective."
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "R13-F01",
+      "severity": "MINOR",
+      "probe_id": "EXP-AV03",
+      "locators": [
+        "research/phase-01.2/ai-text-round-02/edited-stories/C05.md P03–P06",
+        "research/phase-01.3/probes/EXP-AV03/adapted-sequence.md W1",
+        "research/phase-01.3/probes/EXP-AV03/beat-map.json W1 observable_reaction, trigger",
+        "research/phase-01.3/probes/EXP-AV03/creative-intent.md: Whale muốn thêm biển — Essential context",
+        "research/phase-01.3/probes/EXP-AV03/experiment-protocol.md: Observation và acceptance 1–4"
+      ],
+      "observation": "Chỉ dẫn W1 chưa đồng nhất: beat map ghi whale hướng về sách, còn adapted-sequence chỉ ghi whale bơi vòng và Etta nhìn từ whale sang trang sách. Mong muốn thêm biển được xếp Essential context, nhưng các câu hỏi acceptance hiện tập trung mechanics/identity, chưa kiểm riêng người xem đọc được mong muốn của whale. Đây là lệch specification và khoảng trống coverage; chưa đủ bằng chứng kết luận người xem chắc chắn mất động cơ.",
+      "impact": "Owner có thể dựng đúng sequence text nhưng bỏ cue chủ động đã được beat map trông đợi, khiến hành trình dễ đọc thành ý tưởng riêng của Etta hơn là đáp lại whale.",
+      "recommended_disposition": "Coordinator thống nhất cue mong muốn trong sequence và beat map; có thể dùng gaze/response sẵn dự kiến, không bắt buộc thêm thoại. Bổ sung retell trung tính về ai muốn đi đâu và event nào cho thấy điều đó, sau free retell ban đầu. Sửa action thì tăng revision theo contract.",
+      "material_recheck_required": true
+    },
+    {
+      "id": "R13-F02",
+      "severity": "MINOR",
+      "probe_id": "EXP-AV03",
+      "locators": [
+        "research/phase-01.3/probes/EXP-AV03/adapted-sequence.md W7–W8",
+        "research/phase-01.3/probes/EXP-AV03/beat-map.json W7 ending_state; W8 trigger",
+        "research/phase-01.3/probes/EXP-AV03/world-state-transitions.json W-T6, W-T7"
+      ],
+      "observation": "Sequence W7 đã kết bằng whale dive vào biển; beat map W7 cũng kết với whale rời scarf vào ocean. Transition register lại gắn event 'dive then waves/ship/circle' và bước CROSSING→OCEAN_ALIVE vào W8. Tên OCEAN_ALIVE có thể hợp với response ở W8, nhưng mốc dive đang được ghi ở hai beat khác nhau.",
+      "impact": "Lệch nhỏ trong register có thể tạo entry state W8 khác nhau hoặc một dive lặp lại nếu production dùng bảng state để dựng. Chưa có bằng chứng continuity failure trên AV; tài liệu này cũng không phải runtime engine.",
+      "recommended_disposition": "Coordinator làm rõ W7 hoàn tất việc whale vào biển, W8 là phản ứng của ocean; hoặc chia transition nội bộ W7 một cách tường minh. Đồng bộ event/source/beat locator, không cần đổi creative sequence chỉ để phù hợp bảng state.",
+      "material_recheck_required": true
+    },
+    {
+      "id": "R13-F03",
+      "severity": "NOTE",
+      "probe_id": "COMMON",
+      "locators": [
+        "research/phase-01.3/probes/EXP-AV01/handoff-manifest.json target_production_profile; trường tương ứng ở AV02/AV03",
+        "research/phase-01.3/handoff-contract-v0.1.md: Cách nhận package 3–5",
+        "research/phase-01.3/papercraft-capability-audit.md CAP01, CAP03, CAP07–CAP11; Disposition thực tế",
+        "research/phase-01.3/evidence/profile-check.json",
+        "papercraft-studio@cf2b17a runtime/profiles/resolver.py:138–143; profiles/schemas/creative-profile.json:83–90"
+      ],
+      "observation": "Blocker profile5–7 được giữ đúng trạng thái BLOCKED, effective_profile=null; không bị che bằng example5–6 hoặc claim đã resolve. Source excerpts và receipt được cung cấp hỗ trợ lý do reject. Disposition đủ rõ để giao research package, chưa phải giải pháp đã thực hiện hoặc launch clearance.",
+      "impact": "Cả ba probe vẫn bị chặn khởi chạy. Năm fixture tests được báo PASS chỉ hỗ trợ cơ học ở scenario khác, không gỡ profile blocker hoặc chứng minh acting/animal rigs/transfer/ocean payoff.",
+      "recommended_disposition": "Giữ blocker mở. Trước launch cần quyết định tường minh đúng brief5–7, evidence resolve và profile hash mới, snapshot production, quyền Phase01.3.2 cùng budget/art/safety/rights dispositions liên quan. Không dùng review thuận lợi này làm approval.",
+      "material_recheck_required": true
+    }
+  ],
+  "overall_verdicts": {
+    "creative_adaptation_quality": "GOOD",
+    "handoff_quality": "CONDITIONAL READY",
+    "experiment_design": "PARTIALLY SOUND",
+    "interpretation": "Ba package nhìn chung giữ promise trong đúng đoạn được chọn và đủ cụ thể để owner tiếp nhận, dựng kế hoạch và trả lời unknowns. Hai lệch cục bộ ở AV03 cần đồng bộ và kiểm lại. Không tìm thấy vi phạm creative promise nghiêm trọng đã được xác nhận từ văn bản. Verdict bàn giao không phải verdict AV hoặc launch.",
+    "experiment_design_basis": "Scope, source binding, acting intentions, ownership, technical unknowns, outputs và hard stops được phân biệt rõ. Thiết kế hai adult readers độc lập, free retell trước câu hỏi, tách first-view/replay và giữ dissent phù hợp cho quyết định nội bộ; không cho phép suy child efficacy. Budget đề xuất cộng đúng 30 active-hours; cap5 launches/probe tính failures và cả renderer-based animatic; reserve không tự bù vượt probe. Tính khả thi trong các cap chưa được chứng minh. Coverage động cơ whale cần bổ sung; staffing và actual AV observations vẫn thiếu.",
+    "papercraft_readiness": {
+      "EXP-AV01": "REQUIRES TECHNICAL PROBE; launch BLOCKED. Ưu tiên animal pose/path, occlusion, rotation và A8 bite/contact.",
+      "EXP-AV02": "REQUIRES TECHNICAL PROBE; launch BLOCKED. Ưu tiên care/wait/release/offer, monotonic remnant identity và English delivery.",
+      "EXP-AV03": "REQUIRES TECHNICAL PROBE; launch BLOCKED. Ưu tiên connected transfer, một whale, boundary visibility và living-ocean payoff trong checkpoint/cap đã đề xuất."
+    },
+    "next_phase": {
+      "verdict": "NO-GO",
+      "interpretation": "Không khởi chạy Phase01.3.2 ở trạng thái hiện tại: chưa được user cho phép, budget chưa duyệt, profile5–7 chưa resolve và G6 vẫn PENDING. Có thể chuyển findings cho coordinator sửa và thực hiện bounded coverage/recheck trên văn bản; không cần coi việc đó là mở production."
+    }
+  },
+  "gates_G1_G6": {
+    "mapping_limitation": "Packet không cung cấp định nghĩa từng KAL G1–G5. Không tự ánh xạ từ Papercraft G1–G4 trong CAP14 hoặc từ sáu hard gates của AV rubric.",
+    "G1": "UNKNOWN — chưa đủ định nghĩa/evidence để kết luận gate",
+    "G2": "UNKNOWN — chưa đủ định nghĩa/evidence để kết luận gate",
+    "G3": "UNKNOWN — chưa đủ định nghĩa/evidence để kết luận gate",
+    "G4": "UNKNOWN — chưa đủ định nghĩa/evidence để kết luận gate",
+    "G5": "UNKNOWN — chưa đủ định nghĩa/evidence để kết luận gate",
+    "G6": "PENDING — human acceptance chưa có",
+    "rubric_scope": "Ở adaptation-text level, safeguards và required sequences được mô tả; chưa thấy critical safety/creative violation được xác nhận. Actual child-safety depiction, continuity, required-sequence delivery, rights clearance và AV integrity chưa thể PASS khi chưa có output/provenance để quan sát. Manifests phân biệt đúng source commit với adaptation package; schema và refs được review về semantics, chưa được validate/hash-check độc lập. Các reference rút gọn trong packet không bị coi là lỗi cấu trúc của file gốc."
+  },
+  "recheck_scope_if_needed": [
+    "Review đúng revision coordinator sửa cho AV03: W1 cue/goal, acceptance coverage và W7–W8 state/event mapping; kiểm các refs/hash bindings bị ảnh hưởng. Không yêu cầu review lại toàn bộ source không đổi.",
+    "Thực hiện lượt coverage riêng đã dự kiến cho standalone production brief; đối chiếu quyền, thứ tự gates, budget/caps, checkpoints, ownership và stop conditions với ba protocols. Chưa thể kết luận brief này nhất quán từ manifest hash.",
+    "Trước bất kỳ launch nào, kiểm disposition profile đúng5–7, effective-profile evidence, quyền user và budget. Cần định nghĩa KAL G1–G5 trước khi yêu cầu verdict cho các gate đó.",
+    "Khi production được phép và có artifacts, kiểm board/pose/contact rồi AV đúng version và actual settings theo protocols. Giữ adult observations, AI review và human acceptance riêng; không suy kết quả trẻ em hoặc toàn truyện từ ba đoạn thử nghiệm."
+  ]
+}

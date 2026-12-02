@@ -1,6 +1,6 @@
 # EXP-AV03 — protocol proposal v0.1
 
-Ngày 03/12/2026. **NOT_RUN / HUMAN_APPROVAL_PENDING.** Source/adaptation hashes ở handoff-manifest; full source ở source-reference. Research question: Wonder qua một quy luật được khám phá và một thế giới trong sách trở nên sống động. Liệu sequence chuyển tải đúng action/information/choice với performance thực, không narration bù? Hypothesis: adaptation1.0.0 có thể làm được trong scope và budget; chưa outcome evidence.
+Ngày 03/12/2026. **NOT_RUN / HUMAN_APPROVAL_PENDING.** Source/adaptation hashes ở handoff-manifest; full source ở source-reference. Research question: Wonder qua một quy luật được khám phá và một thế giới trong sách trở nên sống động. Liệu sequence chuyển tải đúng action/information/choice với performance thực, không narration bù? Hypothesis: adaptation1.0.1 có thể làm được trong scope và budget; chưa outcome evidence.
 
 ## Scope, conditions và outputs
 
@@ -33,3 +33,6 @@ Profileage 5–7 phải có disposition được duyệt trước launch, cùng 
 
 
 Budget clarification: tối đa 2 microtrial launches + 3 full-render launches = 5/probe, tính cả failures. Board/timing preview không capture bằng production renderer nằm trong active-hours; nếu animatic dùng production renderer, lần export đó phải chiếm một slot phù hợp, không là ngoại lệ cap. Không hơn hai microtrials tổng cộng vì có nhiều unknowns. Ghi cả time/retry; hết cap thì HOLD. Shared reserve4h chỉ integration/review, không tự bù probe vượt allocation.
+
+
+Coverage bổ sung R13-F01: sau free retell không gợi ý, hỏi “Who wanted to go somewhere, and where? What did you see that makes you think so?” Ghi first-view response và evidence W1; không cho trước lời đáp whale muốn thêm biển. Cả hai adult readers phải chỉ ra whale hướng tới biển và Etta đáp lại, bằng event quan sát được. Nếu chỉ đọc thành Etta tự di chuyển đồ chơi và không thấy whale có mục tiêu, ghi misunderstanding, sửa staging/context và recheck; không coi việc nhắc lại premise là acting evidence. Đây là future criterion, chưa reader nào được thử.

@@ -1,0 +1,53 @@
+{
+  "task_id": "R13-HANDOFF",
+  "attempt": 2,
+  "start_utc": "2026-12-02T17:50:24.494304+00:00",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "attested_model": null,
+  "packet_path": "evidence/review-packets/R13-HANDOFF.txt",
+  "packet_sha256": "a9cf91d2234a7d395ebf02060990ac3b06973f6179d68347d7815444d486cc3d",
+  "packet_characters": 138785,
+  "timeout_seconds": 900,
+  "execution": "fresh ephemeral CLI; packet stdin; empty task directory; read-only; no tools/delegation instructed",
+  "output_soft_limit_tokens": 4500,
+  "exit_code": 0,
+  "end_utc": "2026-12-02T17:52:50.484965+00:00",
+  "elapsed_seconds": 145.989,
+  "completion_event": true,
+  "event_types": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "thread_ids": [
+    "01a237e1-0a80-72f0-8447-251351890819"
+  ],
+  "usage": [
+    {
+      "input_tokens": 67113,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 15888,
+      "reasoning_output_tokens": 0
+    }
+  ],
+  "item_types": [
+    "reasoning",
+    "agent_message"
+  ],
+  "agent_message_count": 1,
+  "output_sha256": "d2651c220d0bfa323bb8021739a31f2d6aab8036f21a316ab240997888be3a6d",
+  "output_matches_last_agent_message": true,
+  "raw_event_sha256": "5dbc49365e253b9c83aaeefc33bc97cac3054f1d4e04a941764b23ebbce47d8c",
+  "raw_stderr_sha256": "457b71ef36b6dd4a1a5ba428f297c1ca01329d57b8374e50bf677452a40ef1ee",
+  "service_errors": [],
+  "wall_interval_seconds": 145.990661,
+  "clock_limit": "Wall timestamp interval and process-monotonic elapsed may differ; neither is active labor or billing.",
+  "independent_output_accepted": true,
+  "payload_path": "reviews/R13-HANDOFF.json",
+  "payload_sha256": "8c3ddf49a4b2486a3621ad9f184aee15a202966305d5ff25deaf08c24d615cfb",
+  "payload_extraction": "last_message",
+  "soft_output_overrun": true
+}

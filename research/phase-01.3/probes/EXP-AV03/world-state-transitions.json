@@ -5,6 +5,7 @@
     "SOCK_BLUE",
     "SCARF_BLUE",
     "CROSSING",
+    "OCEAN_ENTERED",
     "OCEAN_ALIVE"
   ],
   "initial": "SOCK_BLUE",
@@ -58,12 +59,20 @@
       "event": "nose on wave while tail remains wool"
     },
     {
+      "id": "W-T6b",
+      "beat": "W7",
+      "source": "P11",
+      "from_state": "CROSSING",
+      "to_state": "OCEAN_ENTERED",
+      "event": "same whale completes dive into painted sea within W7; scarf remains connected"
+    },
+    {
       "id": "W-T7",
       "beat": "W8",
       "source": "P12",
-      "from_state": "CROSSING",
+      "from_state": "OCEAN_ENTERED",
       "to_state": "OCEAN_ALIVE",
-      "event": "dive then waves/ship/circle; no restoration or duplicate"
+      "event": "ocean waves/ship/circle respond after W7 completed dive; no second dive"
     }
   ],
   "invariants": [

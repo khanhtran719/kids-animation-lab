@@ -1,6 +1,6 @@
 # Continuity, ambiguities và adaptation-level safety
 
-Ngày 03/12/2026. Coordinator self-review trên exact adaptation1.0.0; chưa render/quan sát trẻ.
+Ngày 03/12/2026. Coordinator self-review trên exact adaptation1.0.1; chưa render/quan sát trẻ.
 
 |Beats|State/ownership|Dependency / review|
 |---|---|---|
@@ -25,3 +25,5 @@ Không concrete critical issue bị bỏ ngỏ trong specification này sau các
 
 
 Coverage của self-review: confinement/entrapment không có trong selected actions; không thêm khóa, dây trói hoặc blocking escape. Fear intensity thấp là ý định staging, chưa verified; kiểm actual motion/sound và không jump scare. Emotional distress/physical contact/animal welfare/sensory overload giữ mandatory render review theo bảng. Fantasy không được gắn claim khoa học hoặc learning efficacy. Original source lineage có sẵn; commercial rights và từng asset/audio provenance cần disposition trước sử dụng, không coi AI authorship là clearance.
+
+R13-F02: W7 exit = OCEAN_ENTERED sau một dive; W8 entry giữ whale trong biển, rồi waves/ship/circle phản ứng. Không reset về scarf hoặc tạo dive thứ hai.

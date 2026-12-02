@@ -1,0 +1,40 @@
+{
+  "task_id": "R13-HANDOFF",
+  "attempt": 1,
+  "start_utc": "2026-12-02T17:42:28.952713+00:00",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "attested_model": null,
+  "packet_path": "evidence/review-packets/R13-HANDOFF.txt",
+  "packet_sha256": "a9cf91d2234a7d395ebf02060990ac3b06973f6179d68347d7815444d486cc3d",
+  "packet_characters": 138785,
+  "timeout_seconds": 900,
+  "execution": "fresh ephemeral CLI; packet stdin; empty task directory; read-only; no tools/delegation instructed",
+  "output_soft_limit_tokens": 4500,
+  "exit_code": 1,
+  "end_utc": "2026-12-02T17:49:35.374383+00:00",
+  "elapsed_seconds": 34.627,
+  "completion_event": false,
+  "event_types": [
+    "thread.started",
+    "turn.started",
+    "error",
+    "turn.failed"
+  ],
+  "thread_ids": [
+    "01a237d9-c9cc-7bc0-89f4-1f5970fe1a7e"
+  ],
+  "usage": [],
+  "item_types": [],
+  "agent_message_count": 0,
+  "raw_event_sha256": "3515a5b25d23553bea6d746fc48b57832a4ba02d255672b40db99c1c30ed2304",
+  "raw_stderr_sha256": "756a74f49543206f4800825409df405e4c693afdc05a7f813e9ed5eba68cf3db",
+  "service_errors": [
+    "The connection was interrupted after the request was accepted. Quota may already have been used. Check the connection, then retry manually. Request: 18c153d3-fb97-4b42-b577-4fab79db100d",
+    "The connection was interrupted after the request was accepted. Quota may already have been used. Check the connection, then retry manually. Request: 18c153d3-fb97-4b42-b577-4fab79db100d"
+  ],
+  "wall_interval_seconds": 426.42167,
+  "clock_limit": "Wall timestamp interval and process-monotonic elapsed may differ; neither is active labor or billing.",
+  "independent_output_accepted": false,
+  "soft_output_overrun": false
+}

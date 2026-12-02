@@ -19,5 +19,8 @@ stateDiagram-v2
  SOCK_BLUE --> SCARF_BLUE: blue scarf touches stripe
  SCARF_BLUE --> SCARF_BLUE: white page margin blocks
  SCARF_BLUE --> CROSSING: scarf overlaps margin and touches painted blue
- CROSSING --> OCEAN_ALIVE: same whale dives; waves and ship respond
+ CROSSING --> OCEAN_ENTERED: W7 same whale completes dive
+ OCEAN_ENTERED --> OCEAN_ALIVE: W8 waves and ship respond
 ```
+
+W7 chứa hai bước liên tiếp: crossing với tail/nose trên hai bề mặt, rồi dive hoàn tất. W8 entry đã ở trong biển; chỉ environment response/circle diễn ra tại W8. State diagram là semantic register, không một event dive thứ hai hoặc runtime timeline.

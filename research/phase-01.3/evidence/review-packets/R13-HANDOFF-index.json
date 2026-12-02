@@ -1,0 +1,210 @@
+{
+  "task_id": "R13-HANDOFF",
+  "package_commit": "8e171cfe3f6729882494446de6e41c9ac347118b",
+  "packet_characters": 138785,
+  "packet_sha256": "a9cf91d2234a7d395ebf02060990ac3b06973f6179d68347d7815444d486cc3d",
+  "included_files": [
+    {
+      "path": "research/phase-01.2/ai-text-round-02/edited-stories/C01.md",
+      "sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-02/edited-stories/C06.md",
+      "sha256": "eeb9dc055affe955ad19e55bdf6456cbdca4500c2f54bb68594e3361024be62b",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-02/edited-stories/C05.md",
+      "sha256": "8e266145e2019a5fa83e78c3ac3e43b940ec73966b4f055a40ec3d9056b67692",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/adapted-sequence.md",
+      "sha256": "437b6e64e7bb743abac9bab33af977555f4a019e0ddbdc7441762bce594a5816",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/beat-map.json",
+      "sha256": "3e6436d6910d37a60ce6e245bd885fc9769e07e23052e8799b237d370083242b",
+      "packet_encoding": "JSON compact; visible_action is supplied verbatim in adapted-sequence under the referenced beat; coordinator verified equality"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/continuity-and-safety.md",
+      "sha256": "d938645a7688e3497a472748ad8031abea4ea228048fbbd6316241120569101a",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/creative-intent.md",
+      "sha256": "720aa7be5d429d373c89b9232eea91e3377cc0bf0725487c9edd3cb6470bffb8",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/experiment-protocol.md",
+      "sha256": "5623c2ba4e20d61ffcaf57e8784fec554b67a36e9c78e1523ffd1987c3d13ac2",
+      "packet_encoding": "verbatim paragraphs; exact duplicated paragraphs reference first full occurrence by paragraph number"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/handoff-manifest.json",
+      "sha256": "3e5325cad0c38b1e5a6dcfcab2beb967b1acb2d51c17d272ea8820e094f41146",
+      "packet_encoding": "JSON compact, identical values"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/performance-and-storyboard.md",
+      "sha256": "841d5571200276b45feb5b201c79c508cb6df50f6f0a17514f2dae421cb91909",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/production-requirements.md",
+      "sha256": "0ba14e381d30a6b13b8c71168d1dced2fae199818aff7395bd919f29bb0157b9",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/visual-comedy-design.md",
+      "sha256": "494cc20502dce44d96de5496fbc413982d59dbd3ef88028b9278f29aa8d8e3cc",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/adapted-sequence.md",
+      "sha256": "4abc3826bf9d36020349e58acbeaec9b4669bb573764025f3e2cb8fc42e58e24",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/beat-map.json",
+      "sha256": "563322ac0d5b528c3943cfe8209c6c1c2323c13cfb8c482c1b26eed0f09f3f58",
+      "packet_encoding": "JSON compact; visible_action is supplied verbatim in adapted-sequence under the referenced beat; coordinator verified equality"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/continuity-and-safety.md",
+      "sha256": "9987aa65adb191ee78d73a638045f1f159e21715120e3ba66df4e8875cdfcd33",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/creative-intent.md",
+      "sha256": "ef25bba188f242050d168c9a02f5fb3a268b2d72858273f2d0052e8f2bed3c9d",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/emotional-performance-design.md",
+      "sha256": "ac51dbe9173feec87cb65f9cc2cf3ea65f69efd1c743569d5586f42ec1ed6706",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/experiment-protocol.md",
+      "sha256": "82ca3fdc50f7145ff6885dcf11a528cda0a40da8c03ed1e09aea9b00f6097434",
+      "packet_encoding": "verbatim paragraphs; exact duplicated paragraphs reference first full occurrence by paragraph number"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/handoff-manifest.json",
+      "sha256": "5bfe4db1b83cf3c7b60f7c0305c5d4c760c9d031933a24de4ce803ee3ea170b2",
+      "packet_encoding": "JSON compact, identical values; duplicate shared_artifacts use exact reference"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/performance-and-storyboard.md",
+      "sha256": "69952951034261328ed966355ce074218c86c3a9c3c9ccf626af09256fa56a5f",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/production-requirements.md",
+      "sha256": "78fc9346221c9b9b484f7ffc9e62f76ed319cd54cf64d4187ce37fedb2a3bb8a",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/adapted-sequence.md",
+      "sha256": "2c13542d7569bbcb5ed4447b697d8c5ef4c59244206ee0fcc4b5a3f290cdadd3",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/beat-map.json",
+      "sha256": "536d6b39e4a849349592253a6c8815646f72a0ac69960964220c88535e5fe2f4",
+      "packet_encoding": "JSON compact; visible_action is supplied verbatim in adapted-sequence under the referenced beat; coordinator verified equality"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/continuity-and-safety.md",
+      "sha256": "ced3fe04c3d5978a435cd076632f7352672fb5cae872dc2acde830e584a933be",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/creative-intent.md",
+      "sha256": "3d028716ce4522fbfd8a155f36c714e9400aed9cb23223cb11906d062ad0be3d",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/experiment-protocol.md",
+      "sha256": "ed997e638abb0308c157e61861b30433746de7d9286e4ab88e6c5cc5f492fd52",
+      "packet_encoding": "verbatim paragraphs; exact duplicated paragraphs reference first full occurrence by paragraph number"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/handoff-manifest.json",
+      "sha256": "31af199cc2106fe7e229b9b603436849a699601da2b607d9f03a75369e78319e",
+      "packet_encoding": "JSON compact, identical values; duplicate shared_artifacts use exact reference"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/performance-and-storyboard.md",
+      "sha256": "19dc54109953bb1b7045711b364abbf67a8cd198ff6055974fab0f88e6ed0df1",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/production-requirements.md",
+      "sha256": "ee1e5277ea1a741b0b1334a663aad750ff2c3a51e87847366951c20d872478d2",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/world-mechanic-specification.md",
+      "sha256": "5d68948677d0af638cdc9afed14c46e8e770e4fd0d3ac3393ee58cef0be74866",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/world-state-transitions.json",
+      "sha256": "789627f35796142e4753f910339b9caa40fecab9c4dce7e4a66240b5863b5237",
+      "packet_encoding": "JSON compact, identical values"
+    },
+    {
+      "path": "research/phase-01.3/handoff-contract-v0.1.md",
+      "sha256": "d7933e52202cc30a297dde960d49aa2cd2437a48ddaf21ebe63e157c74d0c01f",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/handoff-contract.schema.json",
+      "sha256": "9cca32959ec41b5074f70db94a854cb2a67cd652b2685cb0d78ef8b533317de4",
+      "packet_encoding": "JSON compact, identical values"
+    },
+    {
+      "path": "research/phase-01.3/audiovisual-review-rubric.md",
+      "sha256": "0c14795f9a36e423c2a752e44dd4a14c966404b04b230240e0d7fa7b099854fe",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/production-feedback-contract.md",
+      "sha256": "19c1b93be319902284a67005f3ac5a5c6c5c1414f2e454a8911d934e679735e6",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/papercraft-capability-audit.md",
+      "sha256": "410a00a99493d01a934d5faefef5db0462ff0ad57682a5f9c73af949891e935c",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/fallback/EXP-AV03B-proposal.md",
+      "sha256": "f747b385cd7ac5e6acac90f8bed9ef749e2150d867fca7fcd4b8459c1ba44232",
+      "packet_encoding": "verbatim UTF-8"
+    },
+    {
+      "path": "research/phase-01.3/evidence/profile-check.json",
+      "sha256": "59134dbbdaf11be5459e03994068db90b561608344067d87f9784ca7cb247499",
+      "packet_encoding": "JSON compact, identical values"
+    },
+    {
+      "path": "research/phase-01.3/evidence/audit-checks.json",
+      "sha256": "b634e2c72ad1a8c4b6af75902d7dc26105872f884e03421c0add7477f7b56bf4",
+      "packet_encoding": "JSON compact, identical values"
+    }
+  ],
+  "omitted_redundant_bodies": [
+    "*/README.md",
+    "*/requirements-index.json",
+    "*/source-reference.json",
+    "phase-01.3.2-production-brief.md (separate review required)"
+  ],
+  "scope_limit": "No media or independent source-test rerun; only supplied file contents and source excerpts"
+}

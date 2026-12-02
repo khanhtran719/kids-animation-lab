@@ -1,6 +1,6 @@
 # EXP-AV03 — A Long Way in Blue — finding the way into a sea
 
-Adaptation revision 1.0.0; source C05 tại commit 96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c. Đây là screen-oriented creative text đề xuất; source canon không đổi. Timing là estimate, không frame lock. [Lineage](source-reference.json), [beat/performance/storyboard map](beat-map.json), [classifications](creative-intent.md).
+Adaptation revision 1.0.1; source C05 tại commit 96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c. Đây là screen-oriented creative text đề xuất; source canon không đổi. Timing là estimate, không frame lock. [Lineage](source-reference.json), [beat/performance/storyboard map](beat-map.json), [classifications](creative-intent.md).
 
 ## Reading context
 
@@ -10,7 +10,7 @@ Không context card. Opening W1 dùng trạng thái đã có P02–P06: tiny wha
 
 **W1 · P02/P03/P05/P06 · ~4s**
 
-The tiny whale circles the blue stripe of Etta’s sock. An open picture book lies nearby: a painted blue ocean, cliffs and a distant ship. Etta looks from the whale to the page.
+The tiny whale circles the blue stripe of Etta’s sock. An open picture book lies nearby: a painted blue ocean, cliffs and a distant ship. The whale stops and lifts its head towards the painted sea. Etta follows its gaze from the small stripe to the wide ocean.
 
 **W2 · P07 · ~9s**
 
