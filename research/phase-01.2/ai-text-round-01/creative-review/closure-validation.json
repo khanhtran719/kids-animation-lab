@@ -147,9 +147,37 @@
       "check": "Execution receipt binding CR01-REDTEAM",
       "result": "PASS",
       "details": null
+    },
+    {
+      "check": "Full committed diff whitespace",
+      "result": "ACCEPTED_PRESERVATION_EXCEPTION",
+      "details": {
+        "exit_code": 2,
+        "finding": "research/phase-01.2/ai-text-round-01/creative-review/baseline-stories.md:196: new blank line at EOF.",
+        "reason": "Frozen baseline copy already had a trailing empty line before scoring. Preserve exact bytes and hashes instead of editing the frozen artifact. This is formatting only. The precommit cached check reported this, but commit proceeded; this addendum records the actual outcome rather than claiming it passed.",
+        "all_other_files_whitespace_exit_code": 0,
+        "frozen_baseline_sha256_revalidated": "ec6a66651d34803183e5e051a9584f6b0c2ec0516ab915e2903c8d03f2a7790b"
+      }
+    },
+    {
+      "check": "Red Team output freeze",
+      "result": "PASS",
+      "details": "Output SHA256 matches red-team-output-freeze.json and execution receipt; raw review unchanged."
+    },
+    {
+      "check": "Requested deliverable coverage",
+      "result": "PASS",
+      "details": {
+        "coverage_index_rows": 26,
+        "final_report_questions": 20,
+        "dossier_files": 34,
+        "changed_baseline_files": [
+          "docs/current-phase.md"
+        ]
+      }
     }
   ],
-  "result": "PASS",
+  "result": "PASS_WITH_NOTED_PRESERVATION_EXCEPTION",
   "not_run": [
     "human review",
     "child/audience validation",
@@ -159,5 +187,7 @@
     "Round 02 generation",
     "upstream edits/tests/commits"
   ],
-  "upstream_check": "production-source-closure.json; four inspected hashes preserved across external HEAD change"
+  "upstream_check": "production-source-closure.json; four inspected hashes preserved across external HEAD change",
+  "post_commit_audit_utc": "2026-12-02T09:24:19.703560+00:00",
+  "review_commit": "909acd5"
 }
