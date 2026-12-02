@@ -1,0 +1,53 @@
+{
+  "framework_revision": "v0.2.1",
+  "criterion_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C08",
+    "C11",
+    "C12",
+    "C14",
+    "C15",
+    "C17",
+    "C19",
+    "C20",
+    "C24",
+    "C25",
+    "C28",
+    "C29",
+    "C30"
+  ],
+  "inputs": [
+    {
+      "path": "research/frameworks/evidence-classification-standard.md",
+      "sha256": "3b92415e3cfaf8f6511c02ac24fb540fd501b68b9039d589e5e32f4f19f50023",
+      "scope": "full file"
+    },
+    {
+      "path": "research/frameworks/criterion-overlap-matrix.md",
+      "sha256": "765b671d345f8f64655a6b6657a24cb3de43dbe6a87f2d916eedb08e46a2a48f",
+      "scope": "full file"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/calibration-protocol.md",
+      "sha256": "62c9672764795c94ab78268a6e6a694225a49cadde338c6dbfd74673e9d5cdcd",
+      "scope": "full file"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/calibration-cases.json",
+      "sha256": "6fc085068acd762389d0ae2dcc130ed8da49819f3a9a67284daa825145d5d9e1",
+      "scope": "full file"
+    },
+    {
+      "path": "research/frameworks/criterion-operational-definitions.md",
+      "sha256": "dd5c0beb2f315739b518dfcc23a5eed4f55be76239f8b2e477b72897701163f3",
+      "scope": "19 selected criterion sections"
+    }
+  ],
+  "coordinator_precode_sha256": "49ab66156b454cb1fe1cacc0ef795e5cffca42b4496bc9a3631db2fb6a3131b0",
+  "common_packet_sha256": "eb10634338aa45c5f4ba1c2dd55119b0f9572aa55aaee61998fb6a52b1ef1a0b"
+}

@@ -1,0 +1,140 @@
+{
+  "status": "COORDINATOR_EXPECTATIONS_NOT_GROUND_TRUTH",
+  "created_before_execution": true,
+  "not_sent_to_reviewers": true,
+  "codes": [
+    {
+      "id": "EXT01",
+      "criterion_id": "C01",
+      "evidence_class": "HYPOTHESIS",
+      "applicability": "APPLICABLE",
+      "reason": "Promise inferred, not delivered experience."
+    },
+    {
+      "id": "EXT02",
+      "criterion_id": "C02",
+      "evidence_class": "UNKNOWN",
+      "applicability": "APPLICABLE",
+      "reason": "Synopsis does not establish opening order."
+    },
+    {
+      "id": "EXT03",
+      "criterion_id": "C03",
+      "evidence_class": "VERIFIED",
+      "applicability": "APPLICABLE",
+      "reason": "Only explicit stated wording, not sincerity or performance."
+    },
+    {
+      "id": "EXT04",
+      "criterion_id": "C04",
+      "evidence_class": "VERIFIED",
+      "applicability": "APPLICABLE",
+      "reason": "Text setup/callback only; visual legibility and audience recognition unknown."
+    },
+    {
+      "id": "EXT05",
+      "criterion_id": "C05",
+      "evidence_class": "REJECTED",
+      "applicability": "N/A",
+      "reason": "Sufficient full format specification supports nonapplicability, not a bad story."
+    },
+    {
+      "id": "EXT06",
+      "criterion_id": "C06",
+      "evidence_class": "SUPPORTED",
+      "applicability": "APPLICABLE",
+      "reason": "Limited causal structural support, not pacing or whole episode delivery."
+    },
+    {
+      "id": "EXT07",
+      "criterion_id": "C08",
+      "evidence_class": "UNKNOWN",
+      "applicability": "APPLICABLE",
+      "reason": "A single still cannot establish sequence/readability/timing."
+    },
+    {
+      "id": "EXT08",
+      "criterion_id": "C11",
+      "evidence_class": "SUPPORTED",
+      "applicability": "APPLICABLE",
+      "reason": "Reported emotion only, no acting/voice or child emotional outcome."
+    },
+    {
+      "id": "EXT09",
+      "criterion_id": "C12",
+      "evidence_class": "REJECTED",
+      "applicability": "APPLICABLE",
+      "reason": "Supplied larger tray does not erase the explicit child choice/check."
+    },
+    {
+      "id": "EXT10",
+      "criterion_id": "C14",
+      "evidence_class": "REJECTED",
+      "applicability": "N/A",
+      "reason": "Nonnarrative format given in full; no forced dramatic arc."
+    },
+    {
+      "id": "EXT11",
+      "criterion_id": "C15",
+      "evidence_class": "UNKNOWN",
+      "applicability": "APPLICABLE",
+      "reason": "No ending evidence; cannot reject actual outcome or mark N/A."
+    },
+    {
+      "id": "EXT12",
+      "criterion_id": "C17",
+      "evidence_class": "REJECTED",
+      "applicability": "APPLICABLE",
+      "reason": "Reject proof claim, not possible continuity."
+    },
+    {
+      "id": "EXT13",
+      "criterion_id": "C19",
+      "evidence_class": "REJECTED",
+      "applicability": "APPLICABLE",
+      "reason": "Intent is not universal suitability or safety."
+    },
+    {
+      "id": "EXT14",
+      "criterion_id": "C20",
+      "evidence_class": "HYPOTHESIS",
+      "applicability": "APPLICABLE",
+      "reason": "Plausible demand, not measured load or failure; missing sensory/context evidence."
+    },
+    {
+      "id": "EXT15",
+      "criterion_id": "C24",
+      "evidence_class": "SUPPORTED",
+      "applicability": "APPLICABLE",
+      "reason": "Local described rule/action, not depth of full world canon."
+    },
+    {
+      "id": "EXT16",
+      "criterion_id": "C25",
+      "evidence_class": "UNKNOWN",
+      "applicability": "APPLICABLE",
+      "reason": "Pose alone does not decide emotion/intention; alternatives required."
+    },
+    {
+      "id": "EXT17",
+      "criterion_id": "C28",
+      "evidence_class": "REJECTED",
+      "applicability": "APPLICABLE",
+      "reason": "Similarity of a common device is not a legal conclusion."
+    },
+    {
+      "id": "EXT18",
+      "criterion_id": "C29",
+      "evidence_class": "HYPOTHESIS",
+      "applicability": "APPLICABLE",
+      "reason": "Two proposed cases motivate candidate, not long-run diversity/100 episodes."
+    },
+    {
+      "id": "EXT19",
+      "criterion_id": "C30",
+      "evidence_class": "VERIFIED",
+      "applicability": "APPLICABLE",
+      "reason": "Verify identity in supplied synthetic record only, no saving or performance guarantee."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "checked_date": "2026-12-02",
+  "baseline": "632f5332a338cd8d17e037865568e27db7e9cbb5",
+  "checks": {
+    "historical": {
+      "n": 82,
+      "mismatches": []
+    },
+    "frozen": {
+      "n": 7,
+      "mismatches": []
+    },
+    "previous_package": {
+      "files": 86,
+      "current_unchanged": 85,
+      "intentional_changes": [
+        "docs/current-phase.md"
+      ],
+      "baseline_manifest_reproduced": 86,
+      "baseline_mismatches": []
+    },
+    "calibration-input-binding.json": {
+      "input_count": 5,
+      "mismatches": []
+    },
+    "qa-input-binding.json": {
+      "input_count": 6,
+      "mismatches": []
+    },
+    "review_outputs": {
+      "n": 3,
+      "hash_mismatches": [],
+      "method": "coordinator comparison; not QA attestation"
+    },
+    "corpus": {
+      "dossiers": 12,
+      "synopsis_only": 12,
+      "coverage_rows": 360,
+      "scope": "Counts parsed; no AV recheck",
+      "evidence_class_counts": {
+        "SUPPORTED": 52,
+        "UNKNOWN": 308
+      }
+    }
+  },
+  "parsed_json_count": 9,
+  "new_package_privacy_marker_matches": [],
+  "privacy_limit": "Heuristic scan of new artifacts only, not a secret-free certification or Git history audit.",
+  "local_markdown_links": {
+    "files_checked": 7,
+    "missing_targets": []
+  },
+  "entrypoint": {
+    "path": "docs/current-phase.md",
+    "before_sha256": "c826726d3ea8002ffeb8b75699b3bec6b34501770de559f6c64415b5f110fdaf",
+    "after_sha256": "a0607932a5e69e9348e123735c1bdd5d4615ec42c97b507e70af8742c8c3d5cd"
+  },
+  "upstream_edits": "No commands edited or committed Narrative Lab or Papercraft Studio. Not a fresh upstream state audit.",
+  "verification_owner": "coordinator; package receipt not independently reviewed",
+  "new_markdown_whitespace_issues": []
+}

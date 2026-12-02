@@ -1,0 +1,38 @@
+{
+  "task_id": "P011-F1-QA",
+  "packet_sha256": "6e9f6ddaf197b3d5af48d06c8b1819f48dda5872047f00ab16fc90c4e8924011",
+  "inputs": [
+    {
+      "path": "research/phase-01.1/phase-01.1-acceptance-report.md",
+      "sha256": "81d68b8adac22e055813b2868722a0e505e25f8f048461d205aa56ee4a0b0423",
+      "scope": "full file"
+    },
+    {
+      "path": "research/phase-01.1/phase-01.2-execution-proposal.md",
+      "sha256": "3a9c3dbe94238fd8e1a814dd5edcd19ed0cca625edab1bf38d8c671fddc2f0e2",
+      "scope": "full file"
+    },
+    {
+      "path": "research/phase-01.1/qa-reconciliation.md",
+      "sha256": "951b2e550f19942943baed8f2581431b3b6f29ba753e2223a2e0b6490a0b9579",
+      "scope": "full file"
+    },
+    {
+      "path": "research/phase-01.1/reviews/current-final-qa-independent.md",
+      "sha256": "e0303781724ea3cda26135de911d751dbd0edc69f3eb2a5cb4ded504bdc75e9a",
+      "scope": "full file"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/scope.md",
+      "sha256": "3f3a68b5621f0a067888a32d6e32b0f7dbdcb12f176ce5c4c2612c79dd2f9fc5",
+      "scope": "full file"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/evidence-intake.md",
+      "sha256": "f74272b775752f6a64ea2c435302a74f07648c0eabc3aba80eed01fc99531750",
+      "scope": "full file"
+    }
+  ],
+  "source_baseline": "632f5332a338cd8d17e037865568e27db7e9cbb5",
+  "hashes_calculated_by": "coordinator"
+}

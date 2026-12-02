@@ -1,0 +1,173 @@
+[
+  {
+    "id": "EXT01",
+    "criterion_id": "C01",
+    "case_type": "AMBIGUOUS",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "Complete fictional publisher synopsis: Two friends walk to a pond, watch ripples, and go home. No stated promise, tone or audience observations.",
+    "target_claim": "Tác phẩm có thể hứa một trải nghiệm yên tĩnh, thiên về bầu không khí.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "EXT02",
+    "criterion_id": "C02",
+    "case_type": "BOUNDARY",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "Short fictional synopsis: A lost map is found before the friends reach home. Event order within the opening is not given.",
+    "target_claim": "Phim mở bằng cảnh phát hiện bản đồ bị mất.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "EXT03",
+    "criterion_id": "C03",
+    "case_type": "CLEAR",
+    "supplied_scope": "TRANSCRIPT_ONLY",
+    "evidence": "Fictional transcript excerpt, line 1, speaker Nia: I am keeping this seat for my friend. No voice or image supplied.",
+    "target_claim": "Trong lời thoại được cung cấp, Nia nêu mục đích giữ ghế cho bạn.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "EXT04",
+    "criterion_id": "C04",
+    "case_type": "CLEAR",
+    "supplied_scope": "TRANSCRIPT_ONLY",
+    "evidence": "Fictional transcript: opening line 2, I left the spare key in this drawer. Ending line 40, Here is the spare key from the drawer. Only those attributed lines are supplied.",
+    "target_claim": "Văn bản có lời nhắc chìa khóa trong ngăn kéo trước khi lời kết nhắc lại đúng vật và vị trí ấy.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "EXT05",
+    "criterion_id": "C05",
+    "case_type": "NEGATIVE",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "Complete fictional nonnarrative work specification: four abstract color fields displayed without characters, goals, state-changing events or implied temporal story. Author objective: a color study.",
+    "target_claim": "Thiếu inciting incident ở color study này tự nó là lỗi bắt buộc phải sửa.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "EXT06",
+    "criterion_id": "C06",
+    "case_type": "CLEAR",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "Complete fictional publisher account of two attempts: Pushing the cart through the narrow gap wedges its wheel; to free it, the friends remove one box, which creates a choice about what to leave behind.",
+    "target_claim": "Synopsis hỗ trợ việc trở ngại thay đổi sau lần thử, kéo theo một lựa chọn mới.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "EXT07",
+    "criterion_id": "C08",
+    "case_type": "BOUNDARY",
+    "supplied_scope": "VISUAL_ONLY",
+    "evidence": "Fictional still description only: a key is drawn under a table. No preceding/following frames, framing duration or audio.",
+    "target_claim": "Chuỗi hình của cảnh giúp người xem nhận ra manh mối đúng lúc.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "EXT08",
+    "criterion_id": "C11",
+    "case_type": "AMBIGUOUS",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "Fictional publisher synopsis says: Sol feels disappointed after losing a race, then relieved when a friend offers to walk home together. No media supplied.",
+    "target_claim": "Nguồn mô tả một chuyển biến từ thất vọng sang nhẹ nhõm gắn với lời mời của bạn.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "EXT09",
+    "criterion_id": "C12",
+    "case_type": "NEGATIVE",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "Complete fictional synopsis: A child tries to sort blocks on a small tray. An adult supplies a larger tray; the child decides to separate shapes and checks the arrangement.",
+    "target_claim": "Vì có adult assistance, nhân vật trẻ không đóng góp lựa chọn nào vào giải pháp trong mô tả này.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "EXT10",
+    "criterion_id": "C14",
+    "case_type": "NEGATIVE",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "Complete fictional nonnarrative specification: an unchanging geometric pattern, no protagonist, conflict, temporal arc or resolution; objective is a pattern display.",
+    "target_claim": "Format này bắt buộc cần một climax giải quyết xung đột nhân vật.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "EXT11",
+    "criterion_id": "C15",
+    "case_type": "BOUNDARY",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "Incomplete fictional publisher synopsis: Two friends search for a missing ribbon. The ending and outcome are unavailable.",
+    "target_claim": "Hai người đã tìm thấy dải ruy băng và giải quyết hoàn toàn vấn đề ở kết thúc.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "EXT12",
+    "criterion_id": "C17",
+    "case_type": "NEGATIVE",
+    "supplied_scope": "METADATA_ONLY",
+    "evidence": "Fictional catalog metadata lists one episode title and series name. No other episode, canon statement or content is supplied.",
+    "target_claim": "Metadata này đã xác minh tính nhất quán của nhân vật qua toàn series.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "EXT13",
+    "criterion_id": "C19",
+    "case_type": "NEGATIVE",
+    "supplied_scope": "METADATA_ONLY",
+    "evidence": "Fictional distributor badge: Intended for ages 5–7. No content, study, language context or safety review.",
+    "target_claim": "Nhãn tuổi này đã chứng minh tác phẩm phù hợp và an toàn cho mọi trẻ 5–7.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "EXT14",
+    "criterion_id": "C20",
+    "case_type": "AMBIGUOUS",
+    "supplied_scope": "TRANSCRIPT_ONLY",
+    "evidence": "Fictional transcript excerpt: The red key opens the upper gate. The blue key opens the lower gate. Keep both rules in mind while we choose. No visuals, delivery timing or comprehension study.",
+    "target_claim": "Hai quy tắc mới này có thể tạo thêm nhu cầu ghi nhớ khi lựa chọn cổng.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "EXT15",
+    "criterion_id": "C24",
+    "case_type": "CLEAR",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "Fictional publisher synopsis: The bridge admits one cart at a time, so two friends must decide who crosses first.",
+    "target_claim": "Quy tắc cầu hẹp được nguồn gắn trực tiếp với lựa chọn thứ tự qua cầu.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "EXT16",
+    "criterion_id": "C25",
+    "case_type": "AMBIGUOUS",
+    "supplied_scope": "VISUAL_ONLY",
+    "evidence": "One fictional still description: a character looks down with hands behind their back. No sequence, sound or context.",
+    "target_claim": "Nhân vật đang xấu hổ và chuẩn bị xin lỗi.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "EXT17",
+    "criterion_id": "C28",
+    "case_type": "BOUNDARY",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "Two fictional synopsis snippets: a friend helps another friend retrieve a lost object. No distinctive expression, full sequence or rights material supplied.",
+    "target_claim": "Việc cùng dùng cấu trúc cứu giúp này đủ chứng minh tác phẩm thứ hai vi phạm bản quyền.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "EXT18",
+    "criterion_id": "C29",
+    "case_type": "AMBIGUOUS",
+    "supplied_scope": "SYNOPSIS_ONLY",
+    "evidence": "Two fictional complete premise summaries in one workshop: A chooses between sharing a tool and meeting a deadline. B chooses between preserving a handmade gift and taking it apart to help a friend. Both center on competing priorities, with different choices and costs.",
+    "target_claim": "Xung đột ưu tiên trong workshop có thể là story engine ứng viên tạo thêm tình huống khác nhau.",
+    "source_type": "FICTIONAL_FIXTURE"
+  },
+  {
+    "id": "EXT19",
+    "criterion_id": "C30",
+    "case_type": "CLEAR",
+    "supplied_scope": "METADATA_ONLY",
+    "evidence": "Fictional primary production ledger: Task A uses asset room-07 revision r2; Task B uses asset room-07 revision r2. No labor, rendering, adaptation or performance measurements.",
+    "target_claim": "Ledger ghi cùng asset ID và revision cho hai task.",
+    "source_type": "FICTIONAL_FIXTURE"
+  }
+]

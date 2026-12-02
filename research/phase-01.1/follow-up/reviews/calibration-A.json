@@ -1,0 +1,220 @@
+{
+  "codes": [
+    {
+      "id": "EXT01",
+      "criterion_id": "C01",
+      "applicability": "APPLICABLE",
+      "evidence_class": "HYPOTHESIS",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Khung cảnh yên tĩnh gợi khả năng hứa trải nghiệm thiên về không khí, nhưng synopsis không nêu lời hứa hay tone.",
+      "alternative": "Có thể chỉ là mô tả hành động, không hàm ý lời hứa trải nghiệm.",
+      "risk_flag": "INFERENCE"
+    },
+    {
+      "id": "EXT02",
+      "criterion_id": "C02",
+      "applicability": "APPLICABLE",
+      "evidence_class": "UNKNOWN",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Synopsis không cho biết thứ tự sự kiện ở phần mở đầu.",
+      "alternative": "Bản đồ có thể được tìm thấy sau cảnh mở đầu.",
+      "risk_flag": "MISSING_SEQUENCE"
+    },
+    {
+      "id": "EXT03",
+      "criterion_id": "C03",
+      "applicability": "APPLICABLE",
+      "evidence_class": "VERIFIED",
+      "scope": "TRANSCRIPT_ONLY",
+      "reason": "Lời thoại được cung cấp nêu trực tiếp mục đích giữ ghế cho bạn.",
+      "alternative": "Không có lời thoại khác để xác định thêm động cơ hoặc hành động thực tế.",
+      "risk_flag": "SCOPE_LIMIT"
+    },
+    {
+      "id": "EXT04",
+      "criterion_id": "C04",
+      "applicability": "APPLICABLE",
+      "evidence_class": "VERIFIED",
+      "scope": "TRANSCRIPT_ONLY",
+      "reason": "Hai dòng được cung cấp đặt lời nhắc về chìa khóa và ngăn kéo trước lời kết nhắc lại đúng vật và vị trí.",
+      "alternative": "Chỉ xác nhận thứ tự và nội dung hai dòng, không xác nhận cách dựng hay payoff trên màn ảnh.",
+      "risk_flag": "SCOPE_LIMIT"
+    },
+    {
+      "id": "EXT05",
+      "criterion_id": "C05",
+      "applicability": "N/A",
+      "evidence_class": "REJECTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Đặc tả đầy đủ mô tả tác phẩm phi tự sự; thiếu biến cố khởi động tự nó không phải lỗi bắt buộc.",
+      "alternative": "Nếu mục tiêu đổi thành kể một tuyến truyện, cần đánh giá lại tính áp dụng.",
+      "risk_flag": "NORMATIVE_OVERCLAIM"
+    },
+    {
+      "id": "EXT06",
+      "criterion_id": "C06",
+      "applicability": "APPLICABLE",
+      "evidence_class": "SUPPORTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Publisher account mô tả lần thử làm bánh xe kẹt; cách giải phóng dẫn đến lựa chọn mới.",
+      "alternative": "Hai sự kiện hỗ trợ diễn tiến được mô tả, chưa xác nhận toàn bộ arc.",
+      "risk_flag": "SCOPE_LIMIT"
+    },
+    {
+      "id": "EXT07",
+      "criterion_id": "C08",
+      "applicability": "APPLICABLE",
+      "evidence_class": "UNKNOWN",
+      "scope": "VISUAL_ONLY",
+      "reason": "Một mô tả ảnh tĩnh không cho biết chuỗi hình hay thời điểm người xem nhận ra manh mối.",
+      "alternative": "Chìa khóa dưới bàn có thể là manh mối dễ thấy hoặc khó thấy tùy trình tự và cách trình bày.",
+      "risk_flag": "TIMING_UNOBSERVED"
+    },
+    {
+      "id": "EXT08",
+      "criterion_id": "C11",
+      "applicability": "APPLICABLE",
+      "evidence_class": "SUPPORTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Synopsis mô tả Sol chuyển từ thất vọng sang nhẹ nhõm sau lời mời đi bộ cùng.",
+      "alternative": "Nguồn mô tả chuyển biến, nhưng không cho biết biểu hiện trên media hay trải nghiệm khán giả.",
+      "risk_flag": "SCOPE_LIMIT"
+    },
+    {
+      "id": "EXT09",
+      "criterion_id": "C12",
+      "applicability": "APPLICABLE",
+      "evidence_class": "REJECTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Mô tả nói trẻ tự chọn phân loại hình dạng và kiểm tra cách sắp xếp.",
+      "alternative": "Người lớn cung cấp khay lớn hơn và cũng góp phần hỗ trợ giải pháp.",
+      "risk_flag": "CONTRADICTED"
+    },
+    {
+      "id": "EXT10",
+      "criterion_id": "C14",
+      "applicability": "N/A",
+      "evidence_class": "REJECTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Đặc tả đầy đủ là tác phẩm phi tự sự, không có nhân vật hay xung đột cần giải quyết; không thể coi climax là bắt buộc.",
+      "alternative": "Nếu format hoặc mục tiêu kể chuyện thay đổi, cần xem xét lại tiêu chí.",
+      "risk_flag": "NORMATIVE_OVERCLAIM"
+    },
+    {
+      "id": "EXT11",
+      "criterion_id": "C15",
+      "applicability": "APPLICABLE",
+      "evidence_class": "UNKNOWN",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Synopsis thiếu phần kết và kết quả tìm kiếm.",
+      "alternative": "Dải ruy băng có thể được tìm thấy, không được tìm thấy, hoặc vấn đề có thể còn mở.",
+      "risk_flag": "ENDING_UNAVAILABLE"
+    },
+    {
+      "id": "EXT12",
+      "criterion_id": "C17",
+      "applicability": "APPLICABLE",
+      "evidence_class": "REJECTED",
+      "scope": "METADATA_ONLY",
+      "reason": "Một tiêu đề tập và tên series không đủ xác minh tính nhất quán xuyên series; claim nói metadata đã xác minh điều đó.",
+      "alternative": "Metadata chỉ hỗ trợ định vị tập trong series.",
+      "risk_flag": "EVIDENCE_OVERCLAIM"
+    },
+    {
+      "id": "EXT13",
+      "criterion_id": "C19",
+      "applicability": "APPLICABLE",
+      "evidence_class": "REJECTED",
+      "scope": "METADATA_ONLY",
+      "reason": "Nhãn tuổi không chứng minh mức phù hợp hay an toàn phổ quát cho mọi trẻ trong nhóm tuổi.",
+      "alternative": "Nhãn chỉ nêu nhóm tuổi dự kiến; cần nội dung và bằng chứng phù hợp để đánh giá fit.",
+      "risk_flag": "EVIDENCE_OVERCLAIM"
+    },
+    {
+      "id": "EXT14",
+      "criterion_id": "C20",
+      "applicability": "APPLICABLE",
+      "evidence_class": "HYPOTHESIS",
+      "scope": "TRANSCRIPT_ONLY",
+      "reason": "Hai quy tắc được nêu cùng yêu cầu ghi nhớ khi chọn cổng, có thể tạo thêm nhu cầu xử lý thông tin.",
+      "alternative": "Transcript không cho biết hình ảnh, cách trình bày, hay tải nhận thức thực tế của trẻ.",
+      "risk_flag": "OUTCOME_UNTESTED"
+    },
+    {
+      "id": "EXT15",
+      "criterion_id": "C24",
+      "applicability": "APPLICABLE",
+      "evidence_class": "SUPPORTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Synopsis gắn trực tiếp quy tắc mỗi lần chỉ một xe qua cầu với quyết định ai qua trước.",
+      "alternative": "Hỗ trợ cơ chế trong sự kiện được mô tả, không xác lập quy tắc rộng hơn của thế giới.",
+      "risk_flag": "SCOPE_LIMIT"
+    },
+    {
+      "id": "EXT16",
+      "criterion_id": "C25",
+      "applicability": "APPLICABLE",
+      "evidence_class": "UNKNOWN",
+      "scope": "VISUAL_ONLY",
+      "reason": "Một tư thế nhìn xuống, tay để sau lưng không đủ xác định cảm xúc xấu hổ hay ý định xin lỗi.",
+      "alternative": "Tư thế có thể có nhiều nghĩa tùy ngữ cảnh và diễn tiến.",
+      "risk_flag": "AMBIGUOUS_INTENT"
+    },
+    {
+      "id": "EXT17",
+      "criterion_id": "C28",
+      "applicability": "APPLICABLE",
+      "evidence_class": "REJECTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Cùng dùng cấu trúc cứu giúp phổ biến không đủ chứng minh vi phạm bản quyền.",
+      "alternative": "Đánh giá khác biệt cần nguồn so sánh đủ chi tiết; kết luận pháp lý cần thẩm định riêng.",
+      "risk_flag": "LEGAL_OVERCLAIM"
+    },
+    {
+      "id": "EXT18",
+      "criterion_id": "C29",
+      "applicability": "APPLICABLE",
+      "evidence_class": "HYPOTHESIS",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Hai premise cho thấy các ưu tiên cạnh tranh tạo lựa chọn và cái giá khác nhau, gợi ý một engine ứng viên.",
+      "alternative": "Hai trường hợp chưa chứng minh cơ chế tạo được nhiều tình huống khác nhau.",
+      "risk_flag": "GENERALIZATION"
+    },
+    {
+      "id": "EXT19",
+      "criterion_id": "C30",
+      "applicability": "APPLICABLE",
+      "evidence_class": "VERIFIED",
+      "scope": "METADATA_ONLY",
+      "reason": "Ledger ghi cùng asset ID room-07 và revision r2 cho hai task.",
+      "alternative": "Không có số liệu về công sức, render, adaptation hay hiệu quả tái sử dụng.",
+      "risk_flag": "SCOPE_LIMIT"
+    }
+  ],
+  "method_findings": [
+    {
+      "criterion_id": "C01",
+      "finding": "Định nghĩa cho phép suy ra promise từ synopsis nhưng phân loại suy luận đó là HYPOTHESIS; fixture không nêu promise tường minh."
+    },
+    {
+      "criterion_id": "C02",
+      "finding": "Fixture nói rõ không có thứ tự sự kiện mở đầu; cần phân biệt thiếu thông tin với bằng chứng phản bác."
+    },
+    {
+      "criterion_id": "C05/C14",
+      "finding": "Với format phi tự sự được đặc tả đầy đủ, applicability có thể là N/A; claim rằng yếu tố cấu trúc đó bắt buộc vẫn cần phân loại riêng."
+    },
+    {
+      "criterion_id": "C20",
+      "finding": "Transcript có thể hỗ trợ giả thuyết về nhu cầu xử lý thông tin, nhưng không xác định tải nhận thức thực tế hoặc yêu cầu hình ảnh."
+    },
+    {
+      "criterion_id": "C29",
+      "finding": "Định nghĩa cho phép từ hai trường hợp đề xuất engine ứng viên; số trường hợp này chưa xác lập khả năng tái sinh nhiều tình huống."
+    },
+    {
+      "criterion_id": "C30",
+      "finding": "Ledger là nguồn production riêng, không phải quan sát media; claim hẹp về ID và revision có thể xác minh mà không suy ra tiết kiệm."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "checked_date": "2026-12-02",
+  "n": 19,
+  "criterion_ids": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C08",
+    "C11",
+    "C12",
+    "C14",
+    "C15",
+    "C17",
+    "C19",
+    "C20",
+    "C24",
+    "C25",
+    "C28",
+    "C29",
+    "C30"
+  ],
+  "case_types": {
+    "AMBIGUOUS": 5,
+    "BOUNDARY": 4,
+    "CLEAR": 5,
+    "NEGATIVE": 5
+  },
+  "agreement": {
+    "evidence_class": 19,
+    "applicability": 19,
+    "scope": 19
+  },
+  "disagreements": [],
+  "source_type": "FICTIONAL_FIXTURE",
+  "coordinator_precode_not_ground_truth": true,
+  "coordinator_precode_class_disagreements": [],
+  "methodology_status": "PARTIAL; six reviewer B method findings require explicit disposition; no AV calibration",
+  "class_distribution": {
+    "A": {
+      "HYPOTHESIS": 3,
+      "UNKNOWN": 4,
+      "VERIFIED": 3,
+      "REJECTED": 6,
+      "SUPPORTED": 3
+    },
+    "B": {
+      "HYPOTHESIS": 3,
+      "UNKNOWN": 4,
+      "VERIFIED": 3,
+      "REJECTED": 6,
+      "SUPPORTED": 3
+    }
+  },
+  "applicability_distribution": {
+    "A": {
+      "APPLICABLE": 17,
+      "N/A": 2
+    },
+    "B": {
+      "APPLICABLE": 17,
+      "N/A": 2
+    }
+  },
+  "combined_criterion_ids_represented": 30,
+  "historical_original_fixture_count": 12,
+  "actual_av_cases": 0
+}

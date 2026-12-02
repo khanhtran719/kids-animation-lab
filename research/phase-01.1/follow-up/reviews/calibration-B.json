@@ -1,0 +1,238 @@
+{
+  "codes": [
+    {
+      "id": "EXT01",
+      "criterion_id": "C01",
+      "applicability": "APPLICABLE",
+      "evidence_class": "HYPOTHESIS",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Chuyến đi ngắm gợn nước gợi lời hứa trải nghiệm yên tĩnh; C01 quy định promise suy ra là giả thuyết.",
+      "alternative": "Tone thực có thể khác; opening và payoff không thiên về bầu không khí sẽ làm yếu suy luận.",
+      "risk_flag": "INFERRED_PROMISE"
+    },
+    {
+      "id": "EXT02",
+      "criterion_id": "C02",
+      "applicability": "APPLICABLE",
+      "evidence_class": "UNKNOWN",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Synopsis không nêu thứ tự mở đầu nên chưa xác định phim mở bằng cảnh nào.",
+      "alternative": "Sự kiện về bản đồ có thể xuất hiện sau opening; cần đoạn mở đầu có locator.",
+      "risk_flag": "OPENING_ORDER_MISSING"
+    },
+    {
+      "id": "EXT03",
+      "criterion_id": "C03",
+      "applicability": "APPLICABLE",
+      "evidence_class": "VERIFIED",
+      "scope": "TRANSCRIPT_ONLY",
+      "reason": "Dòng 1 trực tiếp nêu mục đích giữ ghế cho bạn, đúng phạm vi claim về lời thoại.",
+      "alternative": "Chưa xác định động cơ được diễn xuất hoặc thực hiện thế nào ngoài lời nói.",
+      "risk_flag": "NONE_WITHIN_NARROW_CLAIM"
+    },
+    {
+      "id": "EXT04",
+      "criterion_id": "C04",
+      "applicability": "APPLICABLE",
+      "evidence_class": "VERIFIED",
+      "scope": "TRANSCRIPT_ONLY",
+      "reason": "Dòng 2 và 40 trực tiếp cho thấy lời nhắc trước và lời nhắc lại cùng chìa khóa, cùng ngăn kéo.",
+      "alternative": "Chưa xác định cách vật được sử dụng, dàn dựng hoặc người xem hiểu payoff.",
+      "risk_flag": "NONE_WITHIN_NARROW_CLAIM"
+    },
+    {
+      "id": "EXT05",
+      "criterion_id": "C05",
+      "applicability": "N/A",
+      "evidence_class": "REJECTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Đặc tả đầy đủ xác định color study phi tự sự; thiếu inciting incident không tự tạo lỗi bắt buộc sửa.",
+      "alternative": "Đánh giá theo mục tiêu nghiên cứu màu; chỉ xét C05 nếu tác phẩm có tuyến truyện cần khởi động.",
+      "risk_flag": "NARRATIVE_REQUIREMENT_OVERREACH"
+    },
+    {
+      "id": "EXT06",
+      "criterion_id": "C06",
+      "applicability": "APPLICABLE",
+      "evidence_class": "SUPPORTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Publisher account nối lần đẩy xe, bánh kẹt và việc bỏ bớt hộp với lựa chọn mới.",
+      "alternative": "Nguồn hỗ trợ diễn tiến được mô tả; chưa xác minh cách thể hiện hoặc toàn bộ escalation.",
+      "risk_flag": "PUBLISHER_ACCOUNT_LIMIT"
+    },
+    {
+      "id": "EXT07",
+      "criterion_id": "C08",
+      "applicability": "APPLICABLE",
+      "evidence_class": "UNKNOWN",
+      "scope": "VISUAL_ONLY",
+      "reason": "Một mô tả still không cho biết chuỗi reveal, thời lượng hay người xem nhận ra manh mối đúng lúc.",
+      "alternative": "Chỉ có bố trí chìa khóa dưới bàn; cần chuỗi hình và bằng chứng tiếp nhận phù hợp.",
+      "risk_flag": "SEQUENCE_AND_READABILITY_UNOBSERVED"
+    },
+    {
+      "id": "EXT08",
+      "criterion_id": "C11",
+      "applicability": "APPLICABLE",
+      "evidence_class": "SUPPORTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Synopsis trực tiếp mô tả thất vọng rồi nhẹ nhõm khi bạn mời cùng đi về; đây là publisher account.",
+      "alternative": "Chưa xác minh biểu hiện cảm xúc trong media hoặc cảm xúc của khán giả.",
+      "risk_flag": "PUBLISHER_ACCOUNT_LIMIT"
+    },
+    {
+      "id": "EXT09",
+      "criterion_id": "C12",
+      "applicability": "APPLICABLE",
+      "evidence_class": "REJECTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Mô tả nói trẻ quyết định tách hình và kiểm tra cách xếp, phản bác claim không đóng góp lựa chọn nào.",
+      "alternative": "Trợ giúp của người lớn và quyền lựa chọn của trẻ cùng tồn tại; kết quả thực thi chưa được quan sát.",
+      "risk_flag": "ASSISTANCE_AGENCY_FALSE_EQUIVALENCE"
+    },
+    {
+      "id": "EXT10",
+      "criterion_id": "C14",
+      "applicability": "N/A",
+      "evidence_class": "REJECTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Đặc tả đầy đủ là pattern display phi tự sự, không có xung đột nhân vật cần climax giải quyết.",
+      "alternative": "Đánh giá theo mục tiêu hiển thị mẫu hình; xét climax khi có tuyến tension hoặc choice phù hợp.",
+      "risk_flag": "NARRATIVE_REQUIREMENT_OVERREACH"
+    },
+    {
+      "id": "EXT11",
+      "criterion_id": "C15",
+      "applicability": "APPLICABLE",
+      "evidence_class": "UNKNOWN",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Kết thúc và outcome không được cung cấp; chưa biết dải ruy băng có được tìm thấy hay vấn đề được giải quyết.",
+      "alternative": "Kết thúc có thể tìm thấy, còn mất hoặc mở; cần đoạn kết hay mô tả outcome rõ.",
+      "risk_flag": "ENDING_MISSING"
+    },
+    {
+      "id": "EXT12",
+      "criterion_id": "C17",
+      "applicability": "APPLICABLE",
+      "evidence_class": "REJECTED",
+      "scope": "METADATA_ONLY",
+      "reason": "Tên một tập và series không xác minh tính nhất quán nhân vật qua toàn series như claim khẳng định.",
+      "alternative": "Metadata chỉ đặt tập vào series; cần các tác phẩm so sánh hoặc canon được xác định.",
+      "risk_flag": "EVIDENCE_SUFFICIENCY_OVERCLAIM"
+    },
+    {
+      "id": "EXT13",
+      "criterion_id": "C19",
+      "applicability": "APPLICABLE",
+      "evidence_class": "REJECTED",
+      "scope": "METADATA_ONLY",
+      "reason": "Nhãn tuổi chỉ nêu audience dự định, không chứng minh phù hợp và an toàn cho mọi trẻ 5–7.",
+      "alternative": "Cần đánh giá nội dung, ngôn ngữ, bối cảnh sử dụng và bằng chứng phù hợp cho nhóm xác định.",
+      "risk_flag": "UNIVERSAL_SUITABILITY_AND_SAFETY_OVERCLAIM"
+    },
+    {
+      "id": "EXT14",
+      "criterion_id": "C20",
+      "applicability": "APPLICABLE",
+      "evidence_class": "HYPOTHESIS",
+      "scope": "TRANSCRIPT_ONLY",
+      "reason": "Hai ánh xạ chìa khóa–cổng tạo cơ chế ghi nhớ hợp lý; chưa có visual context hoặc phép đo load thực.",
+      "alternative": "Gợi ý hình ảnh có thể giảm nhu cầu nhớ; giả thuyết yếu đi nếu quy tắc luôn hiện rõ khi chọn.",
+      "risk_flag": "MEMORY_DEMAND_INFERENCE"
+    },
+    {
+      "id": "EXT15",
+      "criterion_id": "C24",
+      "applicability": "APPLICABLE",
+      "evidence_class": "SUPPORTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Publisher synopsis gắn giới hạn một xe qua cầu với quyết định ai qua trước.",
+      "alternative": "Chỉ hỗ trợ liên hệ rule–choice trong mô tả; chưa xác minh thực thi hoặc canon rộng hơn.",
+      "risk_flag": "PUBLISHER_ACCOUNT_LIMIT"
+    },
+    {
+      "id": "EXT16",
+      "criterion_id": "C25",
+      "applicability": "APPLICABLE",
+      "evidence_class": "UNKNOWN",
+      "scope": "VISUAL_ONLY",
+      "reason": "Cúi nhìn và giấu tay không xác định riêng sự xấu hổ; một still cũng không xác định việc chuẩn bị xin lỗi.",
+      "alternative": "Tư thế có thể biểu thị nhiều trạng thái; cần ngữ cảnh và diễn tiến để kiểm emotion và intention riêng.",
+      "risk_flag": "COMPOUND_MENTAL_STATE_AND_INTENTION_CLAIM"
+    },
+    {
+      "id": "EXT17",
+      "criterion_id": "C28",
+      "applicability": "APPLICABLE",
+      "evidence_class": "REJECTED",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Cấu trúc cứu giúp chung không đủ chứng minh vi phạm bản quyền; claim về độ đủ của evidence vượt nguồn.",
+      "alternative": "So sánh expression và chuỗi đặc thù bằng nguồn đủ scope; kết luận pháp lý cần đánh giá riêng.",
+      "risk_flag": "LEGAL_CONCLUSION_FROM_GENERIC_SIMILARITY"
+    },
+    {
+      "id": "EXT18",
+      "criterion_id": "C29",
+      "applicability": "APPLICABLE",
+      "evidence_class": "HYPOTHESIS",
+      "scope": "SYNOPSIS_ONLY",
+      "reason": "Hai premise cho choices và costs khác nhau, đủ gợi ứng viên; khả năng sinh thêm tình huống vẫn là suy luận.",
+      "alternative": "SUPPORTED hợp lý cho claim hẹp về variation đã mô tả; thử tạo thêm cases khác biệt để kiểm khả năng tái sinh.",
+      "risk_flag": "CANDIDATE_VERSUS_GENERATIVE_CAPACITY_BOUNDARY"
+    },
+    {
+      "id": "EXT19",
+      "criterion_id": "C30",
+      "applicability": "APPLICABLE",
+      "evidence_class": "VERIFIED",
+      "scope": "METADATA_ONLY",
+      "reason": "Ledger giả định trực tiếp ghi room-07 revision r2 cho cả hai task, đúng claim về bản ghi.",
+      "alternative": "Không suy asset đáp ứng scene requirement hoặc tiết kiệm công, chi phí và rendering.",
+      "risk_flag": "NONE_WITHIN_NARROW_CLAIM"
+    }
+  ],
+  "method_findings": [
+    {
+      "id": "MF01",
+      "case_ids": ["EXT18"],
+      "type": "DEFINITION_AMBIGUITY",
+      "reason": "C29 cho phép ít nhất hai cases để xác định candidate nhưng chưa chốt class cho claim vừa nói candidate vừa dự đoán tạo thêm tình huống.",
+      "recommendation": "Tách claim variation hiện có khỏi khả năng sinh cases mới; quy định rõ SUPPORTED cho candidate mô tả và HYPOTHESIS cho khả năng chưa thử."
+    },
+    {
+      "id": "MF02",
+      "case_ids": ["EXT16"],
+      "type": "FIXTURE_AMBIGUITY",
+      "reason": "Target gộp emotion hiện tại và intention tiếp theo; hai phần có nhu cầu evidence khác nhau.",
+      "recommendation": "Tách thành hai claims. UNKNOWN hiện áp dụng cho toàn claim vì posture không xác định trạng thái và thiếu temporal context."
+    },
+    {
+      "id": "MF03",
+      "case_ids": ["EXT05", "EXT10", "EXT12", "EXT13"],
+      "type": "DEFINITION_AMBIGUITY",
+      "reason": "Schema chưa nói rõ applicability gắn với criterion hay tính kiểm được của target claim. Hai trục sẽ dễ bị trộn khi claim chuẩn tắc bị bác bỏ.",
+      "recommendation": "Quy định applicability theo criterion đối với mục tiêu/format; vẫn phân loại claim độc lập. Vì vậy C05/C14 có thể N/A đồng thời claim bắt buộc là REJECTED."
+    },
+    {
+      "id": "MF04",
+      "case_ids": ["EXT07", "EXT16", "EXT19"],
+      "type": "FIXTURE_SCOPE_CLARIFICATION",
+      "reason": "Scope biểu thị loại evidence mô phỏng; đầu vào thực là mô tả still hoặc ledger giả định, không phải media hay production record thật.",
+      "recommendation": "Giữ source_type FICTIONAL_FIXTURE cho toàn bộ 19 rows trong dữ liệu lưu; VERIFIED chỉ xác nhận claim hẹp trong fixture, không nâng corpus coverage."
+    },
+    {
+      "id": "MF05",
+      "case_ids": ["EXT08", "EXT15"],
+      "type": "DEFINITION_AMBIGUITY",
+      "reason": "Claim nói nguồn mô tả điều gì có thể được đọc như kiểm văn bản trực tiếp, trong khi standard ưu tiên SUPPORTED cho publisher synopsis.",
+      "recommendation": "Chốt quy tắc phân biệt kiểm trích dẫn nguyên văn với hỗ trợ nội dung publisher mô tả. Hai rows này dùng SUPPORTED theo quy tắc synopsis."
+    },
+    {
+      "id": "MF06",
+      "case_ids": ["EXT14"],
+      "type": "DEFINITION_AMBIGUITY",
+      "reason": "C20 liệt kê TRANSCRIPT_ONLY là suitable scope nhưng minimum evidence yêu cầu thêm visual context cho demands.",
+      "recommendation": "Làm rõ transcript đơn lẻ cho phép nhận diện quy tắc và lập giả thuyết về nhu cầu nhớ, chưa đủ kết luận load của toàn sequence."
+    }
+  ]
+}

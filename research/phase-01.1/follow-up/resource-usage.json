@@ -1,0 +1,39 @@
+{
+  "checked_date": "2026-12-02",
+  "actual_scope": "follow-up cycle 1 only; excludes earlier seven executions and coordinator usage",
+  "completed_executions": 3,
+  "attempts_including_failed_startup": 5,
+  "measured_reviewer_usage": {
+    "input_tokens": 95757,
+    "cached_input_tokens": 27008,
+    "output_tokens": 10040,
+    "reasoning_output_tokens": 2630,
+    "noncached_input_tokens": 68749
+  },
+  "prepared_unique_packet_chars": 119993,
+  "attempt_packet_chars_including_two_failed_starts": 200470,
+  "caps": {
+    "completed_executions": 3,
+    "attempts_after_disclosed_revision": 5,
+    "packet_chars_per_run": 60000,
+    "total_packet_chars": 180000,
+    "timeout_seconds_per_run": 900,
+    "requested_output_tokens_per_run": 5000
+  },
+  "cap_assessment": {
+    "completed_and_attempt_count": "PASS",
+    "per_packet_size_and_run_timeout": "PASS",
+    "completed_reviewer_output_request": "PASS on recorded output_tokens",
+    "aggregate_packet_chars": "119993 unique packets within 180000; 200470 if every failed launch counts, above stated total by 20470. Failed starts have no thread/usage; transmitted amount unknown. No unqualified aggregate-cap-compliance claim."
+  },
+  "actual_billing": null,
+  "coordinator_token_usage": null,
+  "active_labor_hours": null,
+  "web_operations_this_followup": 0,
+  "new_av_observations": 0,
+  "limitations": [
+    "No token usage receipt for the two failed starts; do not infer zero usage/cost.",
+    "CLI wall time is not active labor.",
+    "Requested model names are not runtime-attested identities."
+  ]
+}

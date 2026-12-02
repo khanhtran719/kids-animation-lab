@@ -1,0 +1,97 @@
+{
+  "checked_date": "2026-12-02",
+  "scope": "follow-up cycle 1 and revised current-phase entrypoint only",
+  "baseline": "632f5332a338cd8d17e037865568e27db7e9cbb5",
+  "exclusions": [
+    "evidence-manifest.json itself",
+    "raw temporary reviewer packets/logs",
+    "user media not yet received"
+  ],
+  "files": [
+    {
+      "path": "docs/current-phase.md",
+      "bytes": 2364,
+      "sha256": "a0607932a5e69e9348e123735c1bdd5d4615ec42c97b507e70af8742c8c3d5cd"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/calibration-cases.json",
+      "bytes": 8603,
+      "sha256": "6fc085068acd762389d0ae2dcc130ed8da49819f3a9a67284daa825145d5d9e1"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/calibration-input-binding.json",
+      "bytes": 1477,
+      "sha256": "316b12458f70b7808acd5eaf0b093dee35e773df09e7ef9045cd63faa7a3046a"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/calibration-metrics.json",
+      "bytes": 1279,
+      "sha256": "c37d87c5bbdb63ba022dae737f721a469c11bccfe51f033a785f522048392782"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/calibration-protocol.md",
+      "bytes": 2088,
+      "sha256": "62c9672764795c94ab78268a6e6a694225a49cadde338c6dbfd74673e9d5cdcd"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/calibration-results.md",
+      "bytes": 5065,
+      "sha256": "10c29758fe84d8ef5abe6e784b4b310710375034f384bd27925b9fced7088812"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/coordinator-precode.json",
+      "bytes": 4283,
+      "sha256": "49ab66156b454cb1fe1cacc0ef795e5cffca42b4496bc9a3631db2fb6a3131b0"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/evidence-intake.md",
+      "bytes": 5952,
+      "sha256": "f74272b775752f6a64ea2c435302a74f07648c0eabc3aba80eed01fc99531750"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/package-validation.json",
+      "bytes": 1766,
+      "sha256": "3fcc014b11e02f9ed983d3d4f166fdea000f1e4a3d400cda7766f3a049c331bf"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/qa-input-binding.json",
+      "bytes": 1381,
+      "sha256": "9e00aa3c591f2dffa3e4ed76098b9a5054af09995910500bcbf5b2ca8207c24e"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/resource-usage.json",
+      "bytes": 1563,
+      "sha256": "ef01f2e0ef85b9eec3f263aed551c7ba9b23be0ecd4bf13030b66752ae87af1a"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/reviews/calibration-A.json",
+      "bytes": 10108,
+      "sha256": "43d4b4ffb86e9157bbbbebad7016498ca4bab29e5c4865ae314590a73d0867e5"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/reviews/calibration-B.json",
+      "bytes": 12343,
+      "sha256": "7a687818a2cf017dc7e5df49fb587d8399afedf95cbf10eac40dad5637484888"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/reviews/current-final-recheck.md",
+      "bytes": 8517,
+      "sha256": "6ccbd43fb806723f1c512eddd1872a9eb35905b8781de4166f8bf80310acf10a"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/reviews/execution-receipts.json",
+      "bytes": 5470,
+      "sha256": "10b90f285a597a70cd9253f47811465f6a6444bf67772411f7616670a0d82e07"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/scope.md",
+      "bytes": 4392,
+      "sha256": "3f3a68b5621f0a067888a32d6e32b0f7dbdcb12f176ce5c4c2612c79dd2f9fc5"
+    },
+    {
+      "path": "research/phase-01.1/follow-up/validation-summary.md",
+      "bytes": 6744,
+      "sha256": "a636117e8e5e627df3e8226cf05443029cca5b2aab9be2f4e8f875ea9a66e6de"
+    }
+  ]
+}

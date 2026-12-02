@@ -1,0 +1,120 @@
+{
+  "completed": [
+    {
+      "task_id": "P011-F1-CAL-A",
+      "checked_date": "2026-12-02",
+      "role_instructions": "research_assistant",
+      "model_requested": "gpt-6-luna",
+      "effort_requested": "high",
+      "model_runtime_attested": null,
+      "thread_id": "01a23528-c076-73d0-ab2c-d62f01dd0fbe",
+      "turn_completed": true,
+      "exit_code": 0,
+      "wall_seconds": 87.64,
+      "packet_chars": 40184,
+      "input_sha256": "0f1bc3d6e004ac710e45a7dd300c85bc53599315e6efc74a2a2844ee980361d7",
+      "role_instructions_sha256": "0713e6b28c3e81ee51059a2b7c7128d243efa17b18c606e082a7e0aa3d3c6123",
+      "raw_events_sha256": "0fee62c01cc800aff06f9e5500c067615a13f9a03da87157b01de90bcaeac16d",
+      "raw_stderr_sha256": "e0cedde2902ac95e8c2e032ea275f6a2ad42a12265c51ca978cc669c9d36104c",
+      "output_sha256": "43d4b4ffb86e9157bbbbebad7016498ca4bab29e5c4865ae314590a73d0867e5",
+      "output_artifact": "reviews/calibration-A.json",
+      "usage": {
+        "input_tokens": 31546,
+        "cached_input_tokens": 19840,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4545,
+        "reasoning_output_tokens": 2015
+      },
+      "completed_item_types": [
+        "agent_message"
+      ],
+      "independence": "Fresh ephemeral CLI context; no peer outputs or coordinator precode; separate role instructions. QA did not receive calibration outputs. No human reviewer or runtime model attestation.",
+      "raw_storage": "Uncommitted temporary local files; sanitized receipt only."
+    },
+    {
+      "task_id": "P011-F1-CAL-B",
+      "checked_date": "2026-12-02",
+      "role_instructions": "qa_engineer",
+      "model_requested": "gpt-6.1-sol",
+      "effort_requested": "medium",
+      "model_runtime_attested": null,
+      "thread_id": "01a23529-e49e-7cd0-b154-24aa6cf82ff3",
+      "turn_completed": true,
+      "exit_code": 0,
+      "wall_seconds": 69.21,
+      "packet_chars": 40293,
+      "input_sha256": "0a3ada51e48c34afef2ff0f185fc3fbcd7a7e1b52ef2f528eec19089e4a1072a",
+      "role_instructions_sha256": "30306aa448d44b69d408b48bd98d661582537ad997b04ce20fc582ba16c16625",
+      "raw_events_sha256": "3c702f972c3301cfca5ca09b896b32417c557ddeb58e503b6017d73cbc561d6c",
+      "raw_stderr_sha256": "6b9e0f98eaa4d498c89c8cbb8c2a45a412592c18befd46cc46ed079b914023d4",
+      "output_sha256": "7a687818a2cf017dc7e5df49fb587d8399afedf95cbf10eac40dad5637484888",
+      "output_artifact": "reviews/calibration-B.json",
+      "usage": {
+        "input_tokens": 32261,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3235,
+        "reasoning_output_tokens": 164
+      },
+      "completed_item_types": [
+        "agent_message"
+      ],
+      "independence": "Fresh ephemeral CLI context; no peer outputs or coordinator precode; separate role instructions. QA did not receive calibration outputs. No human reviewer or runtime model attestation.",
+      "raw_storage": "Uncommitted temporary local files; sanitized receipt only."
+    },
+    {
+      "task_id": "P011-F1-QA",
+      "checked_date": "2026-12-02",
+      "role_instructions": "qa_engineer",
+      "model_requested": "gpt-6.1-sol",
+      "effort_requested": "medium",
+      "model_runtime_attested": null,
+      "thread_id": "01a2352b-7b01-7822-a965-5448b467b1f2",
+      "turn_completed": true,
+      "exit_code": 0,
+      "wall_seconds": 67.83,
+      "packet_chars": 39516,
+      "input_sha256": "6e9f6ddaf197b3d5af48d06c8b1819f48dda5872047f00ab16fc90c4e8924011",
+      "role_instructions_sha256": "30306aa448d44b69d408b48bd98d661582537ad997b04ce20fc582ba16c16625",
+      "raw_events_sha256": "017cb24c0cf317347cdd6a8d592aadd12bab1ec1d3df4261d9d5dc4d1e971cae",
+      "raw_stderr_sha256": "c436d9471fb7344cc3aee1ca469c51b27864f4e035cce11ec80928057193c47e",
+      "output_sha256": "6ccbd43fb806723f1c512eddd1872a9eb35905b8781de4166f8bf80310acf10a",
+      "output_artifact": "reviews/current-final-recheck.md",
+      "usage": {
+        "input_tokens": 31950,
+        "cached_input_tokens": 7168,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2260,
+        "reasoning_output_tokens": 451
+      },
+      "completed_item_types": [
+        "agent_message",
+        "agent_message"
+      ],
+      "independence": "Fresh ephemeral CLI context; no peer outputs or coordinator precode; separate role instructions. QA did not receive calibration outputs. No human reviewer or runtime model attestation.",
+      "raw_storage": "Uncommitted temporary local files; sanitized receipt only."
+    }
+  ],
+  "failed_startups": [
+    {
+      "task_id": "P011-F1-CAL-A",
+      "stage": "initial sandbox launch before retry",
+      "exit_code": 1,
+      "events_bytes": 0,
+      "stderr_sha256": "cd43abed3b54159ae736a3489ed8d3fc0ef37f6b54426d48623caa301c2bbef6",
+      "error_summary": "Operation not permitted while initializing in-process app-server; no thread/turn/usage events. Retried with environment escalation.",
+      "usage": null,
+      "completed_review": false
+    },
+    {
+      "task_id": "P011-F1-CAL-B",
+      "stage": "initial sandbox launch before retry",
+      "exit_code": 1,
+      "events_bytes": 0,
+      "stderr_sha256": "1db2c49103a6cd37fedc991a7ded24b643fc4f1cc490cf32c1604988bf5bc7a1",
+      "error_summary": "Operation not permitted while initializing in-process app-server; no thread/turn/usage events. Retried with environment escalation.",
+      "usage": null,
+      "completed_review": false
+    }
+  ]
+}
