@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-02",
+  "owner": "coordinator; self-editor, not blind or independent",
+  "single_pass": true,
+  "source_assessment_freeze_sha256": "57bc3ae181f4851a879e06acb203efeca59edba892a8bf21a914c85c3687262b",
+  "changes": [
+    {
+      "story_id": "C02",
+      "paragraph_id": "P09",
+      "before": "They heaved the parcel onto Gil's handcart. He lifted the handles.\n\nDING.\n\nBess froze.\n\n‘Perhaps Rufus won't hear,’ said Gil.\n\nDING-DING.",
+      "after": "They heaved the parcel onto Gil's handcart. He lifted the handles. Inside the tin, the bell tipped and its little lever caught against the side.\n\nDING.\n\nBess froze.\n\n‘Perhaps Rufus won't hear,’ said Gil.\n\nDING-DING.",
+      "type": "line/action-clarity edit; not structural rewrite",
+      "source_finding": "CRAFT N24-F1; LANGUAGE N24-F1",
+      "reason": "Cụ thể hóa tác nhân làm chuông kêu ở bước ngoặt, giữ surprise sau hành động nâng xe.",
+      "expected_improvement": "HYPOTHESIS: Cụ thể hóa tác nhân làm chuông kêu ở bước ngoặt, giữ surprise sau hành động nâng xe.",
+      "potential_tradeoff": "Một câu giải thích cơ học thêm có thể báo trước DING và làm nhịp chậm hơn; không chứng minh bell physics bằng prose."
+    },
+    {
+      "story_id": "C02",
+      "paragraph_id": "P11",
+      "before": "Her nose poked out between the cushions.\n\n‘Put the quilt over me. Loosely. I need to breathe.’\n\n‘You could carry the bell in your pocket.’\n\n‘And spoil all this wrapping?’",
+      "after": "Her face poked out between the cushions.\n\n‘Just my back,’ said Bess. ‘Leave my face out.’\n\n‘You could carry the bell in your pocket.’\n\n‘And spoil all this wrapping?’",
+      "type": "line/action-clarity edit; not structural rewrite",
+      "source_finding": "CRAFT N24-F2; LANGUAGE N24-F2",
+      "reason": "Chuyển safeguard từ chỉ nhắc thở sang phạm vi phủ cụ thể, giữ quyết định vô lý của Bess và đối đáp với Gil.",
+      "expected_improvement": "HYPOTHESIS: Chuyển safeguard từ chỉ nhắc thở sang phạm vi phủ cụ thể, giữ quyết định vô lý của Bess và đối đáp với Gil.",
+      "potential_tradeoff": "Mặt lộ có thể làm surprise nhận ra Bess yếu hơn; cần sightline khi dựng. Đây không phải safety clearance."
+    },
+    {
+      "story_id": "C05",
+      "paragraph_id": "P07",
+      "before": "But the book was across the room. Etta fetched a red ribbon and laid one end against the stripe. ‘You could swim along this.’ The whale nudged the ribbon. Its nose made a tiny bumping sound. It tried again, sideways. Bump.",
+      "after": "‘I’ll make you a river,’ said Etta. She fetched a red ribbon and laid one end against the stripe. ‘You could swim along this.’ The whale nudged the ribbon. Its nose made a tiny bumping sound. It tried again, sideways. Bump.",
+      "type": "line/action-clarity edit; not structural rewrite",
+      "source_finding": "LANGUAGE N59-F1",
+      "reason": "Thể hiện việc xây đường là lựa chọn chơi của Etta, không giả khoảng cách là trở ngại không thể giải bằng di chuyển sách.",
+      "expected_improvement": "HYPOTHESIS: Thể hiện việc xây đường là lựa chọn chơi của Etta, không giả khoảng cách là trở ngại không thể giải bằng di chuyển sách.",
+      "potential_tradeoff": "Giảm cảm giác obstacle bắt buộc và tăng một lời nói về ý định; vẫn giữ red/blue trial và white margin."
+    },
+    {
+      "story_id": "C06",
+      "paragraph_id": "P01",
+      "before": "On the snowy afternoon, Em made two dragons. Hers had a long tail. The one for Kit had a crooked horn and a mouth wide enough to swallow a mountain.",
+      "after": "One snowy afternoon, Em made two dragons. Hers had a long tail. The one for Kit had a crooked horn and a mouth wide enough to swallow a mountain.",
+      "type": "line/action-clarity edit; not structural rewrite",
+      "source_finding": "LANGUAGE N42-F1",
+      "reason": "Mở một thời điểm mới tự nhiên hơn khi chưa có buổi chiều được xác định trước.",
+      "expected_improvement": "HYPOTHESIS: Mở một thời điểm mới tự nhiên hơn khi chưa có buổi chiều được xác định trước.",
+      "potential_tradeoff": "Mất chút giọng hồi tưởng về một buổi chiều cụ thể; không đổi sự kiện."
+    }
+  ],
+  "unchanged": [
+    "C01",
+    "C03",
+    "C04"
+  ],
+  "retained_tradeoffs": [
+    "C01 rotational geometry/sightlines",
+    "C03 support under leaf curl over stream",
+    "C04 umbrella reveal and unspecified cup state"
+  ],
+  "post_review_changes": []
+}

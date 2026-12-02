@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-02",
+  "frozen_utc": "2026-12-02T15:06:21.524527+00:00",
+  "task_id": "R02-LANGUAGE",
+  "raw_path": "reviews/raw/R02-LANGUAGE.json",
+  "raw_sha256": "3e32d53a14730becf07f6234256095a77cb4dbb289a41b110bebfb37f8462404",
+  "last_message_sha256": "0b07b4d226ed5301bd0158cd277d7c9a1c58fa144a5dbbde48834ea58e9aac7f",
+  "message_part_count": 2,
+  "assembly": "Exact concatenation in event order with no separator; preserves all agent-message text; reasoning/tool logs excluded.",
+  "receipt_path": "evidence/execution-receipts/R02-LANGUAGE-attempt-1.json",
+  "receipt_sha256": "37c713a1712c44e673bb8c807bac5a4408d34bbba049617a49a25bfe6023ca5b",
+  "packet_sha256": "03706060b0efd9415779c78c669ae864a4cb4f6614b7355b92e3c3ef2836019e",
+  "item_types": [
+    "reasoning",
+    "agent_message"
+  ],
+  "scope": "Fresh execution; no tool items in observed events; model requested, not attested unless present in receipt."
+}

@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-02",
+  "method": "Fixed balanced edition-side permutation set before comparative execution; no randomisation claim. Coordinator knows mapping.",
+  "pairs": [
+    {
+      "pair_id": "T38",
+      "story_id": "C05",
+      "edited_side": "Y",
+      "first_side": "X"
+    },
+    {
+      "pair_id": "T62",
+      "story_id": "C02",
+      "edited_side": "X",
+      "first_side": "Y"
+    },
+    {
+      "pair_id": "T17",
+      "story_id": "C04",
+      "edited_side": "Y",
+      "first_side": "X"
+    },
+    {
+      "pair_id": "T94",
+      "story_id": "C06",
+      "edited_side": "Y",
+      "first_side": "X"
+    },
+    {
+      "pair_id": "T51",
+      "story_id": "C01",
+      "edited_side": "X",
+      "first_side": "Y"
+    },
+    {
+      "pair_id": "T26",
+      "story_id": "C03",
+      "edited_side": "X",
+      "first_side": "Y"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "frozen_utc": "2026-12-02T15:09:43.481623+00:00",
+  "packet_path": "evidence/review-packets/R02-COMPARE.txt",
+  "packet_sha256": "f6c84c36628933d3210592e561b7e263fd0d5163f52144daa49c1640daf9fb85",
+  "characters": 42402,
+  "mapping_sha256": "1efe2e124e66a7d6d36e32bab954bef58c3a9fe3119809762ed6a1a39750f53d",
+  "candidate_manifest_sha256": "b5a742f9aed385c7643b49d1ca012a9f085d6e2ed0db0d4720e724e25425f872",
+  "not_given": [
+    "edition mapping",
+    "prior reviews/scores",
+    "editorial rationale"
+  ]
+}

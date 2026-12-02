@@ -1,0 +1,22 @@
+{
+  "frozen_utc": "2026-12-02T15:09:43.102311+00:00",
+  "stage": "BEFORE_EXTERNAL_EDITORIAL_PASS",
+  "files": [
+    {
+      "path": "reviews/raw/R02-CRAFT.json",
+      "sha256": "edc480f0cf068c692704406dfb8c2adc912d21d119dc2681126661f13a648353"
+    },
+    {
+      "path": "reviews/raw/R02-LANGUAGE.json",
+      "sha256": "3e32d53a14730becf07f6234256095a77cb4dbb289a41b110bebfb37f8462404"
+    },
+    {
+      "path": "reviews/creative-scorecard.csv",
+      "sha256": "f2f8385f57b370c149b08f39a8ef46023df6407f384ce62c048ccc8920858ec0"
+    },
+    {
+      "path": "reviews/score-summary.json",
+      "sha256": "1999fd0a8cb5113a707a8c16986c7777305ad00d37c8fdab6411d0d9518c99cf"
+    }
+  ]
+}

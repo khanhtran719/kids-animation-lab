@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-02",
+  "scope": "Two independent AI text reviews; descriptive mean, no measured audience outcome",
+  "formula": "S=sum(weight*score/5); A=100-weight_NA; K=A-weight_UNKNOWN; normalized=100*S/K; coverage=K/A",
+  "stories": [
+    {
+      "story_id": "C01",
+      "craft": 85.55555555555557,
+      "language": 87.33333333333334,
+      "mean": 86.44444444444446,
+      "classification": "GOOD",
+      "dissent_dimensions": [
+        "L"
+      ],
+      "dissent_normalized_threshold": false
+    },
+    {
+      "story_id": "C02",
+      "craft": 95.55555555555556,
+      "language": 95.55555555555556,
+      "mean": 95.55555555555556,
+      "classification": "EXCELLENT",
+      "dissent_dimensions": [],
+      "dissent_normalized_threshold": false
+    },
+    {
+      "story_id": "C03",
+      "craft": 82.66666666666667,
+      "language": 82.66666666666667,
+      "mean": 82.66666666666667,
+      "classification": "GOOD",
+      "dissent_dimensions": [],
+      "dissent_normalized_threshold": false
+    },
+    {
+      "story_id": "C04",
+      "craft": 82.66666666666667,
+      "language": 76.00000000000001,
+      "mean": 79.33333333333334,
+      "classification": "ACCEPTABLE",
+      "dissent_dimensions": [
+        "A",
+        "V",
+        "M"
+      ],
+      "dissent_normalized_threshold": false
+    },
+    {
+      "story_id": "C05",
+      "craft": 92.66666666666667,
+      "language": 86.66666666666667,
+      "mean": 89.66666666666667,
+      "classification": "GOOD",
+      "dissent_dimensions": [
+        "E",
+        "A"
+      ],
+      "dissent_normalized_threshold": false
+    },
+    {
+      "story_id": "C06",
+      "craft": 95.11111111111111,
+      "language": 91.77777777777777,
+      "mean": 93.44444444444444,
+      "classification": "EXCELLENT",
+      "dissent_dimensions": [
+        "E"
+      ],
+      "dissent_normalized_threshold": false
+    }
+  ],
+  "eligible_stories": 6,
+  "median_mean": 88.05555555555557,
+  "good_or_better": 5,
+  "targets": "PASS within frozen text editorial rubric only; all six have memorable moments, no flagged major/critical; no outcome validation"
+}

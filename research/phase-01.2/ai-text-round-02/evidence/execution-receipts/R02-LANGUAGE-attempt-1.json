@@ -1,0 +1,43 @@
+{
+  "task_id": "R02-LANGUAGE",
+  "attempt": 1,
+  "start_utc": "2026-12-02T14:52:45.526448+00:00",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "attested_model": null,
+  "packet_path": "evidence/review-packets/R02-LANGUAGE.txt",
+  "packet_sha256": "03706060b0efd9415779c78c669ae864a4cb4f6614b7355b92e3c3ef2836019e",
+  "packet_characters": 26580,
+  "timeout_seconds": 900,
+  "execution": "fresh ephemeral CLI, packet stdin, inner read-only sandbox, empty task directory; no tools instructed",
+  "exit_code": 0,
+  "end_utc": "2026-12-02T15:04:19.032377+00:00",
+  "elapsed_seconds": 693.504,
+  "completion_event": true,
+  "event_types": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "thread_ids": [
+    "01a2373e-64c0-73e0-b458-22db981d20fb"
+  ],
+  "usage": [
+    {
+      "input_tokens": 37784,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 12073,
+      "reasoning_output_tokens": 0
+    }
+  ],
+  "item_types": [
+    "reasoning",
+    "agent_message"
+  ],
+  "output_sha256": "0b07b4d226ed5301bd0158cd277d7c9a1c58fa144a5dbbde48834ea58e9aac7f",
+  "output_matches_final_agent_message": true,
+  "raw_event_sha256": "253f9acadd262cf7c8e9c5805372cb7739d32c90d68e62c54f6c84e65f4fc5ce",
+  "raw_stderr_sha256": "0d3f0b07071a95edf8b65831cafd27fc25ad6bc05c9eb6cb88f01e6752304eaf"
+}

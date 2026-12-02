@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-02",
+  "observed_utc": "2026-12-02T14:56:44.980918+00:00",
+  "head": "c82922d2422b0af91d1c1a58ff801089ddf59bd9",
+  "files": [
+    {
+      "relative_path": "films/validation-retail/pilot/assets.js",
+      "sha256": "77c2d98194cceb8e087dddd26e30bf473f48952dc7a8c70afbeec7cbc8de19bc",
+      "matches_previous_inspection": true
+    },
+    {
+      "relative_path": "films/validation-retail/pilot/scene.js",
+      "sha256": "2ceeeee5064e5f0a0f0fd6d502576c6c0135d869ac11b07d6ebbf7d905c5c028",
+      "matches_previous_inspection": true
+    },
+    {
+      "relative_path": "films/validation-retail/pilot/motion.mjs",
+      "sha256": "471ce93ccc5cdc871cc58e7aff49f8c33a0c97bda57b14b4ed4a738ea32286ae",
+      "matches_previous_inspection": true
+    },
+    {
+      "relative_path": "films/validation-retail/pilot/sound.mjs",
+      "sha256": "e52ce9fdaa42001950b174624bd2cddc8e3122f003fe9324484e21381e771c0b",
+      "matches_previous_inspection": true
+    }
+  ],
+  "scope": "Read-only targeted source inspection. No test/render/install/edit/commit in upstream. Other source not reviewed. Previous implementation evidence transfers only to these exact file bytes; no scene outcome proven."
+}

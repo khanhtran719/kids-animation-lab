@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-02",
+  "checked_utc": "2026-12-02T15:15:51.264769+00:00",
+  "kind": "Coordinator static artifact verification, not independent QA, software tests or audience validation",
+  "checks": [
+    {
+      "check": "historical_preservation",
+      "status": "PASS",
+      "detail": "268 historical files unchanged from 6b50cb0"
+    },
+    {
+      "check": "preflight_freeze",
+      "status": "PASS",
+      "detail": "9 artifacts"
+    },
+    {
+      "check": "C01_draft_binding",
+      "status": "PASS",
+      "detail": "Exact full paragraphs + hashes"
+    },
+    {
+      "check": "C01_edited_binding",
+      "status": "PASS",
+      "detail": "Exact candidate text"
+    },
+    {
+      "check": "C01_change_record",
+      "status": "PASS",
+      "detail": "Every actual paragraph change listed, no additional edits"
+    },
+    {
+      "check": "C01_first-drafts-reading-packet.md",
+      "status": "PASS",
+      "detail": "Complete exact story in clean packet"
+    },
+    {
+      "check": "C01_edited-stories-reading-packet.md",
+      "status": "PASS",
+      "detail": "Complete exact story in clean packet"
+    },
+    {
+      "check": "C02_draft_binding",
+      "status": "PASS",
+      "detail": "Exact full paragraphs + hashes"
+    },
+    {
+      "check": "C02_edited_binding",
+      "status": "PASS",
+      "detail": "Exact candidate text"
+    },
+    {
+      "check": "C02_change_record",
+      "status": "PASS",
+      "detail": "Every actual paragraph change listed, no additional edits"
+    },
+    {
+      "check": "C02_first-drafts-reading-packet.md",
+      "status": "PASS",
+      "detail": "Complete exact story in clean packet"
+    },
+    {
+      "check": "C02_edited-stories-reading-packet.md",
+      "status": "PASS",
+      "detail": "Complete exact story in clean packet"
+    },
+    {
+      "check": "C03_draft_binding",
+      "status": "PASS",
+      "detail": "Exact full paragraphs + hashes"
+    },
+    {
+      "check": "C03_edited_binding",
+      "status": "PASS",
+      "detail": "Exact candidate text"
+    },
+    {
+      "check": "C03_change_record",
+      "status": "PASS",
+      "detail": "Every actual paragraph change listed, no additional edits"
+    },
+    {
+      "check": "C03_first-drafts-reading-packet.md",
+      "status": "PASS",
+      "detail": "Complete exact story in clean packet"
+    },
+    {
+      "check": "C03_edited-stories-reading-packet.md",
+      "status": "PASS",
+      "detail": "Complete exact story in clean packet"
+    },
+    {
+      "check": "C04_draft_binding",
+      "status": "PASS",
+      "detail": "Exact full paragraphs + hashes"
+    },
+    {
+      "check": "C04_edited_binding",
+      "status": "PASS",
+      "detail": "Exact candidate text"
+    },
+    {
+      "check": "C04_change_record",
+      "status": "PASS",
+      "detail": "Every actual paragraph change listed, no additional edits"
+    },
+    {
+      "check": "C04_first-drafts-reading-packet.md",
+      "status": "PASS",
+      "detail": "Complete exact story in clean packet"
+    },
+    {
+      "check": "C04_edited-stories-reading-packet.md",
+      "status": "PASS",
+      "detail": "Complete exact story in clean packet"
+    },
+    {
+      "check": "C05_draft_binding",
+      "status": "PASS",
+      "detail": "Exact full paragraphs + hashes"
+    },
+    {
+      "check": "C05_edited_binding",
+      "status": "PASS",
+      "detail": "Exact candidate text"
+    },
+    {
+      "check": "C05_change_record",
+      "status": "PASS",
+      "detail": "Every actual paragraph change listed, no additional edits"
+    },
+    {
+      "check": "C05_first-drafts-reading-packet.md",
+      "status": "PASS",
+      "detail": "Complete exact story in clean packet"
+    },
+    {
+      "check": "C05_edited-stories-reading-packet.md",
+      "status": "PASS",
+      "detail": "Complete exact story in clean packet"
+    },
+    {
+      "check": "C06_draft_binding",
+      "status": "PASS",
+      "detail": "Exact full paragraphs + hashes"
+    },
+    {
+      "check": "C06_edited_binding",
+      "status": "PASS",
+      "detail": "Exact candidate text"
+    },
+    {
+      "check": "C06_change_record",
+      "status": "PASS",
+      "detail": "Every actual paragraph change listed, no additional edits"
+    },
+    {
+      "check": "C06_first-drafts-reading-packet.md",
+      "status": "PASS",
+      "detail": "Complete exact story in clean packet"
+    },
+    {
+      "check": "C06_edited-stories-reading-packet.md",
+      "status": "PASS",
+      "detail": "Complete exact story in clean packet"
+    },
+    {
+      "check": "comparative_side_count",
+      "status": "PASS",
+      "detail": "Six full X/Y pairs"
+    },
+    {
+      "check": "T38-X",
+      "status": "PASS",
+      "detail": "Exact text of assigned edition"
+    },
+    {
+      "check": "T38-Y",
+      "status": "PASS",
+      "detail": "Exact text of assigned edition"
+    },
+    {
+      "check": "T62-X",
+      "status": "PASS",
+      "detail": "Exact text of assigned edition"
+    },
+    {
+      "check": "T62-Y",
+      "status": "PASS",
+      "detail": "Exact text of assigned edition"
+    },
+    {
+      "check": "T17-X",
+      "status": "PASS",
+      "detail": "Exact text of assigned edition"
+    },
+    {
+      "check": "T17-Y",
+      "status": "PASS",
+      "detail": "Exact text of assigned edition"
+    },
+    {
+      "check": "T94-X",
+      "status": "PASS",
+      "detail": "Exact text of assigned edition"
+    },
+    {
+      "check": "T94-Y",
+      "status": "PASS",
+      "detail": "Exact text of assigned edition"
+    },
+    {
+      "check": "T51-X",
+      "status": "PASS",
+      "detail": "Exact text of assigned edition"
+    },
+    {
+      "check": "T51-Y",
+      "status": "PASS",
+      "detail": "Exact text of assigned edition"
+    },
+    {
+      "check": "T26-X",
+      "status": "PASS",
+      "detail": "Exact text of assigned edition"
+    },
+    {
+      "check": "T26-Y",
+      "status": "PASS",
+      "detail": "Exact text of assigned edition"
+    },
+    {
+      "check": "clean_packets",
+      "status": "PASS",
+      "detail": "No review IDs, scores, mappings or rationale"
+    },
+    {
+      "check": "C01_R02-CRAFT_score",
+      "status": "PASS",
+      "detail": "Independent Fraction arithmetic from raw dimensions"
+    },
+    {
+      "check": "C01_R02-LANGUAGE_score",
+      "status": "PASS",
+      "detail": "Independent Fraction arithmetic from raw dimensions"
+    },
+    {
+      "check": "C02_R02-CRAFT_score",
+      "status": "PASS",
+      "detail": "Independent Fraction arithmetic from raw dimensions"
+    },
+    {
+      "check": "C02_R02-LANGUAGE_score",
+      "status": "PASS",
+      "detail": "Independent Fraction arithmetic from raw dimensions"
+    },
+    {
+      "check": "C03_R02-CRAFT_score",
+      "status": "PASS",
+      "detail": "Independent Fraction arithmetic from raw dimensions"
+    },
+    {
+      "check": "C03_R02-LANGUAGE_score",
+      "status": "PASS",
+      "detail": "Independent Fraction arithmetic from raw dimensions"
+    },
+    {
+      "check": "C04_R02-CRAFT_score",
+      "status": "PASS",
+      "detail": "Independent Fraction arithmetic from raw dimensions"
+    },
+    {
+      "check": "C04_R02-LANGUAGE_score",
+      "status": "PASS",
+      "detail": "Independent Fraction arithmetic from raw dimensions"
+    },
+    {
+      "check": "C05_R02-CRAFT_score",
+      "status": "PASS",
+      "detail": "Independent Fraction arithmetic from raw dimensions"
+    },
+    {
+      "check": "C05_R02-LANGUAGE_score",
+      "status": "PASS",
+      "detail": "Independent Fraction arithmetic from raw dimensions"
+    },
+    {
+      "check": "C06_R02-CRAFT_score",
+      "status": "PASS",
+      "detail": "Independent Fraction arithmetic from raw dimensions"
+    },
+    {
+      "check": "C06_R02-LANGUAGE_score",
+      "status": "PASS",
+      "detail": "Independent Fraction arithmetic from raw dimensions"
+    },
+    {
+      "check": "R02-CRAFT_raw_binding",
+      "status": "PASS",
+      "detail": "Exact event-order chunks, final-message receipt, packet and completion; no tools in events"
+    },
+    {
+      "check": "R02-LANGUAGE_raw_binding",
+      "status": "PASS",
+      "detail": "Exact event-order chunks, final-message receipt, packet and completion; no tools in events"
+    },
+    {
+      "check": "local_links",
+      "status": "PASS",
+      "detail": "All local link destinations exist; anchors not separately checked"
+    },
+    {
+      "check": "private_path_scan",
+      "status": "PASS",
+      "detail": "No private absolute paths/credential patterns found in Round02 package; heuristic scan"
+    }
+  ],
+  "not_run": [
+    "human/audience study",
+    "AV playback/render",
+    "Papercraft scene tests",
+    "billing verification",
+    "rights clearance"
+  ],
+  "status": "PASS"
+}

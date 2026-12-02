@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-02",
+  "frozen_utc": "2026-12-02T15:06:21.388400+00:00",
+  "task_id": "R02-CRAFT",
+  "raw_path": "reviews/raw/R02-CRAFT.json",
+  "raw_sha256": "edc480f0cf068c692704406dfb8c2adc912d21d119dc2681126661f13a648353",
+  "last_message_sha256": "3eae16be0c09cae59be6ab438f3cf4ef7a7dae930c784ef8fe8830666f974a7a",
+  "message_part_count": 2,
+  "assembly": "Exact concatenation in event order with no separator; preserves all agent-message text; reasoning/tool logs excluded.",
+  "receipt_path": "evidence/execution-receipts/R02-CRAFT-attempt-1.json",
+  "receipt_sha256": "b54ab2a4c5d57a6dd2586167eea5049ca22047be88202295ad01a0961d383847",
+  "packet_sha256": "1b7c3c162a2577bbbe76e4607290787f40a3b26b1041a160b820c6317ede8e82",
+  "item_types": [
+    "reasoning",
+    "agent_message"
+  ],
+  "scope": "Fresh execution; no tool items in observed events; model requested, not attested unless present in receipt."
+}

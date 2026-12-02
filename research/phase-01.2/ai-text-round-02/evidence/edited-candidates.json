@@ -1,0 +1,458 @@
+{
+  "frozen_utc": "2026-12-02T15:09:43.237824+00:00",
+  "stage": "BEFORE_COMPARATIVE_REVIEW",
+  "stories": [
+    {
+      "story_id": "C01",
+      "title": "The Table Was Hungry",
+      "path": "edited-stories/C01.md",
+      "sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d",
+      "first_draft_sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d",
+      "status": "EXACT_CARRY_FORWARD",
+      "paragraphs": [
+        {
+          "id": "P01",
+          "text": "Clover had everything for a picnic except a table. Then she found something round and low beside the garden path. It had a smooth, brown top. It was just the right size."
+        },
+        {
+          "id": "P02",
+          "text": "She spread her yellow cloth over it. On went two cups, a plate of little sandwiches and a blue jug of daisies. Her basket hung over one arm, with a big bunch of lettuce sticking out."
+        },
+        {
+          "id": "P03",
+          "text": "Under the cloth, a small green head appeared. Two nostrils twitched. Clover was busy straightening a daisy."
+        },
+        {
+          "id": "P04",
+          "text": "She stepped back to admire her picnic. The table shuffled after her. One cup bumped her tummy."
+        },
+        {
+          "id": "P05",
+          "text": "Clover blinked. She moved her stool further along the path. The table followed. She moved the stool back again. The table followed again. The daisies nodded at her."
+        },
+        {
+          "id": "P06",
+          "text": "She walked round the stool. Round came the table. Clover stopped. The table stopped. She narrowed her eyes. Beneath the cloth, two other eyes narrowed back."
+        },
+        {
+          "id": "P07",
+          "text": "Clover tucked the basket behind her back. The table came closer. She turned to look at it. It came round behind her. Now Clover was turning in a little circle, trying to look at a table that kept bumping her bottom."
+        },
+        {
+          "id": "P08",
+          "text": "At last she planted the basket right in the middle of the cloth. A good, heavy basket. That would keep everything in place."
+        },
+        {
+          "id": "P09",
+          "text": "The table stopped. Clover folded her arms and gave it a firm nod."
+        },
+        {
+          "id": "P10",
+          "text": "A green nose poked up beside the basket. The lettuce was just out of reach. The nose stretched upwards. It stretched round the side. The table began to turn."
+        },
+        {
+          "id": "P11",
+          "text": "Slowly, the cups went past Clover. Then the sandwiches. Then the daisies. She reached for a sandwich, but it sailed away. Here came the daisies again. Clover found herself walking round her picnic with one paw stretched out."
+        },
+        {
+          "id": "P12",
+          "text": "Something wrinkly stepped on her foot. Clover looked down. Four little legs stood beneath the cloth. She crouched. A tortoise peered back at her, with a lettuce leaf dangling from his mouth."
+        },
+        {
+          "id": "P13",
+          "text": "Clover looked at the tortoise. She looked at the cups on his back. Her ears slowly folded over her face."
+        },
+        {
+          "id": "P14",
+          "text": "Then she lifted the basket onto the grass. The tortoise turned towards it at once. While he crunched, Clover took down the cups, the sandwiches and the daisies. Last came the yellow cloth."
+        },
+        {
+          "id": "P15",
+          "text": "She spread the cloth on the grass and arranged the picnic again. This time she put a large plate of lettuce at one end. The tortoise settled behind it. Clover tucked a napkin beneath his chin."
+        },
+        {
+          "id": "P16",
+          "text": "Before sitting down, she inspected her stool. She tapped the seat. She peered underneath. Four wooden legs. No nose. She sat."
+        },
+        {
+          "id": "P17",
+          "text": "Across the picnic cloth, her former table was growing a splendid green moustache. Clover held her napkin to her face and shook with giggles. The tortoise crunched another leaf. His moustache grew sideways."
+        }
+      ]
+    },
+    {
+      "story_id": "C02",
+      "title": "Bess's Little Surprise",
+      "path": "edited-stories/C02.md",
+      "sha256": "c6c8f0920ba61d1bee826171583293b7dd86a9e0503f397811f1638f5f2fbe2d",
+      "first_draft_sha256": "afcc1b18efc9c3aa22cad6e7159243d84e9b39114d0aa8f0ff71d0d8d05b0e47",
+      "status": "EDITED",
+      "paragraphs": [
+        {
+          "id": "P01",
+          "text": "Bess put a bicycle bell on Gil's kitchen table. ‘It's for Rufus,’ she said. ‘But you mustn't tell him. It's a surprise.’"
+        },
+        {
+          "id": "P02",
+          "text": "‘Didn't he ask for a bicycle bell?’ said Gil.\n\n‘Exactly. He'll be expecting one. So we need excellent wrapping.’"
+        },
+        {
+          "id": "P03",
+          "text": "Gil offered her a small square of blue paper. Bess held it round the bell. You could still see the round bell and the little lever.\n\n‘That wrapping is telling everybody,’ she said."
+        },
+        {
+          "id": "P04",
+          "text": "She fetched an empty biscuit tin, put the bell inside and wrapped the tin. Then she tucked it into a cushion cover. Gil reached for the ribbon.\n\n‘Wait,’ said Bess. ‘Rufus knows I own cushions.’"
+        },
+        {
+          "id": "P05",
+          "text": "By lunchtime, the present included two cushions, a laundry basket and Bess's thick winter quilt. Bess tied a splendid red bow on top. The parcel was bigger than she was."
+        },
+        {
+          "id": "P06",
+          "text": "‘Now,’ she said, ‘he'll never guess.’\n\nGil looked at the parcel. Then he looked at the door.\n\n‘Neither will the door.’"
+        },
+        {
+          "id": "P07",
+          "text": "They squeezed it through sideways. Bess pushed. Gil pulled. The bow came through last with a soft pop, and Gil sat down in a flowerpot."
+        },
+        {
+          "id": "P08",
+          "text": "Bess brushed soil from his tail.\n\n‘Do you think that damaged the surprise?’\n\n‘Only my radishes,’ said Gil."
+        },
+        {
+          "id": "P09",
+          "text": "They heaved the parcel onto Gil's handcart. He lifted the handles. Inside the tin, the bell tipped and its little lever caught against the side.\n\nDING.\n\nBess froze.\n\n‘Perhaps Rufus won't hear,’ said Gil.\n\nDING-DING."
+        },
+        {
+          "id": "P10",
+          "text": "Bess untied the bow and burrowed through the quilt. She opened the biscuit tin and held the bell's little lever still.\n\nGil waited.\n\n‘Bess?’\n\n‘I have solved it,’ said the parcel."
+        },
+        {
+          "id": "P11",
+          "text": "Her face poked out between the cushions.\n\n‘Just my back,’ said Bess. ‘Leave my face out.’\n\n‘You could carry the bell in your pocket.’\n\n‘And spoil all this wrapping?’"
+        },
+        {
+          "id": "P12",
+          "text": "Gil wheeled the parcel down the lane. It passed the bakery without a ding. It passed the pond without a ding.\n\n‘Mind the puddle,’ said the parcel.\n\nGil steered round it."
+        },
+        {
+          "id": "P13",
+          "text": "Rufus was waiting beside his bicycle.\n\n‘What a huge present!’ he said. ‘Can I open it?’\n\n‘Please,’ said Gil. ‘My arms would like that.’"
+        },
+        {
+          "id": "P14",
+          "text": "Rufus untied the bow. He lifted a corner of the quilt. Something sneezed.\n\nHe lifted another corner.\n\n‘Bess?’"
+        },
+        {
+          "id": "P15",
+          "text": "Bess sat up, holding the bell. A cushion slid off her head.\n\n‘You weren't supposed to guess that part.’"
+        },
+        {
+          "id": "P16",
+          "text": "Rufus laughed so hard that Bess began to laugh too. Gil sat on the empty cart.\n\n‘A bicycle bell!’ said Rufus. ‘And you delivered it yourself!’\n\n‘Very thoroughly,’ said Gil."
+        },
+        {
+          "id": "P17",
+          "text": "Rufus fixed the bell to his handlebars and rang it.\n\nDING-DING!\n\nBess beamed. It sounded much better now that it was allowed."
+        },
+        {
+          "id": "P18",
+          "text": "‘Stay there,’ said Rufus. He went inside and returned with a plate beneath a tea towel.\n\nBess leaned forward.\n\n‘What's under that?’\n\nRufus lifted the towel. Three fat buns gleamed with icing.\n\n‘Oh!’ said Bess.\n\nShe stared at the little tea towel.\n\n‘That was excellent wrapping.’"
+        }
+      ]
+    },
+    {
+      "story_id": "C03",
+      "title": "The Road That Rolled Home",
+      "path": "edited-stories/C03.md",
+      "sha256": "06a36b8c21519e229f6cf81ad1679cfee05a75b56d172b4aee0bfd86a0e331d3",
+      "first_draft_sha256": "06a36b8c21519e229f6cf81ad1679cfee05a75b56d172b4aee0bfd86a0e331d3",
+      "status": "EXACT_CARRY_FORWARD",
+      "paragraphs": [
+        {
+          "id": "P01",
+          "text": "In Curling Dale, the roads were enormous green leaves. Rain unrolled them across streams and between hills. Sunshine curled them back towards their stems. On dry days, Orla played inside the hollow curls."
+        },
+        {
+          "id": "P02",
+          "text": "One rainy morning, a road stretched out from her doorstep, crossed the stream and climbed a hill she had never visited. At the top stood a white rock with a hole through its middle. The wind blew through it. Hooooo. Then: wheeeeee!"
+        },
+        {
+          "id": "P03",
+          "text": "Orla put a bun and a flask of water in her basket. ‘I'm going to hear that up close,’ she told her dad. ‘Back for lunch,’ he said. She pulled on her boots and followed the shining road."
+        },
+        {
+          "id": "P04",
+          "text": "The leaf felt springy underfoot. Water gathered in its grooves, and each step sent little streams racing ahead of her. Halfway across the brook, Orla stamped hard enough to splash her own chin."
+        },
+        {
+          "id": "P05",
+          "text": "At the hilltop, she put her ear beside the hole. HOOOOOO! Her hair flew straight out. Orla laughed so hard that she had to sit down. She ate her bun beside the rock, listening to its whistles and rumbles."
+        },
+        {
+          "id": "P06",
+          "text": "Then a warm patch of sunshine landed on her knee. The rain had stopped. Below her, the far end of the road lifted off the grass. Its tip bent over, making a small green curl."
+        },
+        {
+          "id": "P07",
+          "text": "‘Wait! I'm still here!’ Orla hurried down to it. She poured a little water onto the curling tip. It relaxed and lay flat. But the sunshine soon drank up the wet patch. The tip lifted again."
+        },
+        {
+          "id": "P08",
+          "text": "Orla looked at the water left in her flask, then at the long road home. She could wet perhaps two more footsteps. The rest of the road stretched all the way down the hill and over the stream."
+        },
+        {
+          "id": "P09",
+          "text": "The curl grew taller than her basket. Through its open side, she could see a hollow just like the ones she played in. She had sat inside a curled road hundreds of times. She had never sat inside a curling one."
+        },
+        {
+          "id": "P10",
+          "text": "Orla put her basket into the hollow. The leaf turned. The basket slid to the bottom and stayed there while the green wall moved around it. Slowly, the whole curl rolled a little way towards home."
+        },
+        {
+          "id": "P11",
+          "text": "‘Room for me?’ Orla stepped inside. As the road rolled, she shuffled her boots to stay at the bottom. Swish, step. Swish, step. More leaf wound around the outside. Through the round opening, she watched the white rock grow smaller."
+        },
+        {
+          "id": "P12",
+          "text": "Over the stream she went, tucked inside her green wheel. Water dripped from the leaf onto her nose. She wiped it with her sleeve and kept stepping. Swish, step. Swish, step. At last the curl gave one gentle wobble and stopped beside its stem, right outside her house."
+        },
+        {
+          "id": "P13",
+          "text": "Dad looked out. ‘How was your walk?’ Orla climbed through the round opening with her basket. ‘The hill whistles,’ she said. ‘And I came home inside the road.’"
+        },
+        {
+          "id": "P14",
+          "text": "After lunch, they sat together in the cool green curl. Orla showed Dad how to make the hill's noise. Hooooo. Wheeeeee! A drop of water fell from the ceiling into his ear. Orla laughed. Dad moved over."
+        }
+      ]
+    },
+    {
+      "story_id": "C04",
+      "title": "The Marble Thief",
+      "path": "edited-stories/C04.md",
+      "sha256": "a8c10db7faba1232d144611d30ab013c939b83a2cb1bdc475093f1c438fe859b",
+      "first_draft_sha256": "a8c10db7faba1232d144611d30ab013c939b83a2cb1bdc475093f1c438fe859b",
+      "status": "EXACT_CARRY_FORWARD",
+      "paragraphs": [
+        {
+          "id": "P01",
+          "text": "Ada’s cardboard castle had two towers, a tunnel and a gate just big enough for a marble. She put a blue marble beside it. The first royal visitor was ready."
+        },
+        {
+          "id": "P02",
+          "text": "Grandad came in from the rain and left his wet yellow umbrella behind her table. ‘I’ll make some tea,’ he said. ‘Then may I visit the castle?’"
+        },
+        {
+          "id": "P03",
+          "text": "‘You’ll have to be very small.’ Ada glued a flag onto a tower. Then she reached for the blue marble. It had gone."
+        },
+        {
+          "id": "P04",
+          "text": "She peered through the castle gate. She looked inside both towers and under her chair. No blue marble. ‘Visitors are supposed to use the entrance,’ she told the castle."
+        },
+        {
+          "id": "P05",
+          "text": "Ada took a green marble from her bag and set it beside the castle. She turned to fetch a biscuit. Tick. When she turned back, the green marble had gone too."
+        },
+        {
+          "id": "P06",
+          "text": "‘Grandad! Something is taking my marbles!’ Grandad looked into his cup. ‘Well, it isn’t putting them in my tea.’"
+        },
+        {
+          "id": "P07",
+          "text": "Ada studied the table. There were no holes. She moved the glue pot to check beneath it. Her round pencil began to roll. She caught it with one finger."
+        },
+        {
+          "id": "P08",
+          "text": "The pencil had rolled towards the castle—and the far edge of the table, hidden behind it. Ada bent down. The old tabletop sloped a little that way. She took a striped marble from her bag. This visitor would have someone watching."
+        },
+        {
+          "id": "P09",
+          "text": "She went round to the far side, reached across and put the striped marble where the others had been. It rolled past the glue pot, disappeared behind a tower and dropped over the edge. Tick."
+        },
+        {
+          "id": "P10",
+          "text": "Below the table sat Grandad’s umbrella, open and upside down like a great yellow bowl. The striped marble circled inside it. The blue and green marbles lay together beside a spoke. Ada lifted them out. ‘I’ve found the thief. It has a handle.’"
+        },
+        {
+          "id": "P11",
+          "text": "Grandad came to look. ‘Shall I move it?’ Ada glanced from the umbrella to the castle gate. ‘Wait. I think it can help.’"
+        },
+        {
+          "id": "P12",
+          "text": "She fetched a long strip of cardboard and folded up its sides. One end went beneath the castle gate. The other pointed down into the umbrella. She moved her bag of marbles into a cup so they would stay put."
+        },
+        {
+          "id": "P13",
+          "text": "‘Now you can visit,’ she told Grandad. He chose the green marble and sent it through the tunnel. It emerged at the gate, rattled down the new slide and spun round the yellow bowl."
+        },
+        {
+          "id": "P14",
+          "text": "‘A castle with a lake!’ said Grandad. Ada sent the blue marble after it. ‘A lake where you can’t get wet.’"
+        },
+        {
+          "id": "P15",
+          "text": "They tried every marble in the bag. When the tea was ready, Grandad stood up. ‘Where’s my biscuit?’ Ada checked the umbrella. ‘Not this time,’ she said. It was in his other hand."
+        }
+      ]
+    },
+    {
+      "story_id": "C05",
+      "title": "A Long Way in Blue",
+      "path": "edited-stories/C05.md",
+      "sha256": "8e266145e2019a5fa83e78c3ac3e43b940ec73966b4f055a40ec3d9056b67692",
+      "first_draft_sha256": "57ae89a7fe9916be817f780dc271e63ea4bd5430c57bc7ed48a9290af033c385",
+      "status": "EDITED",
+      "paragraphs": [
+        {
+          "id": "P01",
+          "text": "Etta was hunting for a matching sock when something splashed inside the sock she already had."
+        },
+        {
+          "id": "P02",
+          "text": "She held it by the toe. A tiny whale was swimming round its blue stripe. Whenever it reached the heel, it disappeared behind the sock and came round again."
+        },
+        {
+          "id": "P03",
+          "text": "Etta spread the sock flat on the floor. The whale stopped. It looked at her with one shiny eye. ‘Excuse me,’ it said. ‘Is there any more sea?’"
+        },
+        {
+          "id": "P04",
+          "text": "‘That’s my sock,’ said Etta. The whale looked down. ‘Oh. That explains the heel.’ It swam another circle. Etta watched its little tail pass the same loose thread twice. There wasn’t much exploring to do in a sock."
+        },
+        {
+          "id": "P05",
+          "text": "She knew where there was a sea. In her biggest picture book, a blue ocean stretched across two whole pages. There were cliffs at one end and a ship far away. She opened the book on the floor. ‘How about that?’"
+        },
+        {
+          "id": "P06",
+          "text": "The whale lifted its head. ‘Oh,’ it whispered. Then it splashed so hard that Etta’s thumb got wet."
+        },
+        {
+          "id": "P07",
+          "text": "‘I’ll make you a river,’ said Etta. She fetched a red ribbon and laid one end against the stripe. ‘You could swim along this.’ The whale nudged the ribbon. Its nose made a tiny bumping sound. It tried again, sideways. Bump."
+        },
+        {
+          "id": "P08",
+          "text": "Etta studied the sock. The whale could pass the heel and the loose thread, but it never crossed the white wool above the stripe. ‘Perhaps you need blue.’ Under the table lay her long blue scarf. Yesterday it had been a dragon’s tail."
+        },
+        {
+          "id": "P09",
+          "text": "She tucked one end against the stripe. The whale’s nose slipped into the scarf. Then its fins. Then—swish!—its whole body followed. It raced down the blue wool, leaving a trail of little dark spots."
+        },
+        {
+          "id": "P10",
+          "text": "Etta hurried ahead and spread the scarf towards the book. At the edge of the page, the whale stopped again. Between its nose and the ocean lay a strip of white paper."
+        },
+        {
+          "id": "P11",
+          "text": "‘Wait.’ Etta slid the scarf over the white edge until its woolly tip touched a painted wave. The whale wriggled forward. For a moment, its tail was wool-blue and its nose was ocean-blue. Then it dived."
+        },
+        {
+          "id": "P12",
+          "text": "The flat painted sea puckered into waves. The distant ship rocked. Far beneath it, a small dark shape turned a wonderful, enormous circle."
+        },
+        {
+          "id": "P13",
+          "text": "Etta reached for her scarf. Then she left it where it was. She fetched a cushion instead and lay beside the open book. After a while, the whale returned to the edge of the page. It blew a tiny fountain, just for her."
+        },
+        {
+          "id": "P14",
+          "text": "A little wave ran down the scarf and tickled Etta’s toes. She tucked her feet closer. She had never been to the seaside in her slippers before."
+        }
+      ]
+    },
+    {
+      "story_id": "C06",
+      "title": "The Dragon in the Freezer",
+      "path": "edited-stories/C06.md",
+      "sha256": "eeb9dc055affe955ad19e55bdf6456cbdca4500c2f54bb68594e3361024be62b",
+      "first_draft_sha256": "524e9498f80501d5c1aa492d7fe11a48171fd42a1597e2a3f400de0908bf8747",
+      "status": "EDITED",
+      "paragraphs": [
+        {
+          "id": "P01",
+          "text": "One snowy afternoon, Em made two dragons. Hers had a long tail. The one for Kit had a crooked horn and a mouth wide enough to swallow a mountain."
+        },
+        {
+          "id": "P02",
+          "text": "But Kit was away. Em played with her dragon until its tail broke off and its head became a snowball. Then she put Kit’s dragon in a box and carried him indoors."
+        },
+        {
+          "id": "P03",
+          "text": "Mum found a place for him in the freezer, beside the peas."
+        },
+        {
+          "id": "P04",
+          "text": "Every day, Em lifted the lid. There was his crooked horn. There was his enormous mouth. She shut the box quickly."
+        },
+        {
+          "id": "P05",
+          "text": "By Saturday, the snow in the garden had gone. Kit came through the gate carrying a pine cone. Em met him before he reached the door. ‘I saved you something.’"
+        },
+        {
+          "id": "P06",
+          "text": "At the kitchen table, she opened the box. Kit bent so low that his nose almost touched the dragon’s. ‘He needs a mountain,’ he said."
+        },
+        {
+          "id": "P07",
+          "text": "Em fetched an upside-down bowl. Kit put his pine cone beside it. ‘This is mine. She’s got spikes all over.’ He walked her up the bowl, but she slipped off. Through the window, he spotted the heap of earth beside Mum’s new flower bed. ‘That mountain!’"
+        },
+        {
+          "id": "P08",
+          "text": "Em put the lid back on. ‘He has to stay cold.’"
+        },
+        {
+          "id": "P09",
+          "text": "‘We could play out there for a bit.’ Kit waited, holding his cone. Em pressed each corner of the lid until it clicked. ‘He’ll melt.’"
+        },
+        {
+          "id": "P10",
+          "text": "Kit looked at the box, then out at the garden. ‘I’m going to try mine.’ He pulled on his boots. Em carried the box back to the freezer."
+        },
+        {
+          "id": "P11",
+          "text": "Outside, Kit made a path up the earth heap. His dragon climbed it backwards. She tumbled down, bounced off his boot and disappeared into a tuft of grass. Kit lay flat to find her."
+        },
+        {
+          "id": "P12",
+          "text": "Em stood with her hand on the freezer door. Then she opened it again."
+        },
+        {
+          "id": "P13",
+          "text": "She fetched an old baking tray and a clean tea towel. She tucked the towel around the snow dragon, leaving his head poking out. At the back door, she stopped to look at his horn. Then she carried him outside."
+        },
+        {
+          "id": "P14",
+          "text": "Kit scrambled up. ‘Where does he want to go?’ Em pointed to the very top."
+        },
+        {
+          "id": "P15",
+          "text": "They leaned the tray against the heap. Em unwrapped the dragon and set him on it. ‘Ready?’ Kit cupped his hands at the bottom. Em let go. The dragon shot down the tray, straight into Kit’s muddy palms."
+        },
+        {
+          "id": "P16",
+          "text": "They gave him another go. Then Kit’s dragon raced him. They dug a cave and made a twig bridge. Water dripped from the snow dragon’s tail. Em moved him into the shade while they finished the bridge."
+        },
+        {
+          "id": "P17",
+          "text": "By the time the shadows reached the flower bed, his crooked horn was gone. His wide mouth had closed. Em held the last small lump on the tea towel. Kit sat beside her without touching it."
+        },
+        {
+          "id": "P18",
+          "text": "‘One more slide,’ Em said."
+        },
+        {
+          "id": "P19",
+          "text": "She tipped the tray a little steeper. The lump slid all the way down, leaving a wet line behind it. This time, when Em reached for him, there was only a thin piece of ice. She laid it at the cave entrance."
+        },
+        {
+          "id": "P20",
+          "text": "Kit put his pine cone at the top of the tray. He kept one finger against her spikes. ‘Your go.’ Em wiped her hands on her trousers and reached up. Kit hurried to the bottom, ready to catch."
+        }
+      ]
+    }
+  ]
+}
