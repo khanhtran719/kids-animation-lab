@@ -19,3 +19,11 @@ Các báo cáo bàn giao cũ và manifest của chúng giữ nguyên như snapsh
 [Nguồn kênh Shaun](../research/phase-01.1/source-intake/shaun-channel-2026-12-02.md) và [phân tích file/notes CASE-005](../research/phase-01.1/source-intake/shaun-local-clip-2026-12-02.md) là addenda ngoài các manifest cũ. Đã nhận clip 136.602993 giây; coordinator trực tiếp inspect 69 khung hình lấy mẫu, scope **VISUAL_ONLY**. Audio giải mã được nhưng chưa nghe trực tiếp. Nhận xét hình/âm thanh và cảm nhận của người dùng được giữ riêng với coverage chưa xác nhận; không là child-response evidence.
 
 Baseline corpus/matrix không remap: 12 dossiers SYNOPSIS_ONLY là snapshot; CASE-005 nay có visual/observer addendum riêng, **0 deep/full AV cases**. Có support cho humor công cụ–mục tiêu bất tương xứng và risk flags liên quan thiết bị/lửa; chưa xác nhận audience suitability, timing, English performance hoặc production feasibility. Phase 01.1 vẫn PARTIAL, chưa independent review phần media mới. Manifest follow-up tái lập tại `e94bac3`; entrypoint này được cập nhật sau snapshot ấy, không sửa checksum lịch sử.
+
+## Chuyển tư liệu tham khảo thành hướng sáng tạo riêng — 02/12/2026
+
+Người dùng xác nhận tiếp tục nghiên cứu và yêu cầu tư liệu chỉ dùng tham khảo, không clone. [Notes làm rõ](../research/phase-01.1/source-intake/shaun-observer-clarification-2026-12-02.md) ghi phim ít thoại, lời ngắn của nhân vật chủ, tiếng động vật và còi theo báo cáo người dùng; chưa có nghe trực tiếp của coordinator. Đã ghi nhận người dùng xem clip, không cần hỏi lại để tiếp tục synthesis.
+
+[Bản tổng hợp chuyển giao](../research/synthesis/reference-to-original-creative-transfer.md) đối chiếu năm case theo đúng scope, nối năm giả thuyết vào knowledge/patterns cũ và minh họa bằng ba micro-examples hư cấu tự viết. Các hướng là thương lượng không gian, hiểu nhu cầu của bạn và lựa chọn dưới ràng buộc vật liệu; không phải series selection, pilot scripts hoặc experiments đã chạy. Phần mới chỉ coordinator self-review; Phase 01.1 vẫn PARTIAL, Phase 01.2 chưa bắt đầu.
+
+Intake clip v1 và evidence record giữ nguyên tại snapshot `ec83e4f`; hash của current-phase bên trong record ấy ràng buộc phiên bản cũ. Hai addenda mới và entrypoint hiện tại nằm ngoài các manifest lịch sử; không sửa lại checksum để làm lịch sử khớp bản mới.
