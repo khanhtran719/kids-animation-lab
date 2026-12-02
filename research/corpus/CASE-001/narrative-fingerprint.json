@@ -1,0 +1,134 @@
+{
+  "schema_version": "0.1-scoped",
+  "case_id": "CASE-001",
+  "framework_version": "v0.2.1",
+  "source_id": "P011-S01",
+  "checked_date": "2026-12-02",
+  "observation_scope": "SYNOPSIS_ONLY",
+  "field_semantics": "SUPPORTED values are publisher-described or bounded synopsis interpretation; null UNKNOWN is never a match feature",
+  "fields": {
+    "genre": {
+      "value": "social",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-001-O1"
+      ]
+    },
+    "audience_hypothesis": {
+      "value": "5–7 comparative research; not episode age rating",
+      "evidence_class": "HYPOTHESIS",
+      "observation_refs": []
+    },
+    "story_promise": {
+      "value": "connection",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-001-O1"
+      ]
+    },
+    "protagonist_goal": {
+      "value": "play together",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-001-O1"
+      ]
+    },
+    "motivation": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "conflict_type": {
+      "value": "separation",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-001-O1"
+      ]
+    },
+    "inciting_event": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "main_obstacle": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "escalation_mechanism": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "character_choice": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "resolution_mechanism": {
+      "value": "later reunion",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-001-O1"
+      ]
+    },
+    "ending_type": {
+      "value": "time jump",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-001-O1"
+      ]
+    },
+    "emotional_arc": {
+      "value": "connection / loss / reunion",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-001-O1"
+      ]
+    },
+    "humor_mechanisms": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "educational_function": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "dialogue_function": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "visual_storytelling_function": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "world_mechanic": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "relationship_dynamics": {
+      "value": "friendship across language",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-001-O1"
+      ]
+    },
+    "character_agency": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "production_requirements": {
+      "value": "Requires technical probe: biểu cảm chia tay, thay đổi tuổi và thời gian; một cảnh giao tiếp đơn giản chỉ potentially suitable.",
+      "evidence_class": "HYPOTHESIS",
+      "observation_refs": [
+        "CASE-001-O1"
+      ]
+    }
+  }
+}

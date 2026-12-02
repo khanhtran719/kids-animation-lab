@@ -1,0 +1,126 @@
+{
+  "schema_version": "0.1-scoped",
+  "case_id": "CASE-007",
+  "framework_version": "v0.2.1",
+  "source_id": "P011-S07",
+  "checked_date": "2026-12-02",
+  "observation_scope": "SYNOPSIS_ONLY",
+  "field_semantics": "SUPPORTED values are publisher-described or bounded synopsis interpretation; null UNKNOWN is never a match feature",
+  "fields": {
+    "genre": {
+      "value": "material adventure",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-007-O1"
+      ]
+    },
+    "audience_hypothesis": {
+      "value": "5–7 comparative research; not episode age rating",
+      "evidence_class": "HYPOTHESIS",
+      "observation_refs": []
+    },
+    "story_promise": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "protagonist_goal": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "motivation": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "conflict_type": {
+      "value": "damaged project",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-007-O1"
+      ]
+    },
+    "inciting_event": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "main_obstacle": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "escalation_mechanism": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "character_choice": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "resolution_mechanism": {
+      "value": "inspiration transferred into redesign",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-007-O1"
+      ]
+    },
+    "ending_type": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "emotional_arc": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "humor_mechanisms": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "educational_function": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "dialogue_function": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "visual_storytelling_function": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "world_mechanic": {
+      "value": "paper world visit",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-007-O1"
+      ]
+    },
+    "relationship_dynamics": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "character_agency": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "production_requirements": {
+      "value": "Requires technical probe: fold/deformation, water and light effects; likely unsupported as a cheap rigid-only assumption.",
+      "evidence_class": "HYPOTHESIS",
+      "observation_refs": [
+        "CASE-007-O1"
+      ]
+    }
+  }
+}

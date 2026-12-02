@@ -1,0 +1,128 @@
+{
+  "schema_version": "0.1-scoped",
+  "case_id": "CASE-012",
+  "framework_version": "v0.2.1",
+  "source_id": "P011-S12",
+  "checked_date": "2026-12-02",
+  "observation_scope": "SYNOPSIS_ONLY",
+  "field_semantics": "SUPPORTED values are publisher-described or bounded synopsis interpretation; null UNKNOWN is never a match feature",
+  "fields": {
+    "genre": {
+      "value": "concept discovery",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-012-O1"
+      ]
+    },
+    "audience_hypothesis": {
+      "value": "5–7 comparative research; not episode age rating",
+      "evidence_class": "HYPOTHESIS",
+      "observation_refs": []
+    },
+    "story_promise": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "protagonist_goal": {
+      "value": "play with another",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-012-O1"
+      ]
+    },
+    "motivation": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "conflict_type": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "inciting_event": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "main_obstacle": {
+      "value": "alone",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-012-O1"
+      ]
+    },
+    "escalation_mechanism": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "character_choice": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "resolution_mechanism": {
+      "value": "meeting and combination",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-012-O1"
+      ]
+    },
+    "ending_type": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "emotional_arc": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "humor_mechanisms": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "educational_function": {
+      "value": "addition introduction",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-012-O1"
+      ]
+    },
+    "dialogue_function": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "visual_storytelling_function": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "world_mechanic": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "relationship_dynamics": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "character_agency": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "production_requirements": {
+      "value": "Requires technical probe: transform/readability; accuracy check độc lập trước mọi educational claim.",
+      "evidence_class": "HYPOTHESIS",
+      "observation_refs": [
+        "CASE-012-O1"
+      ]
+    }
+  }
+}

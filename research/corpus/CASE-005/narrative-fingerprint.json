@@ -1,0 +1,128 @@
+{
+  "schema_version": "0.1-scoped",
+  "case_id": "CASE-005",
+  "framework_version": "v0.2.1",
+  "source_id": "P011-S05",
+  "checked_date": "2026-12-02",
+  "observation_scope": "SYNOPSIS_ONLY",
+  "field_semantics": "SUPPORTED values are publisher-described or bounded synopsis interpretation; null UNKNOWN is never a match feature",
+  "fields": {
+    "genre": {
+      "value": "situational comedy",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-005-O1"
+      ]
+    },
+    "audience_hypothesis": {
+      "value": "5–7 comparative research; not episode age rating",
+      "evidence_class": "HYPOTHESIS",
+      "observation_refs": []
+    },
+    "story_promise": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "protagonist_goal": {
+      "value": "obtain food",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-005-O1"
+      ]
+    },
+    "motivation": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "conflict_type": {
+      "value": "capacity",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-005-O1"
+      ]
+    },
+    "inciting_event": {
+      "value": "missed feeding",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-005-O1"
+      ]
+    },
+    "main_obstacle": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "escalation_mechanism": {
+      "value": "growing demand",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-005-O1"
+      ]
+    },
+    "character_choice": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "resolution_mechanism": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "ending_type": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "emotional_arc": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "humor_mechanisms": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "educational_function": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "dialogue_function": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "visual_storytelling_function": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "world_mechanic": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "relationship_dynamics": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "character_agency": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "production_requirements": {
+      "value": "Requires technical probe: nhiều nhân vật, contact chuỗi và food props; không coi style tối giản đồng nghĩa rẻ.",
+      "evidence_class": "HYPOTHESIS",
+      "observation_refs": [
+        "CASE-005-O1"
+      ]
+    }
+  }
+}

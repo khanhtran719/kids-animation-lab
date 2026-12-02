@@ -1,0 +1,128 @@
+{
+  "schema_version": "0.1-scoped",
+  "case_id": "CASE-004",
+  "framework_version": "v0.2.1",
+  "source_id": "P011-S04",
+  "checked_date": "2026-12-02",
+  "observation_scope": "SYNOPSIS_ONLY",
+  "field_semantics": "SUPPORTED values are publisher-described or bounded synopsis interpretation; null UNKNOWN is never a match feature",
+  "fields": {
+    "genre": {
+      "value": "gentle mystery",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-004-O1"
+      ]
+    },
+    "audience_hypothesis": {
+      "value": "5–7 comparative research; not episode age rating",
+      "evidence_class": "HYPOTHESIS",
+      "observation_refs": []
+    },
+    "story_promise": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "protagonist_goal": {
+      "value": "recover lost object",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-004-O1"
+      ]
+    },
+    "motivation": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "conflict_type": {
+      "value": "missing information then negotiation",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-004-O1"
+      ]
+    },
+    "inciting_event": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "main_obstacle": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "escalation_mechanism": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "character_choice": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "resolution_mechanism": {
+      "value": "clues plus exchange",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-004-O1"
+      ]
+    },
+    "ending_type": {
+      "value": "recovery",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-004-O1"
+      ]
+    },
+    "emotional_arc": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "humor_mechanisms": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "educational_function": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "dialogue_function": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "visual_storytelling_function": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "world_mechanic": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "relationship_dynamics": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "character_agency": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "production_requirements": {
+      "value": "Potentially suitable: props và clues tĩnh; requires technical probe: bố cục/eye-line giúp nhận clue, contact lúc trao vật.",
+      "evidence_class": "HYPOTHESIS",
+      "observation_refs": [
+        "CASE-004-O1"
+      ]
+    }
+  }
+}

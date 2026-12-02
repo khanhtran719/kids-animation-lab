@@ -1,0 +1,130 @@
+{
+  "schema_version": "0.1-scoped",
+  "case_id": "CASE-006",
+  "framework_version": "v0.2.1",
+  "source_id": "P011-S06",
+  "checked_date": "2026-12-02",
+  "observation_scope": "SYNOPSIS_ONLY",
+  "field_semantics": "SUPPORTED values are publisher-described or bounded synopsis interpretation; null UNKNOWN is never a match feature",
+  "fields": {
+    "genre": {
+      "value": "mystery comedy",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-006-O1"
+      ]
+    },
+    "audience_hypothesis": {
+      "value": "5–7 comparative research; not episode age rating",
+      "evidence_class": "HYPOTHESIS",
+      "observation_refs": []
+    },
+    "story_promise": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "protagonist_goal": {
+      "value": "identify culprit",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-006-O1"
+      ]
+    },
+    "motivation": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "conflict_type": {
+      "value": "suspected theft",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-006-O1"
+      ]
+    },
+    "inciting_event": {
+      "value": "object disappears",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-006-O1"
+      ]
+    },
+    "main_obstacle": {
+      "value": "misleading clues",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-006-O1"
+      ]
+    },
+    "escalation_mechanism": {
+      "value": "false leads",
+      "evidence_class": "SUPPORTED",
+      "observation_refs": [
+        "CASE-006-O1"
+      ]
+    },
+    "character_choice": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "resolution_mechanism": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "ending_type": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "emotional_arc": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "humor_mechanisms": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "educational_function": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "dialogue_function": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "visual_storytelling_function": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "world_mechanic": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "relationship_dynamics": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "character_agency": {
+      "value": null,
+      "evidence_class": "UNKNOWN",
+      "observation_refs": []
+    },
+    "production_requirements": {
+      "value": "Potentially suitable: object mystery; requires technical probe: clue reveal và reaction timing; resolution UNKNOWN.",
+      "evidence_class": "HYPOTHESIS",
+      "observation_refs": [
+        "CASE-006-O1"
+      ]
+    }
+  }
+}
