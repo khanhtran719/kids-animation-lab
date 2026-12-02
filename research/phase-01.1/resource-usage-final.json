@@ -1,0 +1,23 @@
+{
+  "checked_date": "2026-12-02",
+  "successful_executions": 7,
+  "usage": {
+    "input_tokens": 215170,
+    "cached_input_tokens": 34944,
+    "output_tokens": 11943,
+    "non_cached_input_tokens": 180226
+  },
+  "max_single_input_tokens": 37010,
+  "packet_chars": {
+    "P011-CREATIVE": 19090,
+    "P011-FINAL": 59829
+  },
+  "main_session_usage": null,
+  "actual_monetary_cost": null,
+  "active_hours": null,
+  "known_continuation_web_operations": 22,
+  "total_phase_web_operations": null,
+  "web_cap_compliance": "NOT_ESTABLISHED",
+  "execution_cap": "7_of_7_successful; no further invocation",
+  "limits": "Only completed reviewer usage; no USD inference, cached inputs included within total input. Final packaging and coordinator corrections not independently rechecked."
+}

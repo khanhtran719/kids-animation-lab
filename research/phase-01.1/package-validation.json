@@ -1,0 +1,50 @@
+{
+  "checked_date": "2026-12-02",
+  "check_type": "Coordinator static document/data validation; no implementation or AV test; not independent QA",
+  "head_before_delivery_commit": "1593fca94f3cd8004a8bb88bdc773736f5fdf1f6",
+  "preservation": {
+    "files": 82,
+    "mismatches": []
+  },
+  "framework": {
+    "frozen_inputs": 7,
+    "mismatches": []
+  },
+  "corpus": {
+    "cases": 12,
+    "series": 6,
+    "legacy_overlap": 4,
+    "deep_av": 0,
+    "coverage_rows": 360,
+    "unique_case_criterion_pairs": 360,
+    "evidence_counts": {
+      "SUPPORTED": 52,
+      "UNKNOWN": 308
+    },
+    "fingerprints": 12,
+    "fingerprint_errors": []
+  },
+  "completed_review_receipts": 7,
+  "review_output_hash_mismatches": [],
+  "current_review_binding_mismatches": [],
+  "deliverable_mapping_rows": 40,
+  "nonempty_package_files_checked": 85,
+  "empty_files": [],
+  "json_files_parsed": 26,
+  "local_markdown_file_link_errors": [],
+  "privacy_marker_matches": [],
+  "privacy_limit": "Heuristic scan of current package only; not certification of secret absence or suitability of immutable legacy history.",
+  "link_limit": "Local file targets only, not fragment anchors or fresh external URL availability.",
+  "whitespace": {
+    "current_uncommitted_diff_check": "PASS before packaging",
+    "full_phase_diff_check": "KNOWN_WARNING: criterion-operational-definitions.md line484 extra EOF blank line retained to preserve frozen hash"
+  },
+  "not_run": [
+    "Full AV observation",
+    "Audience study",
+    "English performance assessment",
+    "Production render or upstream tests",
+    "Independent recheck of two post-QA corrections"
+  ],
+  "manifest_note": "Final manifest refreshed after this record, then checked read-only; manifest excludes only itself within package scope."
+}

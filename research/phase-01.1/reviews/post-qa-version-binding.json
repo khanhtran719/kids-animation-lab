@@ -1,0 +1,76 @@
+{
+  "checked_date": "2026-12-02",
+  "task_id": "P011-FINAL",
+  "unchanged_reviewed_artifacts": [
+    {
+      "path": "knowledge/candidate-insights.md",
+      "reviewed_sha256": "1eee4b43b6bd35d2a3862bd21eb966dab5c04e8ebb78cb0fd57980c8d6e681f7",
+      "current_sha256": "1eee4b43b6bd35d2a3862bd21eb966dab5c04e8ebb78cb0fd57980c8d6e681f7",
+      "reviewed_scope": "full file"
+    },
+    {
+      "path": "research/synthesis/creative-direction-reassessment.md",
+      "reviewed_sha256": "9aa3506f81e6314755b5121b62a7c13be3b61d1d52c025d113670ae153173856",
+      "current_sha256": "9aa3506f81e6314755b5121b62a7c13be3b61d1d52c025d113670ae153173856",
+      "reviewed_scope": "full file"
+    },
+    {
+      "path": "research/phase-01.1/phase-01.1-final-report.md",
+      "reviewed_sha256": "8361f9dd5c7dcfe99be4c49c074251cf9805e4327f20e54b06827cd4876956a1",
+      "current_sha256": "8361f9dd5c7dcfe99be4c49c074251cf9805e4327f20e54b06827cd4876956a1",
+      "reviewed_scope": "full file"
+    },
+    {
+      "path": "research/phase-01.1/reviews/creative-red-team-independent.md",
+      "reviewed_sha256": "34604f511e6d03f686d46b17758e2cd67f63a4ad6faca57f0f475475c355f2f4",
+      "current_sha256": "34604f511e6d03f686d46b17758e2cd67f63a4ad6faca57f0f475475c355f2f4",
+      "reviewed_scope": "full file"
+    },
+    {
+      "path": "research/phase-01.1/creative-red-team-report.md",
+      "reviewed_sha256": "7cb3edac76a6c64225cc589384d6fef254c300472dc6db43f9d3b1ce16f2beaf",
+      "current_sha256": "7cb3edac76a6c64225cc589384d6fef254c300472dc6db43f9d3b1ce16f2beaf",
+      "reviewed_scope": "full file"
+    },
+    {
+      "path": "research/phase-01.1/finding-disposition-register.md",
+      "reviewed_sha256": "51d8d0c33dea01c6474213340cf9e077dbbb8a86e7e77a47992ebee7200e1994",
+      "current_sha256": "51d8d0c33dea01c6474213340cf9e077dbbb8a86e7e77a47992ebee7200e1994",
+      "reviewed_scope": "full file"
+    },
+    {
+      "path": "research/synthesis/literature-and-transfer-limits.md",
+      "reviewed_sha256": "b0bc6221f4221a454d37455c923e3eb11b7e4dc86e4b281da78c5cad61725e23",
+      "current_sha256": "b0bc6221f4221a454d37455c923e3eb11b7e4dc86e4b281da78c5cad61725e23",
+      "reviewed_scope": "full file"
+    },
+    {
+      "path": "research/calibration/calibration-metrics.json",
+      "reviewed_sha256": "17c5fc32571525bc5fb496a910823d27cb69ff2c5eb53f7e2d5ca6dee6b10cdc",
+      "current_sha256": "17c5fc32571525bc5fb496a910823d27cb69ff2c5eb53f7e2d5ca6dee6b10cdc",
+      "reviewed_scope": "full file"
+    },
+    {
+      "path": "research/phase-01.1/resource-usage-report.md",
+      "reviewed_sha256": "8fa86d80ef4f3ada35e81368bf8febb91714f756c8436fb0a77c0fe98a8e10a4",
+      "current_sha256": "8fa86d80ef4f3ada35e81368bf8febb91714f756c8436fb0a77c0fe98a8e10a4",
+      "reviewed_scope": "exact opening and measured snapshot section only"
+    }
+  ],
+  "post_review_changes": [
+    {
+      "path": "research/phase-01.1/phase-01.1-acceptance-report.md",
+      "reviewed_sha256": "39bc784e792f817bb791771b7d4f66e977f1835f46d97f35adbd8ca2c7e8ef65",
+      "current_sha256": "81d68b8adac22e055813b2868722a0e505e25f8f048461d205aa56ee4a0b0423",
+      "reviewed_scope": "full file"
+    },
+    {
+      "path": "research/phase-01.1/phase-01.2-execution-proposal.md",
+      "reviewed_sha256": "7d259eb8e5aa02ef4e3b094c5e9c558890c3934204c1bd8697ada80bbdac7dbe",
+      "current_sha256": "3a9c3dbe94238fd8e1a814dd5edcd19ed0cca625edab1bf38d8c671fddc2f0e2",
+      "reviewed_scope": "full file"
+    }
+  ],
+  "independent_recheck_of_changes": false,
+  "reason": "Seven successful execution cap reached; narrowly scoped coordinator corrections disclosed, overall verdict remains PARTIAL."
+}

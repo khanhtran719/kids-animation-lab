@@ -103,5 +103,137 @@
     "output_artifact": "../calibration/reviewer-B-v0.2.1.json",
     "independence": "Fresh ephemeral CLI context; same common inputs for calibration; no peer outputs; role instructions differ. AI execution, not human review.",
     "raw_log_storage": "Uncommitted temporary local files; hashes retained, environment/private details excluded."
+  },
+  {
+    "task_id": "P011-CREATIVE",
+    "role_instructions": "research_assistant",
+    "model_requested": "gpt-6-luna",
+    "effort_requested": "high",
+    "model_runtime_attested": null,
+    "thread_id": "01a23511-002a-79b0-a513-63d4467aebee",
+    "turn_completed": true,
+    "usage": {
+      "input_tokens": 26527,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1939,
+      "reasoning_output_tokens": 472
+    },
+    "input_sha256": "8fed495b5befc272ec44f7c8bd6e17f84d43dcb77ff50dd259de555af0f09a09",
+    "output_sha256": "34604f511e6d03f686d46b17758e2cd67f63a4ad6faca57f0f475475c355f2f4",
+    "output_artifact": "reviews/creative-red-team-independent.md",
+    "input_artifacts": [
+      {
+        "path": "knowledge/candidate-insights.md",
+        "sha256": "e2e7653d53a3ea68e63b07e92ee062fec9183d9cc275a23c3313a9a2d7b7b637",
+        "scope": "exact sections K01/K04/K05/K07/K09; others not supplied",
+        "supplied_text_sha256": "8079cfbbbe9d2045d6ad7091bb10ead7c3298ee15ad62940e052fcc6c30ef656"
+      },
+      {
+        "path": "research/synthesis/counterexample-register.md",
+        "sha256": "12142b48575c5f256dfe2765fd50192bf555a2f9986d2edac39246e56bff8fff",
+        "scope": "full file",
+        "supplied_text_sha256": "12142b48575c5f256dfe2765fd50192bf555a2f9986d2edac39246e56bff8fff"
+      },
+      {
+        "path": "corpus source notes in packet",
+        "scope": "all12 exact URL/locator/observation values;not full dossiers"
+      }
+    ],
+    "packet_characters": 19090,
+    "process": {
+      "exit_code": 0,
+      "wall_seconds": 42.81
+    },
+    "independence": "Fresh ephemeral read-only CLI context; no peer outputs; supplied exact excerpts plus coordinator source notes. No external-source or AV recheck; not human review.",
+    "raw_log_storage": "Uncommitted temporary local files; environment and private metadata excluded."
+  },
+  {
+    "task_id": "P011-FINAL",
+    "role_instructions": "qa_engineer",
+    "model_requested": "gpt-6.1-sol",
+    "effort_requested": "medium",
+    "model_runtime_attested": null,
+    "thread_id": "01a23517-61e1-78c2-ba10-8c69fafc47c1",
+    "turn_completed": true,
+    "usage": {
+      "input_tokens": 37010,
+      "cached_input_tokens": 20608,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 2406,
+      "reasoning_output_tokens": 226
+    },
+    "input_sha256": "6d59890856fceaeeb1d5222720d715892190f7f4183fa430491c83c5fe8a7ae5",
+    "output_sha256": "e0303781724ea3cda26135de911d751dbd0edc69f3eb2a5cb4ded504bdc75e9a",
+    "output_artifact": "reviews/current-final-qa-independent.md",
+    "input_artifacts": [
+      {
+        "path": "knowledge/candidate-insights.md",
+        "sha256": "1eee4b43b6bd35d2a3862bd21eb966dab5c04e8ebb78cb0fd57980c8d6e681f7",
+        "scope": "full file"
+      },
+      {
+        "path": "research/synthesis/creative-direction-reassessment.md",
+        "sha256": "9aa3506f81e6314755b5121b62a7c13be3b61d1d52c025d113670ae153173856",
+        "scope": "full file"
+      },
+      {
+        "path": "research/phase-01.1/phase-01.1-final-report.md",
+        "sha256": "8361f9dd5c7dcfe99be4c49c074251cf9805e4327f20e54b06827cd4876956a1",
+        "scope": "full file"
+      },
+      {
+        "path": "research/phase-01.1/phase-01.1-acceptance-report.md",
+        "sha256": "39bc784e792f817bb791771b7d4f66e977f1835f46d97f35adbd8ca2c7e8ef65",
+        "scope": "full file"
+      },
+      {
+        "path": "research/phase-01.1/phase-01.2-execution-proposal.md",
+        "sha256": "7d259eb8e5aa02ef4e3b094c5e9c558890c3934204c1bd8697ada80bbdac7dbe",
+        "scope": "full file"
+      },
+      {
+        "path": "research/phase-01.1/reviews/creative-red-team-independent.md",
+        "sha256": "34604f511e6d03f686d46b17758e2cd67f63a4ad6faca57f0f475475c355f2f4",
+        "scope": "full file"
+      },
+      {
+        "path": "research/phase-01.1/creative-red-team-report.md",
+        "sha256": "7cb3edac76a6c64225cc589384d6fef254c300472dc6db43f9d3b1ce16f2beaf",
+        "scope": "full file"
+      },
+      {
+        "path": "research/phase-01.1/finding-disposition-register.md",
+        "sha256": "51d8d0c33dea01c6474213340cf9e077dbbb8a86e7e77a47992ebee7200e1994",
+        "scope": "full file"
+      },
+      {
+        "path": "research/synthesis/literature-and-transfer-limits.md",
+        "sha256": "b0bc6221f4221a454d37455c923e3eb11b7e4dc86e4b281da78c5cad61725e23",
+        "scope": "full file"
+      },
+      {
+        "path": "research/calibration/calibration-metrics.json",
+        "sha256": "17c5fc32571525bc5fb496a910823d27cb69ff2c5eb53f7e2d5ca6dee6b10cdc",
+        "scope": "full file"
+      },
+      {
+        "path": "research/phase-01.1/resource-usage-report.md",
+        "sha256": "8fa86d80ef4f3ada35e81368bf8febb91714f756c8436fb0a77c0fe98a8e10a4",
+        "scope": "exact opening and measured snapshot section only",
+        "supplied_text_sha256": "daee4a461902b101ac43d89a9956c94eb43655fecfcd3de4c96454e09324c803"
+      },
+      {
+        "path": "corpus source note excerpt",
+        "scope": "case/source/locator/obs exact values for12cases;not full dossiers/matrix/fingerprints"
+      }
+    ],
+    "packet_characters": 59829,
+    "process": {
+      "exit_code": 0,
+      "wall_seconds": 64.32
+    },
+    "independence": "Fresh ephemeral read-only CLI context; independent judgment on supplied current artifacts. No external-source/AV check, no full corpus coding, not human acceptance.",
+    "raw_log_storage": "Temporary local files outside Git; no raw environment logs committed."
   }
 ]
