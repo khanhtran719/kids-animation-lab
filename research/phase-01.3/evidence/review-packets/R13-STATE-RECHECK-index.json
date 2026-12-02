@@ -1,0 +1,53 @@
+{
+  "task_id": "R13-STATE-RECHECK",
+  "package_commit": "e5b79cb0312b67345a5d6693fdac08f59ce465d7",
+  "packet_characters": 49949,
+  "packet_sha256": "63fc2c66e21f510fa5640c763a32bac59d952241c75403e75ef979ef80108953",
+  "included_files": [
+    {
+      "path": "research/phase-01.2/ai-text-round-02/edited-stories/C05.md",
+      "sha256": "8e266145e2019a5fa83e78c3ac3e43b940ec73966b4f055a40ec3d9056b67692"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/adapted-sequence.md",
+      "sha256": "85d12870e25788f6cedfca5a1524c7e88252254206310f69d7a319a07c0f45d3"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/beat-map.json",
+      "sha256": "e6cf5888e4a14e2e2ca2e19692f926854c47e39c857df9ac55f82a86ab125702"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/world-mechanic-specification.md",
+      "sha256": "8d582ba242c1016afbd070f5bad1e3709d7331f5da2ed9d5a412a1d35c3d01f9"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/world-state-transitions.json",
+      "sha256": "77187e629c93cdce7a3df0efa5e095aea3f30014aa0aa664361c3406b87570c2"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/source-reference.json",
+      "sha256": "40d0a24c6fcc77650defd5170feb75cc24e41c197b4aa4964c332b5c2a98a2ab"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/handoff-manifest.json",
+      "sha256": "0a8a11d4afa056db9fbc0b1af60dba5544b65e76a2cff3f3e4faae6956392177"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/handoff-manifest.json",
+      "sha256": "229140a4cef12dfa6bb8a5bc20bf378532bc34e733800e172e4400fbf7a5e11a"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/handoff-manifest.json",
+      "sha256": "79c061ca257666f7a774289de1812bf22558bd76ecab3d647956536686bc8714"
+    },
+    {
+      "path": "research/phase-01.3/reviews/revision-record.json",
+      "sha256": "993004b72adfee4d21ac07e496b1e7849d6b1d5468cbc51ff261a3ba7905bf6c"
+    },
+    {
+      "path": "research/phase-01.3/handoff-contract-v0.1.md",
+      "sha256": "f8cb78c2d7d2507955801863f33ca726687c9fc6e9a925acbc8412bf1c41bd34"
+    }
+  ],
+  "coverage": "R13-F04 local exact-version diagram/state recheck; not AV or full package rereview"
+}

@@ -105,3 +105,16 @@ Verdicts của coordinator: **GOOD** writing; **STRONG trong sáu challenges đ�
 Người dùng giao Creative Adaptation & Production Handoff từ baseline `96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c`. Chỉ dẫn cho phép ba packages C01/C06/C05, audit read-only Papercraft, independent handoff review và proposal Phase01.3.2; không render/sửa upstream hoặc production agents/skills. External editorial acceptance Round02 “ACCEPTED WITH CONDITIONS” là thông tin trong master task người dùng, chưa có detailed external review receipt để tự nhận đã kiểm lại.
 
 [Execution plan](../research/phase-01.3/execution-plan.md) freeze scope/cap; [source freeze](../research/phase-01.3/source-freeze.json) giữ exact edited sources. Phase01.1 PARTIAL; human approval G6 của adaptations PENDING. Các trạng thái “chưa mở Phase01.3” bên trên là snapshots, không chặn task mới này. Phase01.3.2 NOT_STARTED.
+
+
+## Bàn giao Phase01.3.1 — 03/12/2026
+
+[Đọc ba adaptations và packages](../research/phase-01.3/README.md): [AV01/C01](../research/phase-01.3/probes/EXP-AV01/adapted-sequence.md), [AV02/C06](../research/phase-01.3/probes/EXP-AV02/adapted-sequence.md), [AV03/C05](../research/phase-01.3/probes/EXP-AV03/adapted-sequence.md). Estimates56/45/54s, không measured timing. AV02 chỉ P17–P20 với neutral context card; không claim whole story/freezer arc. Source canon ở96f40e4 giữ nguyên. Exact reviewed artifact snapshot `e5b79cb0312b67345a5d6693fdac08f59ce465d7`: AV01/02 1.0.0, AV03 1.0.2.
+
+[Report18 câu hỏi](../research/phase-01.3/final-report.md) gộp fidelity/readiness/acceptance recommendation. [Independent review](../research/phase-01.3/reviews/independent-review.md):3 completed/4 attempts/1 service failure; initial review + AV03/brief recheck + local diagram recheck. F01/F02/F04 RESOLVED_IN_TEXT; F03 profile5–7 OPEN PRODUCTION PREREQUISITE. Model requested chưa attested; soft output overruns và actual usage được ghi. Completed review cap đã hết. Final report/metadata integration chỉ coordinator self-check.
+
+Verdicts coordinator: Creative Adaptation GOOD; Handoff CONDITIONAL READY; Experiment Design SOUND như proposal chưa chạy; cả ba Papercraft probes REQUIRES TECHNICAL PROBE. CONDITIONAL GO là recommendation cho người dùng; current launch vẫn NO-GO/NOT_AUTHORIZED do profile/approval prerequisites. Source fixtures không chứng minh animal/emotional/material performance.
+
+[Standalone Phase01.3.2 brief](../research/phase-01.3/phase-01.3.2-production-brief.md) có scope, invariants, technical trials, outputs/evidence, resource proposal30 active-hours và stop conditions. Profile resolver reject đúng brief5–7; không clamp/split tuổi hoặc sửa upstream. C04 fallback chưa kích hoạt. Không render/audio/assets/full pilot/series/production agents/skills/runtime hoặc push.
+
+**Phase01.3.1 DELIVERED / G6 HUMAN_ACCEPTANCE PENDING / Phase01.3.2 NOT_STARTED / Phase01.1 PARTIAL.** Ba packages, contracts, protocols và review evidence bàn giao để người dùng đọc và quyết định. Không tự đóng research/audience/commercial-rights gaps. Các dòng cũ bên trên là historical snapshots.

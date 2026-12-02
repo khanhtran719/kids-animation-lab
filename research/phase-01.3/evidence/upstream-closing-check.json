@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-03",
+  "checked_at_utc": "2026-12-02T17:57:43.985966+00:00",
+  "inspected_commit": "cf2b17a8b62283ef07d1683fef8a932f4c3b776b",
+  "observed_head": "ac52167cb780cc5d13bfd8fe1cbb274bd558656a",
+  "scope": "Read-only closing hash check on inspected paths; unrelated dirty work not inspected, edited or committed",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "README.md",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "FLOW.md",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "runtime/README.md",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "runtime/characters/layered-rig.mjs",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "runtime/animation/actions.mjs",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "runtime/animation/math.mjs",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "runtime/camera/shot.mjs",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "runtime/assets/paper.mjs",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "runtime/assets/registry.mjs",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "runtime/profiles/resolver.py",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "runtime/timeline/compiler.py",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "runtime/audio/production.py",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "runtime/capture/finish.py",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "runtime/capture/driver.py",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "runtime/capture/receipts.py",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "runtime/validation/media.py",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "profiles/README.md",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "profiles/studio.json",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "profiles/channels/kids-animation/profile.json",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "profiles/formats/kids-story.json",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "profiles/examples/kids-design-only.json",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "profiles/schemas/creative-profile.json",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "studio/contracts/creative-profile.md",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "studio/quality-gates/README.md",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "studio/role-matrix.md",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "studio/skill-registry.md",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "studio/workflows/creative-practice.md",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "docs/phase-02/README.md",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "docs/phase-02/runtime-r4/README.md",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "docs/phase-02/workflow-check/probe-report.md",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "docs/phase-02/kids-channel-review.md",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "library/characters/README.md",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "tests/runtime_assets.test.mjs",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "tests/runtime_motion.test.mjs",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": "scripts/render_runtime_pilot.py",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": ".agents/skills/cinematic-adaptation/SKILL.md",
+      "matches_inspected_hash": true
+    },
+    {
+      "path": ".agents/skills/cinematic-continuity/SKILL.md",
+      "matches_inspected_hash": true
+    }
+  ],
+  "all_inspected_files_match": true,
+  "observed_status": [
+    " M docs/flagship-014-full/evidence-r1.json",
+    " M docs/flagship-014-full/session-recovery.md",
+    " M docs/flagship-014-full/timestamp-repair-plan.md",
+    " M films/nguoi-viet-phan-tiep-theo/full-film/README.md",
+    " M films/nguoi-viet-phan-tiep-theo/production-state.json",
+    "?? docs/flagship-014-full/check-evidence/8445d5066ed35c423bb6664109453fe2801c1794e442cb26cedc8ad697322186/567e1a9365914c2aa4096ae857e4203b/",
+    "?? docs/flagship-014-full/check-evidence/dd9e5dfe5a5b3a7961f8d4aeeca3f63d8a032f2e2b5b3531248f206fa4b75a45/",
+    "?? docs/flagship-014-full/evidence-full-review-r1.json",
+    "?? docs/flagship-014-full/full-review-r1.md",
+    "?? docs/flagship-014-full/preview-review-r1.md",
+    "?? films/nguoi-viet-phan-tiep-theo/full-film/camera-timeline.json",
+    "?? films/nguoi-viet-phan-tiep-theo/full-film/check_full_review.py",
+    "?? films/nguoi-viet-phan-tiep-theo/full-film/g1-revalidated-state2.json",
+    "?? films/nguoi-viet-phan-tiep-theo/full-film/g2-revalidated-state2.json",
+    "?? films/nguoi-viet-phan-tiep-theo/full-film/g3-technical-r1.json",
+    "?? films/nguoi-viet-phan-tiep-theo/full-film/production-state-before-g3-r1.json",
+    "?? films/nguoi-viet-phan-tiep-theo/full-film/review_full.py",
+    "?? films/nguoi-viet-phan-tiep-theo/full-film/storyboard.md"
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "schema_version": "0.1",
+  "date": "2026-12-03",
+  "reviewed_artifact_commit": "e5b79cb0312b67345a5d6693fdac08f59ce465d7",
+  "source_commit": "96f40e42764f4a06d4bdb8ab2b5626c16bd4de0c",
+  "scope": "Final delivery snapshot including coordinator closure integration. Does not claim independent full rereview of closure docs.",
+  "excluded_to_avoid_hash_cycle": [
+    "evidence/delivery-verification.json",
+    "evidence/package-manifest.json"
+  ],
+  "files": [
+    {
+      "path": "research/phase-01.3/README.md",
+      "sha256": "f43453fdd0529c792ec6830c6f3a343d46ca6296cd21cb4e829c493758b228a2"
+    },
+    {
+      "path": "research/phase-01.3/audiovisual-review-rubric.md",
+      "sha256": "0c14795f9a36e423c2a752e44dd4a14c966404b04b230240e0d7fa7b099854fe"
+    },
+    {
+      "path": "research/phase-01.3/evidence/audit-checks.json",
+      "sha256": "b634e2c72ad1a8c4b6af75902d7dc26105872f884e03421c0add7477f7b56bf4"
+    },
+    {
+      "path": "research/phase-01.3/evidence/baseline-preservation.json",
+      "sha256": "17fd850d9ddac66e6753205bfc8f3827a0947b0b186d84a474cb414ce3b81d89"
+    },
+    {
+      "path": "research/phase-01.3/evidence/execution-receipts/R13-HANDOFF-attempt-1.json",
+      "sha256": "ff9971998f3a6d201d15aa2a20e9b2b0a5644db88c3ea17c880aa6ebc0449c88"
+    },
+    {
+      "path": "research/phase-01.3/evidence/execution-receipts/R13-HANDOFF-attempt-2.json",
+      "sha256": "9e23923c0a7950175dbb102f6e121bdb1c13605973b2f0d35917f37e396a049a"
+    },
+    {
+      "path": "research/phase-01.3/evidence/execution-receipts/R13-RECHECK-attempt-1.json",
+      "sha256": "190ab4a8f858ccd999f3d12d1f69608b6f61d105ec51feb8e776a1b46df2669f"
+    },
+    {
+      "path": "research/phase-01.3/evidence/execution-receipts/R13-STATE-RECHECK-attempt-1.json",
+      "sha256": "ce1e790356d74d93a2e0347401503a7d95fe1c98bd9cda49d32276e6fd17268e"
+    },
+    {
+      "path": "research/phase-01.3/evidence/input-inventory.json",
+      "sha256": "075200abcf5b54205085bcd51b0115586ccd4dc1d1dcefa11c63611634884a32"
+    },
+    {
+      "path": "research/phase-01.3/evidence/profile-check.json",
+      "sha256": "59134dbbdaf11be5459e03994068db90b561608344067d87f9784ca7cb247499"
+    },
+    {
+      "path": "research/phase-01.3/evidence/resource-usage.json",
+      "sha256": "65c7b4b220b8ed9b37103c051952c5eaf2579904a6c9af473bb3cb0006faed06"
+    },
+    {
+      "path": "research/phase-01.3/evidence/review-binding-validation.json",
+      "sha256": "4af840c5eec6c77c8b5174c9495ba7b8e197cfc2b9e02d2cce0673bcd1ae619b"
+    },
+    {
+      "path": "research/phase-01.3/evidence/review-packets/R13-HANDOFF-index.json",
+      "sha256": "809007b611cfd5ab17212571cce50d077d15805830432b9eab461830c03b5e2a"
+    },
+    {
+      "path": "research/phase-01.3/evidence/review-packets/R13-HANDOFF.txt",
+      "sha256": "a9cf91d2234a7d395ebf02060990ac3b06973f6179d68347d7815444d486cc3d"
+    },
+    {
+      "path": "research/phase-01.3/evidence/review-packets/R13-RECHECK-index.json",
+      "sha256": "13c0d2c97bc0e2adbb5eab57f120bcbe8bf52aba0af7d0578d4c6f96ce3f0ce2"
+    },
+    {
+      "path": "research/phase-01.3/evidence/review-packets/R13-RECHECK.txt",
+      "sha256": "58434463d672712abec68092210ba1334bcc3ce61db779f61c5d9b986173eff9"
+    },
+    {
+      "path": "research/phase-01.3/evidence/review-packets/R13-STATE-RECHECK-index.json",
+      "sha256": "519a9347706c720154c57a2f374c113bd5f333366ac762b7b99754b8143922a6"
+    },
+    {
+      "path": "research/phase-01.3/evidence/review-packets/R13-STATE-RECHECK.txt",
+      "sha256": "63fc2c66e21f510fa5640c763a32bac59d952241c75403e75ef979ef80108953"
+    },
+    {
+      "path": "research/phase-01.3/evidence/source-manifest.json",
+      "sha256": "5ac148f2623d5d19f85a01f5e71866a57b9485ddbc4f634c7417cc9582565cff"
+    },
+    {
+      "path": "research/phase-01.3/evidence/source-tests.txt",
+      "sha256": "e79b143a901b2812e6e21c256f326f553800e30b7a8836bf41cf9b52aba97602"
+    },
+    {
+      "path": "research/phase-01.3/evidence/upstream-closing-check.json",
+      "sha256": "d13025603ade09c40ccdf528eb5bf17d5bb3daac5cb03c4e616e9afe51e0eaba"
+    },
+    {
+      "path": "research/phase-01.3/evidence/upstream-drift-check.json",
+      "sha256": "5f48c77dc969bb7247a2ac9045ba92dba1677e6c9029578f639683cd9554254c"
+    },
+    {
+      "path": "research/phase-01.3/evidence/upstream-source-excerpts.md",
+      "sha256": "2c98b039f0e007d331caa2f4cf978443581f4a090ab031e67a924e9a3dc60c0e"
+    },
+    {
+      "path": "research/phase-01.3/evidence/validation-summary.json",
+      "sha256": "10f4c32c43e1420b09cd91a3a111ca7f184e78e5c55c796b1e3decbd235e2e22"
+    },
+    {
+      "path": "research/phase-01.3/execution-plan.md",
+      "sha256": "08b64c0f6053e8bd93d88c3f24e971baf5b4524402ae726ef693edc9a1bdb7b1"
+    },
+    {
+      "path": "research/phase-01.3/experiment-portfolio.md",
+      "sha256": "bc73a6496b6581b212636134f5b9e634ee5a33482c6b3b10fadbcde922a8f4b7"
+    },
+    {
+      "path": "research/phase-01.3/fallback/EXP-AV03B-proposal.md",
+      "sha256": "f747b385cd7ac5e6acac90f8bed9ef749e2150d867fca7fcd4b8459c1ba44232"
+    },
+    {
+      "path": "research/phase-01.3/final-report.md",
+      "sha256": "bc9ee66b22fd7c9199eaa1335e5a1ba5ac5deb725546852e0dcc8f81afbf636f"
+    },
+    {
+      "path": "research/phase-01.3/handoff-contract-v0.1.md",
+      "sha256": "f8cb78c2d7d2507955801863f33ca726687c9fc6e9a925acbc8412bf1c41bd34"
+    },
+    {
+      "path": "research/phase-01.3/handoff-contract.schema.json",
+      "sha256": "9cca32959ec41b5074f70db94a854cb2a67cd652b2685cb0d78ef8b533317de4"
+    },
+    {
+      "path": "research/phase-01.3/papercraft-capability-audit.md",
+      "sha256": "410a00a99493d01a934d5faefef5db0462ff0ad57682a5f9c73af949891e935c"
+    },
+    {
+      "path": "research/phase-01.3/phase-01.3.2-production-brief.md",
+      "sha256": "f8a7a00b98452d4c428f72aea2771a5a07830fc96a3629e8c4e355885f7aef19"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/README.md",
+      "sha256": "6d9e649b757475ad2a67ad4587bff39a4b8736458d74d5062368b175bb98f6af"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/adapted-sequence.md",
+      "sha256": "437b6e64e7bb743abac9bab33af977555f4a019e0ddbdc7441762bce594a5816"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/beat-map.json",
+      "sha256": "3e6436d6910d37a60ce6e245bd885fc9769e07e23052e8799b237d370083242b"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/continuity-and-safety.md",
+      "sha256": "d938645a7688e3497a472748ad8031abea4ea228048fbbd6316241120569101a"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/creative-intent.md",
+      "sha256": "720aa7be5d429d373c89b9232eea91e3377cc0bf0725487c9edd3cb6470bffb8"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/experiment-protocol.md",
+      "sha256": "5623c2ba4e20d61ffcaf57e8784fec554b67a36e9c78e1523ffd1987c3d13ac2"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/handoff-manifest.json",
+      "sha256": "229140a4cef12dfa6bb8a5bc20bf378532bc34e733800e172e4400fbf7a5e11a"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/performance-and-storyboard.md",
+      "sha256": "841d5571200276b45feb5b201c79c508cb6df50f6f0a17514f2dae421cb91909"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/production-requirements.md",
+      "sha256": "0ba14e381d30a6b13b8c71168d1dced2fae199818aff7395bd919f29bb0157b9"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/requirements-index.json",
+      "sha256": "c81379b0c06106e1a1c8f15491e7a35cea442b45d9dfe3beec62fcd2520a7d26"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/source-reference.json",
+      "sha256": "76d2d69255bbad14bb38d463c2376fa4bbc6439867188dbd953ed7e8f2b43da7"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/visual-comedy-design.md",
+      "sha256": "494cc20502dce44d96de5496fbc413982d59dbd3ef88028b9278f29aa8d8e3cc"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/README.md",
+      "sha256": "8690bd5d9b9c04e97fcbff2f1a2f0de70493c3f668fee2c26c66c992206923d1"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/adapted-sequence.md",
+      "sha256": "4abc3826bf9d36020349e58acbeaec9b4669bb573764025f3e2cb8fc42e58e24"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/beat-map.json",
+      "sha256": "563322ac0d5b528c3943cfe8209c6c1c2323c13cfb8c482c1b26eed0f09f3f58"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/continuity-and-safety.md",
+      "sha256": "9987aa65adb191ee78d73a638045f1f159e21715120e3ba66df4e8875cdfcd33"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/creative-intent.md",
+      "sha256": "ef25bba188f242050d168c9a02f5fb3a268b2d72858273f2d0052e8f2bed3c9d"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/emotional-performance-design.md",
+      "sha256": "ac51dbe9173feec87cb65f9cc2cf3ea65f69efd1c743569d5586f42ec1ed6706"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/experiment-protocol.md",
+      "sha256": "82ca3fdc50f7145ff6885dcf11a528cda0a40da8c03ed1e09aea9b00f6097434"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/handoff-manifest.json",
+      "sha256": "79c061ca257666f7a774289de1812bf22558bd76ecab3d647956536686bc8714"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/performance-and-storyboard.md",
+      "sha256": "69952951034261328ed966355ce074218c86c3a9c3c9ccf626af09256fa56a5f"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/production-requirements.md",
+      "sha256": "78fc9346221c9b9b484f7ffc9e62f76ed319cd54cf64d4187ce37fedb2a3bb8a"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/requirements-index.json",
+      "sha256": "7cfeca27192d7090e893494a72b63f7c2fd87d096da4696f63257b553f1a3b28"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/source-reference.json",
+      "sha256": "d4898216124cc0e8f21ca3b9a9c678112c203a166d23573ba2295e9f9c40d706"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/README.md",
+      "sha256": "6234af8c2adf0c3ff4e55642dd504b3ebfe0122b92091c0e309dd7cc1d1fe3bd"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/adapted-sequence.md",
+      "sha256": "85d12870e25788f6cedfca5a1524c7e88252254206310f69d7a319a07c0f45d3"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/beat-map.json",
+      "sha256": "e6cf5888e4a14e2e2ca2e19692f926854c47e39c857df9ac55f82a86ab125702"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/continuity-and-safety.md",
+      "sha256": "6c24183be57e98a5a3d2087196eb0e63d70f2a09d6e180f85cbaa80b34fe5e7a"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/creative-intent.md",
+      "sha256": "b694f586b6174c93c440a303c52200346ac2d58da0171b0db8cd32cd913f3309"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/experiment-protocol.md",
+      "sha256": "52b34a1146ac93297d4ffac425a41915dfb2fc91cdc2652d6594e6c1a778c4b4"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/handoff-manifest.json",
+      "sha256": "0a8a11d4afa056db9fbc0b1af60dba5544b65e76a2cff3f3e4faae6956392177"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/performance-and-storyboard.md",
+      "sha256": "19dc54109953bb1b7045711b364abbf67a8cd198ff6055974fab0f88e6ed0df1"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/production-requirements.md",
+      "sha256": "ee1e5277ea1a741b0b1334a663aad750ff2c3a51e87847366951c20d872478d2"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/requirements-index.json",
+      "sha256": "fdf03726c994273d6eed265e26c1dafc278589620b4eb897e7068a9230ca078c"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/source-reference.json",
+      "sha256": "40d0a24c6fcc77650defd5170feb75cc24e41c197b4aa4964c332b5c2a98a2ab"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/world-mechanic-specification.md",
+      "sha256": "8d582ba242c1016afbd070f5bad1e3709d7331f5da2ed9d5a412a1d35c3d01f9"
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/world-state-transitions.json",
+      "sha256": "77187e629c93cdce7a3df0efa5e095aea3f30014aa0aa664361c3406b87570c2"
+    },
+    {
+      "path": "research/phase-01.3/production-feedback-contract.md",
+      "sha256": "19c1b93be319902284a67005f3ac5a5c6c5c1414f2e454a8911d934e679735e6"
+    },
+    {
+      "path": "research/phase-01.3/reviews/R13-HANDOFF-agent-messages.json",
+      "sha256": "3fd26bd097464469778f77f31e5aef8c649704edcb40a4d0aba9451a0fb46589"
+    },
+    {
+      "path": "research/phase-01.3/reviews/R13-HANDOFF.json",
+      "sha256": "8c3ddf49a4b2486a3621ad9f184aee15a202966305d5ff25deaf08c24d615cfb"
+    },
+    {
+      "path": "research/phase-01.3/reviews/R13-RECHECK-agent-messages.json",
+      "sha256": "dcd04181b33f213d8254d33511de6e755b6cd2e591934e41f8f9db83b929e1e8"
+    },
+    {
+      "path": "research/phase-01.3/reviews/R13-RECHECK.json",
+      "sha256": "096f16594ca61f2838d2d5e27b5c77993c85d4ca44eca124bf17afbdbd1e538f"
+    },
+    {
+      "path": "research/phase-01.3/reviews/R13-STATE-RECHECK-agent-messages.json",
+      "sha256": "417010c040037661f9f68c3e4b29df05bf7e6e94041d4c29def4bd38e73d74ab"
+    },
+    {
+      "path": "research/phase-01.3/reviews/R13-STATE-RECHECK.json",
+      "sha256": "1aa05bcd9d0746ae168471559cd4ca0516eb9d88eab4b60b4b91cdf3fcc120bc"
+    },
+    {
+      "path": "research/phase-01.3/reviews/independent-review.md",
+      "sha256": "bbdb28528d88944aa3ba50ea7673be1f52e5d69f69112318f53fbe8312bd5bcc"
+    },
+    {
+      "path": "research/phase-01.3/reviews/review-disposition.md",
+      "sha256": "f88fefac1ef763579f0ee20f2447710c494e40877c88aeebfd6da5392dfac872"
+    },
+    {
+      "path": "research/phase-01.3/reviews/revision-record.json",
+      "sha256": "7b6a272350e94eb17b5186f82a5795e54ece1919ae3ac00962025aac4aa3242f"
+    },
+    {
+      "path": "research/phase-01.3/source-freeze.json",
+      "sha256": "7abcaa2c8c987f4ded4afa8ae9d3bd2a0d306e3c932df9f50230512b5de896e1"
+    },
+    {
+      "path": "docs/current-phase.md",
+      "sha256": "05ea4310d5ec3c1d58780b2372e11d35816683913b01b4cca54ab0f81a5cb5e8"
+    }
+  ]
+}

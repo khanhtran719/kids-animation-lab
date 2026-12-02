@@ -1,0 +1,55 @@
+{
+  "task_id": "R13-STATE-RECHECK",
+  "attempt": 1,
+  "start_utc": "2026-12-02T17:58:59.690848+00:00",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "attested_model": null,
+  "packet_path": "evidence/review-packets/R13-STATE-RECHECK.txt",
+  "packet_sha256": "63fc2c66e21f510fa5640c763a32bac59d952241c75403e75ef979ef80108953",
+  "packet_characters": 49949,
+  "timeout_seconds": 900,
+  "execution": "fresh ephemeral CLI; packet stdin; empty task directory; read-only; no tools/delegation instructed",
+  "output_soft_limit_tokens": 4500,
+  "exit_code": 0,
+  "end_utc": "2026-12-02T17:59:31.320429+00:00",
+  "elapsed_seconds": 31.629,
+  "completion_event": true,
+  "event_types": [
+    "thread.started",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "thread_ids": [
+    "01a237e8-e67b-7580-8c39-90657baf0848"
+  ],
+  "usage": [
+    {
+      "input_tokens": 43277,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 2433,
+      "reasoning_output_tokens": 0
+    }
+  ],
+  "item_types": [
+    "reasoning",
+    "agent_message"
+  ],
+  "agent_message_count": 1,
+  "output_sha256": "5cd7e26020776eed0b9516b389504cadc9784584c626497630110bf565ce27a1",
+  "output_matches_last_agent_message": true,
+  "raw_event_sha256": "06097b8a7936c28eec406f32ac43387be7b51346b068e2acf3235497d6757525",
+  "raw_stderr_sha256": "c23b5d78e1ece8fea1f3fbbc8e5a032fa9ee6f0eab8e3a3092ddf1e30722d068",
+  "service_errors": [],
+  "wall_interval_seconds": 31.629581,
+  "clock_limit": "Wall timestamp interval and process-monotonic elapsed may differ; neither is active labor or billing.",
+  "independent_output_accepted": true,
+  "payload_path": "reviews/R13-STATE-RECHECK.json",
+  "payload_sha256": "1aa05bcd9d0746ae168471559cd4ca0516eb9d88eab4b60b4b91cdf3fcc120bc",
+  "payload_extraction": "last_message",
+  "packet_soft_output_target_tokens": 1600,
+  "soft_target_note": "Launcher metadata retains 4500 global ceiling; packet-specific request is recorded separately, neither is hard enforcement.",
+  "soft_output_overrun": true
+}

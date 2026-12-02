@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-03",
+  "scope": "Final coordinator read-only delivery hash check, after validation receipt and closure integration; no new creative edits after exact-version review",
+  "manifest_sha256": "b36049cbe9297515e1f11cff64f5fa6c46e49d45c3b93bd2294c9eadce34aabb",
+  "all_manifest_entries_match": true,
+  "entries": 81,
+  "reviewed_payload_files_equal_commit": 44,
+  "reviewed_payload_commit": "e5b79cb0312b67345a5d6693fdac08f59ce465d7",
+  "self_excluded_from_manifest": true,
+  "checks": [
+    {
+      "path": "research/phase-01.3/README.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/audiovisual-review-rubric.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/audit-checks.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/baseline-preservation.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/execution-receipts/R13-HANDOFF-attempt-1.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/execution-receipts/R13-HANDOFF-attempt-2.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/execution-receipts/R13-RECHECK-attempt-1.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/execution-receipts/R13-STATE-RECHECK-attempt-1.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/input-inventory.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/profile-check.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/resource-usage.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/review-binding-validation.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/review-packets/R13-HANDOFF-index.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/review-packets/R13-HANDOFF.txt",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/review-packets/R13-RECHECK-index.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/review-packets/R13-RECHECK.txt",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/review-packets/R13-STATE-RECHECK-index.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/review-packets/R13-STATE-RECHECK.txt",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/source-manifest.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/source-tests.txt",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/upstream-closing-check.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/upstream-drift-check.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/upstream-source-excerpts.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/evidence/validation-summary.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/execution-plan.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/experiment-portfolio.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/fallback/EXP-AV03B-proposal.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/final-report.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/handoff-contract-v0.1.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/handoff-contract.schema.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/papercraft-capability-audit.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/phase-01.3.2-production-brief.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/README.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/adapted-sequence.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/beat-map.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/continuity-and-safety.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/creative-intent.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/experiment-protocol.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/handoff-manifest.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/performance-and-storyboard.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/production-requirements.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/requirements-index.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/source-reference.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV01/visual-comedy-design.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/README.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/adapted-sequence.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/beat-map.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/continuity-and-safety.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/creative-intent.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/emotional-performance-design.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/experiment-protocol.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/handoff-manifest.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/performance-and-storyboard.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/production-requirements.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/requirements-index.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV02/source-reference.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/README.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/adapted-sequence.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/beat-map.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/continuity-and-safety.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/creative-intent.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/experiment-protocol.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/handoff-manifest.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/performance-and-storyboard.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/production-requirements.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/requirements-index.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/source-reference.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/world-mechanic-specification.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/probes/EXP-AV03/world-state-transitions.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/production-feedback-contract.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/reviews/R13-HANDOFF-agent-messages.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/reviews/R13-HANDOFF.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/reviews/R13-RECHECK-agent-messages.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/reviews/R13-RECHECK.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/reviews/R13-STATE-RECHECK-agent-messages.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/reviews/R13-STATE-RECHECK.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/reviews/independent-review.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/reviews/review-disposition.md",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/reviews/revision-record.json",
+      "hash_matches": true
+    },
+    {
+      "path": "research/phase-01.3/source-freeze.json",
+      "hash_matches": true
+    },
+    {
+      "path": "docs/current-phase.md",
+      "hash_matches": true
+    }
+  ]
+}

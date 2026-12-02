@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-03",
+  "scope": "Coordinator checks exact packet-to-commit bindings, receipt input/output hashes and caps; not independent AV evaluation",
+  "checks": [
+    {
+      "check": "packet hash:R13-HANDOFF",
+      "status": "PASS"
+    },
+    {
+      "check": "context cap:R13-HANDOFF",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.2/ai-text-round-02/edited-stories/C01.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.2/ai-text-round-02/edited-stories/C06.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.2/ai-text-round-02/edited-stories/C05.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV01/adapted-sequence.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV01/beat-map.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV01/continuity-and-safety.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV01/creative-intent.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV01/experiment-protocol.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV01/handoff-manifest.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV01/performance-and-storyboard.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV01/production-requirements.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV01/visual-comedy-design.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV02/adapted-sequence.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV02/beat-map.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV02/continuity-and-safety.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV02/creative-intent.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV02/emotional-performance-design.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV02/experiment-protocol.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV02/handoff-manifest.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV02/performance-and-storyboard.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV02/production-requirements.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV03/adapted-sequence.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV03/beat-map.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV03/continuity-and-safety.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV03/creative-intent.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV03/experiment-protocol.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV03/handoff-manifest.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV03/performance-and-storyboard.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV03/production-requirements.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV03/world-mechanic-specification.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/probes/EXP-AV03/world-state-transitions.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/handoff-contract-v0.1.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/handoff-contract.schema.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/audiovisual-review-rubric.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/production-feedback-contract.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/papercraft-capability-audit.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/fallback/EXP-AV03B-proposal.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/evidence/profile-check.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-HANDOFF:research/phase-01.3/evidence/audit-checks.json",
+      "status": "PASS"
+    },
+    {
+      "check": "packet hash:R13-RECHECK",
+      "status": "PASS"
+    },
+    {
+      "check": "context cap:R13-RECHECK",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.2/ai-text-round-02/edited-stories/C05.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV01/adapted-sequence.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV01/creative-intent.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV01/production-requirements.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV01/continuity-and-safety.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV01/experiment-protocol.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV01/handoff-manifest.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV02/adapted-sequence.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV02/creative-intent.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV02/production-requirements.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV02/continuity-and-safety.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV02/experiment-protocol.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV02/handoff-manifest.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV03/adapted-sequence.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV03/beat-map.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV03/continuity-and-safety.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV03/creative-intent.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV03/experiment-protocol.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV03/handoff-manifest.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV03/performance-and-storyboard.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV03/production-requirements.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV03/world-mechanic-specification.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/probes/EXP-AV03/world-state-transitions.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/handoff-contract-v0.1.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/handoff-contract.schema.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/phase-01.3.2-production-brief.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/audiovisual-review-rubric.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/production-feedback-contract.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/papercraft-capability-audit.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-RECHECK:research/phase-01.3/reviews/revision-record.json",
+      "status": "PASS"
+    },
+    {
+      "check": "packet hash:R13-STATE-RECHECK",
+      "status": "PASS"
+    },
+    {
+      "check": "context cap:R13-STATE-RECHECK",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-STATE-RECHECK:research/phase-01.2/ai-text-round-02/edited-stories/C05.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-STATE-RECHECK:research/phase-01.3/probes/EXP-AV03/adapted-sequence.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-STATE-RECHECK:research/phase-01.3/probes/EXP-AV03/beat-map.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-STATE-RECHECK:research/phase-01.3/probes/EXP-AV03/world-mechanic-specification.md",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-STATE-RECHECK:research/phase-01.3/probes/EXP-AV03/world-state-transitions.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-STATE-RECHECK:research/phase-01.3/probes/EXP-AV03/source-reference.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-STATE-RECHECK:research/phase-01.3/probes/EXP-AV03/handoff-manifest.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-STATE-RECHECK:research/phase-01.3/probes/EXP-AV01/handoff-manifest.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-STATE-RECHECK:research/phase-01.3/probes/EXP-AV02/handoff-manifest.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-STATE-RECHECK:research/phase-01.3/reviews/revision-record.json",
+      "status": "PASS"
+    },
+    {
+      "check": "reviewed commit binding:R13-STATE-RECHECK:research/phase-01.3/handoff-contract-v0.1.md",
+      "status": "PASS"
+    },
+    {
+      "check": "receipt input:R13-HANDOFF-attempt-1.json",
+      "status": "PASS"
+    },
+    {
+      "check": "receipt input:R13-HANDOFF-attempt-2.json",
+      "status": "PASS"
+    },
+    {
+      "check": "receipt output:R13-HANDOFF-attempt-2.json",
+      "status": "PASS"
+    },
+    {
+      "check": "receipt input:R13-RECHECK-attempt-1.json",
+      "status": "PASS"
+    },
+    {
+      "check": "receipt output:R13-RECHECK-attempt-1.json",
+      "status": "PASS"
+    },
+    {
+      "check": "receipt input:R13-STATE-RECHECK-attempt-1.json",
+      "status": "PASS"
+    },
+    {
+      "check": "receipt output:R13-STATE-RECHECK-attempt-1.json",
+      "status": "PASS"
+    },
+    {
+      "check": "review caps",
+      "status": "PASS"
+    },
+    {
+      "check": "initial attempt cap",
+      "status": "PASS"
+    }
+  ],
+  "pass": 95,
+  "fail": 0
+}

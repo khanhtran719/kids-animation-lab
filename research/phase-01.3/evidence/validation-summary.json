@@ -2814,6 +2814,11 @@
       "detail": ""
     },
     {
+      "check": "world transition:W-T6b",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
       "check": "world transition:W-T7",
       "status": "PASS",
       "detail": ""
@@ -2825,6 +2830,96 @@
     },
     {
       "check": "no private paths:execution-plan.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:final-report.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:final-report.md:probes/EXP-AV01/adapted-sequence.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:final-report.md:probes/EXP-AV02/adapted-sequence.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:final-report.md:probes/EXP-AV03/adapted-sequence.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:final-report.md:probes/EXP-AV01/creative-intent.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:final-report.md:papercraft-capability-audit.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:final-report.md:production-feedback-contract.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:final-report.md:handoff-contract-v0.1.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:final-report.md:phase-01.3.2-production-brief.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:final-report.md:fallback/EXP-AV03B-proposal.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:final-report.md:reviews/independent-review.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:final-report.md:reviews/review-disposition.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:final-report.md:evidence/resource-usage.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:final-report.md:evidence/validation-summary.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:final-report.md:evidence/review-binding-validation.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:final-report.md:evidence/package-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:final-report.md:evidence/upstream-closing-check.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:final-report.md:phase-01.3.2-production-brief.md",
       "status": "PASS",
       "detail": ""
     },
@@ -2910,6 +3005,121 @@
     },
     {
       "check": "no private paths:handoff-contract.schema.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:probes/EXP-AV01/adapted-sequence.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:probes/EXP-AV01/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:probes/EXP-AV02/adapted-sequence.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:probes/EXP-AV02/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:probes/EXP-AV03/adapted-sequence.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:probes/EXP-AV03/README.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:final-report.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:phase-01.3.2-production-brief.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:papercraft-capability-audit.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:experiment-portfolio.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:handoff-contract-v0.1.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:handoff-contract.schema.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:audiovisual-review-rubric.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:production-feedback-contract.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:fallback/EXP-AV03B-proposal.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:source-freeze.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:execution-plan.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:evidence/validation-summary.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:evidence/resource-usage.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:reviews/independent-review.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:reviews/review-disposition.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:README.md:evidence/package-manifest.json",
       "status": "PASS",
       "detail": ""
     },
@@ -3589,12 +3799,32 @@
       "detail": ""
     },
     {
+      "check": "JSON parse:evidence/package-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/package-manifest.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
       "check": "JSON parse:evidence/input-inventory.json",
       "status": "PASS",
       "detail": ""
     },
     {
       "check": "no private paths:evidence/input-inventory.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:evidence/review-binding-validation.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/review-binding-validation.json",
       "status": "PASS",
       "detail": ""
     },
@@ -3629,7 +3859,27 @@
       "detail": ""
     },
     {
+      "check": "JSON parse:evidence/resource-usage.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/resource-usage.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
       "check": "no private paths:evidence/upstream-source-excerpts.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:evidence/upstream-closing-check.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/upstream-closing-check.json",
       "status": "PASS",
       "detail": ""
     },
@@ -3639,7 +3889,257 @@
       "detail": ""
     },
     {
+      "check": "JSON parse:evidence/validation-summary.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/validation-summary.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/review-packets/R13-HANDOFF.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/review-packets/R13-STATE-RECHECK.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/review-packets/R13-RECHECK.txt",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:evidence/review-packets/R13-HANDOFF-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/review-packets/R13-HANDOFF-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:evidence/review-packets/R13-STATE-RECHECK-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/review-packets/R13-STATE-RECHECK-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:evidence/review-packets/R13-RECHECK-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/review-packets/R13-RECHECK-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:evidence/execution-receipts/R13-HANDOFF-attempt-2.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/execution-receipts/R13-HANDOFF-attempt-2.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:evidence/execution-receipts/R13-STATE-RECHECK-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/execution-receipts/R13-STATE-RECHECK-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:evidence/execution-receipts/R13-RECHECK-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/execution-receipts/R13-RECHECK-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:evidence/execution-receipts/R13-HANDOFF-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:evidence/execution-receipts/R13-HANDOFF-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
       "check": "no private paths:fallback/EXP-AV03B-proposal.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:reviews/R13-RECHECK.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:reviews/R13-RECHECK.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:reviews/independent-review.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:reviews/independent-review.md:../evidence/review-packets/R13-HANDOFF-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:reviews/independent-review.md:../evidence/execution-receipts/R13-HANDOFF-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:reviews/independent-review.md:../evidence/execution-receipts/R13-HANDOFF-attempt-2.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:reviews/independent-review.md:R13-HANDOFF.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:reviews/independent-review.md:R13-HANDOFF-agent-messages.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:reviews/independent-review.md:../evidence/resource-usage.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:reviews/independent-review.md:revision-record.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:reviews/independent-review.md:R13-RECHECK.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:reviews/independent-review.md:../evidence/execution-receipts/R13-RECHECK-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:reviews/independent-review.md:../evidence/review-packets/R13-RECHECK-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:reviews/independent-review.md:R13-STATE-RECHECK.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:reviews/independent-review.md:../evidence/execution-receipts/R13-STATE-RECHECK-attempt-1.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:reviews/independent-review.md:../evidence/review-packets/R13-STATE-RECHECK-index.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:reviews/R13-STATE-RECHECK-agent-messages.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:reviews/R13-STATE-RECHECK-agent-messages.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:reviews/R13-RECHECK-agent-messages.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:reviews/R13-RECHECK-agent-messages.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:reviews/R13-HANDOFF-agent-messages.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:reviews/R13-HANDOFF-agent-messages.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:reviews/review-disposition.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:reviews/review-disposition.md:independent-review.md",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "local link:reviews/review-disposition.md:revision-record.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:reviews/revision-record.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:reviews/revision-record.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:reviews/R13-HANDOFF.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:reviews/R13-HANDOFF.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "JSON parse:reviews/R13-STATE-RECHECK.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no private paths:reviews/R13-STATE-RECHECK.json",
       "status": "PASS",
       "detail": ""
     },
@@ -3649,7 +4149,7 @@
       "detail": ""
     }
   ],
-  "pass": 729,
+  "pass": 829,
   "fail": 0,
   "not_run": [
     "Animation render",
