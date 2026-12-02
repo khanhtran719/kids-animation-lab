@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-02",
+  "scope": "Một fresh ephemeral CLI execution riêng, so sánh văn bản che edition labels. Không human/audience validation; coordinator đã biết lịch sử.",
+  "attempts": [
+    {
+      "attempt": 1,
+      "task_id": "V3-COMPARATIVE",
+      "start_utc": "2026-12-02T09:39:36.880812+00:00",
+      "requested_model": "gpt-6.1-sol",
+      "requested_effort": "high",
+      "packet_characters": 28767,
+      "input_sha256": "b5a363054e6d22f3e7db5f5962475e8bfa21697324f40c12372eeb95d85e306c",
+      "timeout_seconds": 900,
+      "execution_mode": "fresh ephemeral CLI, inner sandbox read-only, packet-only instruction",
+      "exit_code": 0,
+      "end_utc": "2026-12-02T09:41:56.188717+00:00",
+      "elapsed_seconds": 139.307,
+      "event_types": [
+        "thread.started",
+        "turn.started",
+        "item.completed",
+        "turn.completed"
+      ],
+      "completion_event": true,
+      "thread_ids": [
+        "01a2361f-b468-7963-aaf1-3f23d6a7d979"
+      ],
+      "usage": [
+        {
+          "input_tokens": 37639,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 6645,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "observed_item_types": [
+        "reasoning",
+        "agent_message"
+      ],
+      "attested_model": null,
+      "output_sha256": "878bcc14c23774f5f3e1ee70f297fb9b8c692fef7af67a81a5e11f9cb30af9ce",
+      "raw_event_sha256": "676bc9b2ee59c5d74c1203adb0bc942f159ddccc8d604053f89ed9030303c9f8",
+      "raw_stderr_sha256": "392b22faf8d93e909bdf6198dad960dd7abebd40d7ea06af11210d157bd9a2eb"
+    }
+  ],
+  "packet_path": "reviews/packets/V3-COMPARATIVE.txt",
+  "output_path": "reviews/V3-COMPARATIVE.md",
+  "condition_map_path": "reviews/condition-map.json",
+  "candidate_freeze_path": "candidate-freeze.json",
+  "candidate_unchanged_after_review": true,
+  "runtime_evidence": {
+    "completion_and_exit_checked": true,
+    "final_agent_message_equals_saved_output": true,
+    "observed_tool_calls": 0,
+    "interpretation": "Events có reasoning/agent_message, không tool-call item. Packet không chứa lịch sử review hoặc mapping; không attested model từ events.",
+    "raw_logs_committed": false,
+    "raw_log_availability": "Temporary local execution records; hashes retained, not a permanent transcript archive."
+  },
+  "budget": {
+    "completed": 1,
+    "attempts": 1,
+    "completed_cap": 2,
+    "attempts_cap": 3,
+    "packet_characters_actual": 28767,
+    "packet_character_cap": 45000,
+    "aggregate_characters_actual": 28767,
+    "aggregate_character_cap": 110000,
+    "elapsed_seconds_actual": 139.307,
+    "timeout_seconds": 900,
+    "reported_output_tokens": 6645,
+    "requested_output_tokens_soft_cap": 5000,
+    "soft_limit_exceeded": true,
+    "note": "Usage output_tokens do runtime báo là 6645, vượt yêu cầu mềm 5000; không cắt/sửa output. Các cap cứng đạt. Không suy chi phí tiền hoặc thời gian lao động từ usage/elapsed.",
+    "reserved_second_execution": "NOT_USED; không có substantive change hoặc serious regression cần recheck."
+  },
+  "review_scope_acceptance": "Complete eight-pair response with locators, preferences/mixed/identical, minor concerns, serious-regression conclusion and limits. Đây là kiểm completeness của coordinator, không human acceptance."
+}

@@ -1,0 +1,132 @@
+{
+  "checked_date": "2026-12-02",
+  "checked_utc": "2026-12-02T09:46:34.443632+00:00",
+  "checker": "coordinator; static verification, not independent creative review",
+  "baseline_head": "459e864f16b11f8f8089e1c4e40edabece43ee49",
+  "status": "PASS",
+  "checks": {
+    "preservation": {
+      "status": "PASS",
+      "tracked_baseline_files": 254,
+      "unchanged": 253,
+      "authorized_modified": [
+        "docs/current-phase.md"
+      ],
+      "historical_sections_in_current_phase_preserved_verbatim": true,
+      "baseline_hashes_matched_git_source_head": true,
+      "new_files_scoped_to_revision_v3": true,
+      "upstream_reaudit": "NOT_RUN; this editorial task made no upstream edits; no whole-upstream preservation claim"
+    },
+    "candidate_freeze": "PASS: all five frozen artifact hashes, eight per-story hashes/counts and source v2 hash",
+    "revision_replay": {
+      "status": "PASS",
+      "changes": 13,
+      "replacements": 12,
+      "deletions": 1,
+      "changed_stories": [
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "unchanged_stories": [
+        "S01",
+        "S02"
+      ],
+      "post_review_changes": 0
+    },
+    "comparison_packet": "PASS: 16 full-text sides match v2/v3 mapping, balanced edition placement, eight raw preferences mapped",
+    "preference_summary": {
+      "prefer_v3": 5,
+      "mixed": [
+        "S04"
+      ],
+      "identical": [
+        "S01",
+        "S02"
+      ],
+      "prefer_v2": 0,
+      "scope": "one AI execution, four premises, editorial judgment only"
+    },
+    "human_packets": "PASS: both titles/paragraphs equal exact v3; hash and order bindings match; not sent",
+    "independent_execution": "PASS: exit/completion, raw final message equality verified on copy; input/output/raw-log hashes matched; model not attested",
+    "json_files_parsed": 5,
+    "local_markdown_links_resolved": 67,
+    "privacy_scan": "PASS for absolute home/temp paths in scoped files; raw logs excluded",
+    "whitespace": "PASS for trailing spaces/extra terminal blank lines and tracked git diff --check; raw reviewer output intentionally has no final newline",
+    "not_run": [
+      "human reading",
+      "audience study",
+      "spoken-English audition",
+      "AV/render/rig check",
+      "new rights clearance",
+      "Round02",
+      "production"
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "research/phase-01.2/ai-text-round-01/revision-v3/README.md",
+      "sha256": "5aee9702d1e60dcf4ea022daf4c1c043bd21358eab14ca7d6673f16d237ea2d7"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/revision-v3/candidate-freeze.json",
+      "sha256": "81f08daa44cd20309e3394fe86c73960fd1a465f1bcde943b0bfafe8f5bf8260"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/revision-v3/changes-for-reader.md",
+      "sha256": "8ea6535f213d8a24d0569eaf2094f90b4cecc5132b51d91d13c6a9eadec953f1"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/revision-v3/human-reading/R1-reading-packet-v3.md",
+      "sha256": "11c0ccd8d9ae4288d8cdbe94094416482968dd60239dd6e520060c7e9a5d435e"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/revision-v3/human-reading/R2-reading-packet-v3.md",
+      "sha256": "50f2f85f59df3c18203e8436cb1cb3d1f29de3b9cf37361fe3e1f9534bff8d13"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/revision-v3/human-reading/packet-bindings.json",
+      "sha256": "9ae4263ae43eaed05044591cf781022e00c22e33f151f9e9dd553d976faeb008"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/revision-v3/review-disposition.md",
+      "sha256": "dcf00f3132019338d86a3b9fb374a6a22d46b7b1fbc9cf2bb4d0102256b2bb10"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/revision-v3/reviews/V3-COMPARATIVE.md",
+      "sha256": "878bcc14c23774f5f3e1ee70f297fb9b8c692fef7af67a81a5e11f9cb30af9ce"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/revision-v3/reviews/condition-map.json",
+      "sha256": "8abcd3c0b78178b48acdc97bdae063079a00fa3095a7627f53dd1c03cc9f7796"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/revision-v3/reviews/execution-receipt.json",
+      "sha256": "a5b19cbe90ffdfdee0db8c86aaa784453cf35d4c00320adbe37a51063a2bd676"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/revision-v3/reviews/packets/V3-COMPARATIVE.txt",
+      "sha256": "b5a363054e6d22f3e7db5f5962475e8bfa21697324f40c12372eeb95d85e306c"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/revision-v3/revision-record.json",
+      "sha256": "e030e36d1a494c11a482163c7178a732569317f923138046a6bfa2e0bec5ac41"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/revision-v3/scope-and-editorial-decisions.md",
+      "sha256": "4f6b4fe4ccd1200d9c4c94270acbffe0a02841df86a902b9a08ca8016f42a2ff"
+    },
+    {
+      "path": "research/phase-01.2/ai-text-round-01/revision-v3/stories-v3.md",
+      "sha256": "00d739e192a410cb7f1361aabfdd58e57992b1932d1355abcaef8f1e5e88f6d4"
+    },
+    {
+      "path": "docs/current-phase.md",
+      "sha256": "52c6f46f125c00fffebf14c404493c1b1ef13a95d7712b930238f442894641ce"
+    }
+  ],
+  "manifest_scope": "All scoped deliverable files plus current-phase, excluding this self-referential validation record. Git staged diff check and commit are later closure actions."
+}

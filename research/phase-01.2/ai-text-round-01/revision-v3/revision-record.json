@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-02",
+  "source_head": "459e864f16b11f8f8089e1c4e40edabece43ee49",
+  "source_path": "../stories-v2.md",
+  "source_sha256": "ab67a6cd14e95f11e280eebf3f359d3442e427d551127fd964f739ceddc4ea99",
+  "author": "coordinator; author of earlier versions; not independent or blind",
+  "scope": "AUTHORIZED EDITORIAL REVISION; not Round02 or replicated EXP002/004",
+  "changes": [
+    {
+      "story_id": "S03",
+      "paragraph_id": "P01",
+      "before": "Nia had made a little dance: two sideways steps, a turn of the hands and a bow. Nia and Sol moved the chairs aside to leave a clear space. Sol sat nearby, smiling.",
+      "after": "Nia had made a little dance: two sideways steps, a sweep of both hands overhead and a bow. Nia and Sol moved the chairs aside to leave a clear space. Sol sat nearby, smiling.",
+      "operation": "replace",
+      "reason": "Cụ thể silhouette của động tác thay turn of hands mơ hồ; không thay mục tiêu hoặc bố cục dance.",
+      "source": "../creative-review/improvement-plan.md — W05; ../creative-review/review-executions/CR01-CRAFT.md — S03",
+      "expected_benefit_class": "HYPOTHESIS",
+      "tradeoff": "Đổi choreography từ hand turn sang arm sweep; không còn giữ exact action seed của experiment, khả năng rig chưa probe."
+    },
+    {
+      "story_id": "S03",
+      "paragraph_id": "P03",
+      "before": "Nia took the first step, then the second. Before the bow, Sol gave an enthusiastic clap. Nia stopped with both hands halfway through their turn. Sol’s hands stopped too.",
+      "after": "Nia took the first step, then the second. Before the bow, Sol gave an enthusiastic clap. Nia stopped with both hands halfway up. Sol’s hands stopped too.",
+      "operation": "replace",
+      "reason": "Đồng bộ interruption với động tác được mô tả ở P01.",
+      "source": "../creative-review/improvement-plan.md — W05",
+      "expected_benefit_class": "HYPOTHESIS",
+      "tradeoff": "Không suy timing thực từ lời kể; cần giữ rõ clap tới trước bow khi chuyển thể."
+    },
+    {
+      "story_id": "S03",
+      "paragraph_id": "P09",
+      "before": "Two small steps. A turn of the hands. This time Nia finished the bow. Sol touched two fingertips to the other palm, making the smallest clap they could manage. Nia looked up and smiled.",
+      "after": "Two small steps. Both hands swept up. This time Nia finished the bow. Sol touched two fingertips to the other palm, making the smallest clap they could manage. Nia looked up and smiled.",
+      "operation": "replace",
+      "reason": "Hoàn tất cùng động tác đã setup; giữ tiny clap và emotional response.",
+      "source": "../creative-review/improvement-plan.md — W05",
+      "expected_benefit_class": "HYPOTHESIS",
+      "tradeoff": "Exact fingertip demand vẫn chưa có bằng chứng render; không giảm vấn đề kỹ thuật bằng đổi prose."
+    },
+    {
+      "story_id": "S08",
+      "paragraph_id": "P01",
+      "before": "Nia had made a little dance: two sideways steps, a turn of the hands and a bow. Nia and Sol moved the chairs aside to leave a clear space. Sol sat nearby, smiling.",
+      "after": "Nia had made a little dance: two sideways steps, a sweep of both hands overhead and a bow. Nia and Sol moved the chairs aside to leave a clear space. Sol sat nearby, smiling.",
+      "operation": "replace",
+      "reason": "Cụ thể silhouette của động tác thay turn of hands mơ hồ; không thay mục tiêu hoặc bố cục dance.",
+      "source": "../creative-review/improvement-plan.md — W05; ../creative-review/review-executions/CR01-CRAFT.md — S08",
+      "expected_benefit_class": "HYPOTHESIS",
+      "tradeoff": "Đổi choreography từ hand turn sang arm sweep; không còn giữ exact action seed của experiment, khả năng rig chưa probe."
+    },
+    {
+      "story_id": "S08",
+      "paragraph_id": "P03",
+      "before": "Nia took the first step, then the second. Before the bow, Sol gave an enthusiastic clap. Nia stopped with both hands halfway through their turn. Sol’s hands stopped too.",
+      "after": "Nia took the first step, then the second. Before the bow, Sol gave an enthusiastic clap. Nia stopped with both hands halfway up. Sol’s hands stopped too.",
+      "operation": "replace",
+      "reason": "Đồng bộ interruption với động tác được mô tả ở P01.",
+      "source": "../creative-review/improvement-plan.md — W05",
+      "expected_benefit_class": "HYPOTHESIS",
+      "tradeoff": "Không suy timing thực từ lời kể; cần giữ rõ clap tới trước bow khi chuyển thể."
+    },
+    {
+      "story_id": "S08",
+      "paragraph_id": "P09",
+      "before": "Two small steps. A turn of the hands. This time Nia finished the bow. Sol touched two fingertips to the other palm, making the smallest clap they could manage. Nia looked up and smiled.",
+      "after": "Two small steps. Both hands swept up. This time Nia finished the bow. Sol touched two fingertips to the other palm, making the smallest clap they could manage. Nia looked up and smiled.",
+      "operation": "replace",
+      "reason": "Hoàn tất cùng động tác đã setup; giữ tiny clap và emotional response.",
+      "source": "../creative-review/improvement-plan.md — W05",
+      "expected_benefit_class": "HYPOTHESIS",
+      "tradeoff": "Exact fingertip demand vẫn chưa có bằng chứng render; không giảm vấn đề kỹ thuật bằng đổi prose."
+    },
+    {
+      "story_id": "S08",
+      "paragraph_id": "P10",
+      "before": "“Was that all right?” asked Sol. “That was lovely,” said Nia.",
+      "after": "“Quiet enough?” asked Sol. “That was lovely,” said Nia.",
+      "operation": "replace",
+      "reason": "Thay một câu hỏi đúng/sai chung bằng kiểm tra cường độ cụ thể; giữ vulnerability ở P04 và warmth P06/P08.",
+      "source": "../creative-review/improvement-plan.md — W03; ../creative-review/findings-reconciliation.md — RT04/RT12",
+      "expected_benefit_class": "HYPOTHESIS",
+      "tradeoff": "Ít general reassurance hơn; không áp E03 để tránh làm S08 gần như S03."
+    },
+    {
+      "story_id": "S04",
+      "paragraph_id": "P03",
+      "before": "Tess wanted to put the pencils away. Milo wanted another few minutes of drawing together. Each time Tess reached for the pencil, Milo found a small blank space that needed something.",
+      "after": "Tess slid the pencil box beside the page. Each time Tess reached for the blue pencil, Milo found another small space for a cloud.",
+      "operation": "replace",
+      "reason": "Cho thấy trì hoãn bằng hành động; để P05 nói ý muốn tiếp tục ở bên nhau.",
+      "source": "../creative-review/improvement-plan.md — W01; ../creative-review/findings-reconciliation.md — RT12",
+      "expected_benefit_class": "HYPOTHESIS",
+      "tradeoff": "V2 phân biệt desire tốt hơn ngay ở đây; v3 có thể khiến Milo giống perfectionist trước P05. Phải giữ câu giải thích ở P05."
+    },
+    {
+      "story_id": "S04",
+      "paragraph_id": "P08",
+      "before": "They turned their finished sky face up again. Milo pointed to the little blue dot. “What about that?” Tess looked closely. “A very faraway bird?” Milo gave it two tiny wings, then closed the pencil box.",
+      "after": "They turned their finished sky face up again. Milo pointed to the little blue dot. “What about that?” Tess looked closely. “A very faraway bird?” Milo took out the blue pencil, gave the dot two tiny wings, then put it away and closed the box.",
+      "operation": "replace",
+      "reason": "Một chuỗi retrieval–mark–put away ngắn, giữ choice cất bút P07 và dot payoff; ellipsis v2 không bị coi là lỗi.",
+      "source": "../creative-review/improvement-plan.md — W04; ../creative-review/findings-reconciliation.md — RT10",
+      "expected_benefit_class": "HYPOTHESIS",
+      "tradeoff": "Nhiều thao tác hơn bản v2; chỉ đáng giữ nếu không làm chậm prose. Không yêu cầu Tess vẽ tiếp."
+    },
+    {
+      "story_id": "S04",
+      "paragraph_id": "P09",
+      "before": "They carried the picture to the shelf together. Milo kept one hand under the page so it would not curl. Tess kept the other side steady. Their sky was finished. On the way out, they argued cheerfully about whether tomorrow’s sea should have one enormous wave or lots of little ones.",
+      "after": "They carried the picture to the shelf together. Milo kept one hand under the page so it would not curl. Tess kept the other side steady. On the way out, they argued cheerfully about whether tomorrow’s sea should have one enormous wave or lots of little ones.",
+      "operation": "replace",
+      "reason": "Bỏ một câu xác nhận sky finished đã được hình/lời nói trước đó; giữ shared carrying và future play.",
+      "source": "../creative-review/findings-reconciliation.md — RT02/RT12; ../creative-review/review-executions/CR01-REDTEAM.md — ranking S04",
+      "expected_benefit_class": "HYPOTHESIS",
+      "tradeoff": "Bớt narrator closure; vẫn có thể người đọc thích nhịp xác nhận của v2."
+    },
+    {
+      "story_id": "S05",
+      "paragraph_id": "P02",
+      "before": "“You can look first,” said Lio. “You first,” said Peb.",
+      "after": "“You can look first,” said Lio. “After you,” said Peb.",
+      "operation": "replace",
+      "reason": "Thiết lập phrase cho callback P12, giữ Lio direct voice và action comedy.",
+      "source": "../creative-review/improvement-plan.md — W02; ../creative-review/targeted-revision-examples.md — E02",
+      "expected_benefit_class": "HYPOTHESIS",
+      "tradeoff": "Gần S02 hơn; semantic callback v2 vốn hợp lệ. Không gọi v3 natural hơn chỉ vì chọn phrase này."
+    },
+    {
+      "story_id": "S06",
+      "paragraph_id": "P09",
+      "before": "“Do I have to keep my hand there forever?” Nori asked. Bram pointed at the drawing. “Only that one.” Nori waved the free hand. The little hand on the page kept the hat politely open.",
+      "after": "“Do I have to keep my hand there forever?” Nori asked. Bram pointed at the drawing. “Only that one.” Nori waved. The little hand on the page kept the hat politely open.",
+      "operation": "replace",
+      "reason": "Bỏ free hand sau khi arm đã lowered; giữ contrast tay thật/tay trên portrait.",
+      "source": "../creative-review/targeted-revision-examples.md — E04; ../creative-review/findings-reconciliation.md — RT10",
+      "expected_benefit_class": "HYPOTHESIS",
+      "tradeoff": "Mất cue chọn tay cho choreography; original có cách đọc hợp lệ nên không gọi sửa lỗi blocking."
+    },
+    {
+      "story_id": "S07",
+      "paragraph_id": "P09",
+      "before": "They left the picture on the shelf. There was nothing more to add today. The empty back was waiting, and Milo already knew which pencil to ask for first.",
+      "after": null,
+      "operation": "delete",
+      "reason": "Kết ở image cloud practising boat và nụ cười; không đóng cảnh thêm lần nữa.",
+      "source": "../creative-review/improvement-plan.md — W06; ../creative-review/targeted-revision-examples.md — E07",
+      "expected_benefit_class": "HYPOTHESIS",
+      "tradeoff": "Mất explicit departure và anticipation về cây bút ngày mai. P07 đã đặt tranh/cất hộp, P08 giữ tương lai qua image."
+    }
+  ],
+  "retained_unchanged": [
+    {
+      "story_id": "S01",
+      "reason": "Giữ dry chin joke, viewpoint comedy và Bram-led solution; không thêm gesture/agency chỉ để tạo khác biệt."
+    },
+    {
+      "story_id": "S02",
+      "reason": "Exact callback và courtesy choreography đã có; không tự thêm vật lý hộp vào prose để giả solved."
+    }
+  ],
+  "post_review_changes": []
+}

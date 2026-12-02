@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-02",
+  "frozen_utc": "2026-12-02T09:38:13.573397+00:00",
+  "source_head": "459e864f16b11f8f8089e1c4e40edabece43ee49",
+  "stage": "CANDIDATE_FROZEN_BEFORE_INDEPENDENT_REVIEW",
+  "artifacts": [
+    {
+      "path": "stories-v3.md",
+      "sha256": "00d739e192a410cb7f1361aabfdd58e57992b1932d1355abcaef8f1e5e88f6d4"
+    },
+    {
+      "path": "scope-and-editorial-decisions.md",
+      "sha256": "4f6b4fe4ccd1200d9c4c94270acbffe0a02841df86a902b9a08ca8016f42a2ff"
+    },
+    {
+      "path": "revision-record.json",
+      "sha256": "e030e36d1a494c11a482163c7178a732569317f923138046a6bfa2e0bec5ac41"
+    },
+    {
+      "path": "reviews/packets/V3-COMPARATIVE.txt",
+      "sha256": "b5a363054e6d22f3e7db5f5962475e8bfa21697324f40c12372eeb95d85e306c"
+    },
+    {
+      "path": "reviews/condition-map.json",
+      "sha256": "8abcd3c0b78178b48acdc97bdae063079a00fa3095a7627f53dd1c03cc9f7796"
+    }
+  ],
+  "stories": [
+    {
+      "id": "S01",
+      "title": "The Hat in the Picture",
+      "paragraph_count": 9,
+      "text_sha256": "4f526a2bd738613841a56b9af1b52de6ae9f782a32fc0b819d689441ee10c1fe",
+      "changed_from_v2": false,
+      "word_count_whitespace": 266
+    },
+    {
+      "id": "S02",
+      "title": "After You!",
+      "paragraph_count": 13,
+      "text_sha256": "f486f6bf1f5e63a80568eba4205303ac8822ebb1d65c2d7f20cdf60bb7978e7b",
+      "changed_from_v2": false,
+      "word_count_whitespace": 278
+    },
+    {
+      "id": "S03",
+      "title": "The Quiet Cheer",
+      "paragraph_count": 13,
+      "text_sha256": "f891a8272f443eb27dba866a1fc2f296ab22bba1c1937792cba161206da570dd",
+      "changed_from_v2": true,
+      "word_count_whitespace": 249
+    },
+    {
+      "id": "S04",
+      "title": "One More Cloud",
+      "paragraph_count": 9,
+      "text_sha256": "a8f57639c97a0c16b28dd38156ea8b490e5da74ac8bb2c51d0ff6da3722d0328",
+      "changed_from_v2": true,
+      "word_count_whitespace": 286
+    },
+    {
+      "id": "S05",
+      "title": "After You!",
+      "paragraph_count": 13,
+      "text_sha256": "c0b80cad88c8250708a39bb57ef1d89213485d1f316b5bd477906684e61b3fdf",
+      "changed_from_v2": true,
+      "word_count_whitespace": 274
+    },
+    {
+      "id": "S06",
+      "title": "The Hat in the Picture",
+      "paragraph_count": 9,
+      "text_sha256": "04043e8557c1ea8a4bbb7b2d245b2a006d40bb80d5e829ef4b13a8adfec24291",
+      "changed_from_v2": true,
+      "word_count_whitespace": 268
+    },
+    {
+      "id": "S07",
+      "title": "One More Cloud",
+      "paragraph_count": 8,
+      "text_sha256": "a981007da9bf1c1d6fab2abdd1b122150bbb52047ae66ea0e7fa312e616a86cf",
+      "changed_from_v2": true,
+      "word_count_whitespace": 256
+    },
+    {
+      "id": "S08",
+      "title": "The Quiet Cheer",
+      "paragraph_count": 13,
+      "text_sha256": "ad105b1b6d88c46e9b2c4ece640717f1ab1b31d92dc17ec185a7ecb01417f0e8",
+      "changed_from_v2": true,
+      "word_count_whitespace": 271
+    }
+  ],
+  "packet_characters": 28767,
+  "not_claimed": [
+    "measured equal effort",
+    "controlled experiment replication",
+    "human or audience validation",
+    "Round02 execution"
+  ]
+}

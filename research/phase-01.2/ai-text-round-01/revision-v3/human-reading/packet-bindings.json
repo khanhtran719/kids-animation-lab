@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-02",
+  "source": "stories-v3.md",
+  "source_sha256": "00d739e192a410cb7f1361aabfdd58e57992b1932d1355abcaef8f1e5e88f6d4",
+  "packets": [
+    {
+      "reader_alias": "R1",
+      "path": "human-reading/R1-reading-packet-v3.md",
+      "sha256": "11c0ccd8d9ae4288d8cdbe94094416482968dd60239dd6e520060c7e9a5d435e",
+      "order": [
+        "S02",
+        "S07",
+        "S01",
+        "S08",
+        "S05",
+        "S04",
+        "S06",
+        "S03"
+      ],
+      "all_story_titles_and_paragraphs_equal_v3": true
+    },
+    {
+      "reader_alias": "R2",
+      "path": "human-reading/R2-reading-packet-v3.md",
+      "sha256": "50f2f85f59df3c18203e8436cb1cb3d1f29de3b9cf37361fe3e1f9534bff8d13",
+      "order": [
+        "S03",
+        "S06",
+        "S04",
+        "S05",
+        "S08",
+        "S01",
+        "S07",
+        "S02"
+      ],
+      "all_story_titles_and_paragraphs_equal_v3": true
+    }
+  ],
+  "status": "PREPARED_NOT_SENT_NO_HUMAN_FEEDBACK",
+  "scope": "Human editorial packets, not audience experiment or staffing commitment"
+}

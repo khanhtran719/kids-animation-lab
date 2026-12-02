@@ -1,0 +1,210 @@
+# Truyện ngắn v3 — đọc và góp ý
+
+Đây là tám bản truyện tiếng Anh thuộc bốn câu chuyện, mỗi câu chuyện có hai cách viết. Hai bản cùng tên là các lựa chọn khác nhau, không phải phần trước/phần sau. Đối tượng dự kiến là trẻ 5–7 tuổi đã hiểu tiếng Anh sinh hoạt; chưa kiểm chứng mức phù hợp hoặc phản ứng của trẻ.
+
+Bạn chỉ cần đọc riêng và ghi nhận xét bằng chữ, tiếng Việt hoặc tiếng Anh. Không cần gửi voice, thu âm, diễn xuất, tên thật hay thông tin cá nhân. Ghi cảm nhận trước khi xem ý kiến người khác. Chỉ đọc phạm vi bạn có thể, nộp cả phần chưa chọn được; không cần cố khen hoặc chê.
+
+Với từng bản Sxx:
+
+1. Nhân vật muốn gì, chọn gì và chuyện kết thúc ra sao? Kể lại điều bạn hiểu bằng 1–2 câu.
+2. Đoạn nào đáng nhớ, thú vị hoặc buồn cười? Có thể trả lời “không có”. Đoạn nào nhạt, khó hiểu hoặc khó hình dung? Dẫn Pxx nếu được.
+3. Câu tiếng Anh nào không tự nhiên hoặc khó hiểu? Nếu có, dẫn câu và gợi ý; nếu không có hoặc bạn không tự tin đánh giá tiếng Anh, ghi đúng như vậy.
+4. Có chi tiết nào khiến bạn băn khoăn về cách đối xử, an toàn hoặc giống tác phẩm đã biết? Nêu chi tiết, không cần tự kết luận phù hợp trẻ hoặc quyền sử dụng.
+
+Sau khi ghi nhận xét từng bản, với hai bản cùng tên: thích bản nào hơn, thích mỗi bản một phần, hoặc chưa chọn được? Nêu lý do; giữ ghi chú đầu tiên nếu đổi ý sau so sánh. Đây là cảm nhận người lớn về văn bản, không đại diện trẻ em.
+
+Nếu tự chọn đọc thành tiếng để góp ý spoken English, ghi rõ câu đã đọc và chỗ vấp; việc này không bắt buộc và không cần gửi bản thu. Không gọi việc chỉ đọc thầm là kiểm tra diễn xuất/âm thanh. Ghi phạm vi đã đọc và loại góp ý của bạn, không thông tin trẻ.
+
+Mẫu trả lời: **Sxx / Pxx → điều tôi hiểu hoặc cảm nhận → lý do → gợi ý nếu có.** Packet không chứa điểm AI, mapping điều kiện hoặc ý tác giả.
+
+---
+
+## S03 — The Quiet Cheer
+
+**P01** Nia had made a little dance: two sideways steps, a sweep of both hands overhead and a bow. Nia and Sol moved the chairs aside to leave a clear space. Sol sat nearby, smiling.
+
+**P02** “Will you watch my dance?” asked Nia. “Yes!” said Sol.
+
+**P03** Nia took the first step, then the second. Before the bow, Sol gave an enthusiastic clap. Nia stopped with both hands halfway up. Sol’s hands stopped too.
+
+**P04** “Too soon?” asked Sol. “I still had my bow to do,” said Nia.
+
+**P05** Nia lowered both hands. Sol began to stand. Nia gestured towards Sol’s chair.
+
+**P06** “Stay and watch,” said Nia. “Wait for my bow. Then a little clap?” “A little clap, after the bow,” said Sol.
+
+**P07** Sol sat down again and rested both hands on their knees. Nia glanced at those waiting hands, then chose a place to start.
+
+**P08** “Ready?” asked Nia. “Ready,” said Sol.
+
+**P09** Two small steps. Both hands swept up. This time Nia finished the bow. Sol touched two fingertips to the other palm, making the smallest clap they could manage. Nia looked up and smiled.
+
+**P10** “Like that?” asked Sol. “Just like that,” said Nia.
+
+**P11** Sol spread both hands wide to show how much cheering was still tucked away. Nia laughed and returned to the starting place.
+
+**P12** “I’ll try again. A bigger clap this time?” said Nia. “After the bow?” asked Sol. “After the bow,” said Nia.
+
+**P13** Sol settled back into the seat. The waiting hands stayed on the knees. Nia began the first step.
+
+## S06 — The Hat in the Picture
+
+**P01** Bram set a sheet of paper in front of Nori. “A portrait,” said Bram. “With your hat?” Nori pulled the broad paper hat onto their head. Its familiar bent corner stuck up at one side. “Especially my hat.”
+
+**P02** Bram lifted the pencil. The brim hid both of Nori’s eyes. “I can draw the hat,” said Bram, “but I’d like to draw you looking out from under it.”
+
+**P03** Nori pushed the brim up. The bent corner straightened. Nori immediately let go. “Not like that. It doesn’t look like my hat.”
+
+**P04** Bram leaned sideways, looking for an eye beneath the brim. Nori leaned sideways too, trying to see what Bram could see. For a moment, they could see each other beneath the brim.
+
+**P05** “Stay there!” said Bram. Nori straightened at once. “Where?” The eyes disappeared again. Bram lowered the pencil, and they both laughed.
+
+**P06** Nori considered the brim, then lifted only its middle with two fingertips. The familiar corner stayed bent. Both eyes looked out. “Could my hand be in the picture?”
+
+**P07** Bram had been leaving room only for a face and hat. Bram turned the sheet sideways and made room for the lifted fingers too. “It can. You look as if you’re letting me in.”
+
+**P08** Nori chose to keep holding the brim. Bram drew the hand first, then the eyes, then the crooked corner. When the portrait was finished, Nori lowered their arm and inspected the portrait.
+
+**P09** “Do I have to keep my hand there forever?” Nori asked. Bram pointed at the drawing. “Only that one.” Nori waved. The little hand on the page kept the hat politely open.
+
+## S04 — One More Cloud
+
+**P01** Tess put the blue pencil beside the others. Their sky was finished: a small sun, three clouds and a pair of birds. Milo picked the pencil up again and added a fourth cloud.
+
+**P02** “That one needed a neighbour,” said Milo. Tess watched a fifth cloud appear. “Are all the clouds moving in?” Milo smiled, but kept the pencil on the page.
+
+**P03** Tess slid the pencil box beside the page. Each time Tess reached for the blue pencil, Milo found another small space for a cloud.
+
+**P04** “There’s room here,” said Milo. “I know,” said Tess. “But I’m finished drawing for today.” Milo’s pencil stopped. A little blue dot sat in the empty space.
+
+**P05** “When the picture’s finished, we’re finished,” said Milo. Tess looked from Milo to the sky. “You mean drawing together?” Milo nodded.
+
+**P06** Tess did not pick up another pencil. Instead, Tess lifted a corner of the page and showed its empty back. “We could draw here tomorrow. I’d like to make something with you again.”
+
+**P07** Milo turned the page right over. “A sea?” “A sea,” said Tess. “You can start the waves.” Milo put the blue pencil into the box, ready for tomorrow.
+
+**P08** They turned their finished sky face up again. Milo pointed to the little blue dot. “What about that?” Tess looked closely. “A very faraway bird?” Milo took out the blue pencil, gave the dot two tiny wings, then put it away and closed the box.
+
+**P09** They carried the picture to the shelf together. Milo kept one hand under the page so it would not curl. Tess kept the other side steady. On the way out, they argued cheerfully about whether tomorrow’s sea should have one enormous wave or lots of little ones.
+
+## S05 — After You!
+
+**P01** Lio set their viewing box on a low table. Inside, a paper hedgehog sat beneath an enormous paper hat. Lio and Peb had arranged the little scene together. Now they hurried round to the single viewing hole.
+
+**P02** “You can look first,” said Lio. “After you,” said Peb.
+
+**P03** Lio stepped aside. Peb stepped the same way. They changed places, then changed back. Each time one friend reached the hole, the other offered a grand little wave towards it. Neither had looked through the viewing hole yet.
+
+**P04** “I can wait,” said Lio. “So can I,” said Peb.
+
+**P05** They crouched beside each other and tried to look together. Their heads covered the opening. The bright little scene became a dark little scene.
+
+**P06** “I can’t see him,” said Peb. “Our heads are blocking the hole,” said Lio.
+
+**P07** Peb stood up and lifted the lid. Light fell into the box. Lio stayed by the viewing hole.
+
+**P08** “I’d like the first look. Can you hold the lid?” asked Lio. “Yes. Then it’s my turn,” said Peb.
+
+**P09** Peb held the lid steady. Lio peered inside and grinned. The hedgehog’s huge hat nearly covered its tiny paper feet.
+
+**P10** “Now you look. I’ll hold the lid,” said Lio.
+
+**P11** Lio took the lid, and Peb looked through the hole. Peb grinned too. At last, both friends had looked through the hole. A patch of sunlight stretched across the open doorway. Peb picked up the box.
+
+**P12** “Let’s carry the box outside,” said Peb. “After you!” said Lio.
+
+**P13** Peb stopped with one foot in the air. Lio pointed at the doorway, not the viewing hole. Peb lowered the foot, and they carried the box outside together.
+
+## S08 — The Quiet Cheer
+
+**P01** Nia had made a little dance: two sideways steps, a sweep of both hands overhead and a bow. Nia and Sol moved the chairs aside to leave a clear space. Sol sat nearby, smiling.
+
+**P02** “Would you like to watch?” asked Nia. “Very much,” said Sol.
+
+**P03** Nia took the first step, then the second. Before the bow, Sol gave an enthusiastic clap. Nia stopped with both hands halfway up. Sol’s hands stopped too.
+
+**P04** “Did I get it wrong?” asked Sol. “I hadn’t got to the end yet,” said Nia.
+
+**P05** Nia lowered both hands. Sol began to stand. Nia gestured towards Sol’s chair.
+
+**P06** “Please don’t go. I’d like you here,” said Nia. “Could you wait until I bow, and make the clap quieter?” “Of course. I can do that,” said Sol.
+
+**P07** Sol sat down again and rested both hands on their knees. Nia glanced at those waiting hands, then chose a place to start.
+
+**P08** “Shall I start?” asked Nia. “Whenever you’re ready,” said Sol.
+
+**P09** Two small steps. Both hands swept up. This time Nia finished the bow. Sol touched two fingertips to the other palm, making the smallest clap they could manage. Nia looked up and smiled.
+
+**P10** “Quiet enough?” asked Sol. “That was lovely,” said Nia.
+
+**P11** Sol spread both hands wide to show how much cheering was still tucked away. Nia laughed and returned to the starting place.
+
+**P12** “I’d like to do it again. Could you clap a little louder this time?” asked Nia. “Once you’ve bowed?” asked Sol. “Yes, once I’ve bowed,” said Nia.
+
+**P13** Sol settled back into the seat. The waiting hands stayed on the knees. Nia began the first step.
+
+## S01 — The Hat in the Picture
+
+**P01** Nori stood in front of Bram, wearing a broad paper hat. One corner of its brim bent upwards. Nori liked it that way. Bram had one sheet of paper and a pencil, ready to draw a portrait.
+
+**P02** “Look at me,” said Bram. Nori looked. Bram could see a hat, a nose and a very small mouth. “A little more of you.”
+
+**P03** Nori tipped their head backwards. Two eyes appeared, but now the nose pointed at the ceiling. Bram tipped the paper to match. Nori tried to look down at it without moving their head.
+
+**P04** “Have you started?” asked Nori. “I’m still finding where your chin ends.”
+
+**P05** Nori lowered their head and turned sideways. The bent corner looked splendid, but one eye vanished. Bram moved to the other side. Now the other eye vanished. Nori followed the pencil with the one eye that was left.
+
+**P06** Bram put the paper down and considered the hat. “Could you slide it back a little?” Nori nudged it towards the back of their head. Both eyes appeared, and the bent corner stayed bent.
+
+**P07** “There!” said Bram. The brim was still wider than the space at the top of the page. Bram turned the sheet sideways. Now the whole hat fitted, with room below for Nori’s face.
+
+**P08** Nori held the pose while Bram drew. When the portrait was finished, Nori studied the two bright eyes, the crooked corner and the smile.
+
+**P09** “That’s me,” said Nori. Then Nori pointed to the little upward bend in the brim. “And my hat is smiling too.” Bram added no more lines. Two smiles were quite enough.
+
+## S07 — One More Cloud
+
+**P01** Milo drew a cloud beside the little sun. Tess drew two birds, then put the pencils together in a neat row. Their afternoon picture had filled nearly the whole page.
+
+**P02** “One more cloud,” said Milo. Tess waited. Milo drew the cloud, found another white space and began a smaller one. Tess moved the pencil box closer to the gap in the row.
+
+**P03** “Is there something our sky still needs?” Tess asked. Milo looked at the page. There was plenty of sky, and there were certainly plenty of clouds. “I just like doing it with you.”
+
+**P04** Tess liked that too, but was ready to stop drawing. “I want to put the pencils away now. We can still carry the picture to the shelf together.” Milo drew the last curve of the cloud and set the pencil down.
+
+**P05** They lifted the page from opposite corners. As it rose, Milo saw the clean, unused back. “We haven’t drawn anything on the other side.” Tess turned one corner over to look.
+
+**P06** “We could use that tomorrow,” said Tess. “What would you put there?” Milo thought about drawing another sky. Then Milo waved a hand up and down. “A sea with waves.”
+
+**P07** “I could draw a little boat,” said Tess. “And I’ll start the water,” said Milo. They set the picture on the shelf with the sky facing out. Tess closed the pencil box.
+
+**P08** Milo looked once more at the clouds. One was much smaller than the rest. “That’s tomorrow’s boat, practising being a cloud.” Tess followed Milo’s finger and smiled.
+
+## S02 — After You!
+
+**P01** Lio set their viewing box on a low table. Inside, a paper hedgehog sat beneath an enormous paper hat. Lio and Peb had arranged the little scene together. Now they hurried round to the single viewing hole.
+
+**P02** “Would you like the first look?” asked Lio. “After you,” said Peb.
+
+**P03** Lio stepped aside. Peb stepped the same way. They changed places, then changed back. Each time one friend reached the hole, the other offered a grand little wave towards it. Neither had looked through the viewing hole yet.
+
+**P04** “I don’t mind waiting,” said Lio. “Neither do I,” said Peb.
+
+**P05** They crouched beside each other and tried to look together. Their heads covered the opening. The bright little scene became a dark little scene.
+
+**P06** “It’s gone dark in there,” said Peb. “We’re both covering the hole,” said Lio.
+
+**P07** Peb stood up and lifted the lid. Light fell into the box. Lio stayed by the viewing hole.
+
+**P08** “May I look first while you hold that open?” asked Lio. “Of course. Then we’ll change places,” said Peb.
+
+**P09** Peb held the lid steady. Lio peered inside and grinned. The hedgehog’s huge hat nearly covered its tiny paper feet.
+
+**P10** “There you are. Your turn,” said Lio.
+
+**P11** Lio took the lid, and Peb looked through the hole. Peb grinned too. At last, both friends had looked through the hole. A patch of sunlight stretched across the open doorway. Peb picked up the box.
+
+**P12** “Shall we take it out into the sunshine?” asked Peb. “After you!” said Lio.
+
+**P13** Peb stopped with one foot in the air. Lio pointed at the doorway, not the viewing hole. Peb lowered the foot, and they carried the box outside together.

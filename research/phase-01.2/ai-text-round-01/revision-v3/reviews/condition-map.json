@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-02",
+  "scope": "Coordinator only; excluded from reviewer packet",
+  "mapping": [
+    {
+      "pair_id": "T01",
+      "story_id": "S04",
+      "X": "v3",
+      "Y": "v2"
+    },
+    {
+      "pair_id": "T02",
+      "story_id": "S01",
+      "X": "v2",
+      "Y": "v3"
+    },
+    {
+      "pair_id": "T03",
+      "story_id": "S08",
+      "X": "v3",
+      "Y": "v2"
+    },
+    {
+      "pair_id": "T04",
+      "story_id": "S05",
+      "X": "v2",
+      "Y": "v3"
+    },
+    {
+      "pair_id": "T05",
+      "story_id": "S06",
+      "X": "v3",
+      "Y": "v2"
+    },
+    {
+      "pair_id": "T06",
+      "story_id": "S02",
+      "X": "v2",
+      "Y": "v3"
+    },
+    {
+      "pair_id": "T07",
+      "story_id": "S07",
+      "X": "v3",
+      "Y": "v2"
+    },
+    {
+      "pair_id": "T08",
+      "story_id": "S03",
+      "X": "v2",
+      "Y": "v3"
+    }
+  ]
+}
