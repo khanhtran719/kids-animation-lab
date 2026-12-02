@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-02",
+  "snapshot": "486eca9bab3b6ecc2412c25d72d7db6d807231b0",
+  "items": [
+    {
+      "locator": "AGENTS.md",
+      "sha256": "e57e1d2184deb799caecd0090e3b7aff381397df4d53e149a08e5b00d87bb0df",
+      "role": "coordinator baseline; authors only selected K/P blocks in frozen packets",
+      "revision": "486eca9bab3b6ecc2412c25d72d7db6d807231b0",
+      "status": "LOADED_BY_COORDINATOR; invocation evidence separately bound after execution"
+    },
+    {
+      "locator": "docs/current-phase.md",
+      "sha256": "52c6f46f125c00fffebf14c404493c1b1ef13a95d7712b930238f442894641ce",
+      "role": "coordinator baseline; authors only selected K/P blocks in frozen packets",
+      "revision": "486eca9bab3b6ecc2412c25d72d7db6d807231b0",
+      "status": "LOADED_BY_COORDINATOR; invocation evidence separately bound after execution"
+    },
+    {
+      "locator": "knowledge/knowledge-index.md",
+      "sha256": "df67fbf00625b3512c8ba3cc1bf654f2ea4b3fedd51b179d9957920a0ac55fc7",
+      "role": "coordinator baseline; authors only selected K/P blocks in frozen packets",
+      "revision": "486eca9bab3b6ecc2412c25d72d7db6d807231b0",
+      "status": "LOADED_BY_COORDINATOR; invocation evidence separately bound after execution"
+    },
+    {
+      "locator": "knowledge/candidate-insights.md",
+      "sha256": "1eee4b43b6bd35d2a3862bd21eb966dab5c04e8ebb78cb0fd57980c8d6e681f7",
+      "role": "coordinator baseline; authors only selected K/P blocks in frozen packets",
+      "revision": "486eca9bab3b6ecc2412c25d72d7db6d807231b0",
+      "status": "LOADED_BY_COORDINATOR; invocation evidence separately bound after execution"
+    },
+    {
+      "locator": "patterns/creative-pattern-catalog.md",
+      "sha256": "d92e4e5066f439af19afca0efa1aa62569a8af306a559c4bd3e9e377183a0fe5",
+      "role": "coordinator baseline; authors only selected K/P blocks in frozen packets",
+      "revision": "486eca9bab3b6ecc2412c25d72d7db6d807231b0",
+      "status": "LOADED_BY_COORDINATOR; invocation evidence separately bound after execution"
+    },
+    {
+      "locator": "patterns/narrative-failure-mode-catalog.md",
+      "sha256": "1bdde66951e70b3f12eaad918c22f5400288dac30e4808cee1662125a44029f6",
+      "role": "coordinator baseline; authors only selected K/P blocks in frozen packets",
+      "revision": "486eca9bab3b6ecc2412c25d72d7db6d807231b0",
+      "status": "LOADED_BY_COORDINATOR; invocation evidence separately bound after execution"
+    },
+    {
+      "locator": "research/frameworks/animation-corpus-framework-v0.2.md",
+      "sha256": "bd0d38721b82969c6e5ca05ed58a1de93cace2205ae9537829487040f5ba99cb",
+      "role": "coordinator baseline; authors only selected K/P blocks in frozen packets",
+      "revision": "486eca9bab3b6ecc2412c25d72d7db6d807231b0",
+      "status": "LOADED_BY_COORDINATOR; invocation evidence separately bound after execution"
+    },
+    {
+      "locator": "research/frameworks/criterion-operational-definitions.md",
+      "sha256": "dd5c0beb2f315739b518dfcc23a5eed4f55be76239f8b2e477b72897701163f3",
+      "role": "coordinator baseline; authors only selected K/P blocks in frozen packets",
+      "revision": "486eca9bab3b6ecc2412c25d72d7db6d807231b0",
+      "status": "LOADED_BY_COORDINATOR; invocation evidence separately bound after execution"
+    },
+    {
+      "locator": "research/calibration/framework-freeze-record.json",
+      "sha256": "a9158b48c0f6993369e3628085d1da386085058c9fbf72993312185c0ee3bb4f",
+      "role": "coordinator baseline; authors only selected K/P blocks in frozen packets",
+      "revision": "486eca9bab3b6ecc2412c25d72d7db6d807231b0",
+      "status": "LOADED_BY_COORDINATOR; invocation evidence separately bound after execution"
+    },
+    {
+      "locator": "research/phase-00/writing-standards-proposal.md",
+      "sha256": "10bd3bfc93e5cb60329c996bec1a29fd2299b0ad86ddaa053700f99ea050d39a",
+      "role": "coordinator baseline; authors only selected K/P blocks in frozen packets",
+      "revision": "486eca9bab3b6ecc2412c25d72d7db6d807231b0",
+      "status": "LOADED_BY_COORDINATOR; invocation evidence separately bound after execution"
+    },
+    {
+      "locator": "research/phase-00/skill-catalog-proposal.md",
+      "sha256": "74bcb12ed3a7f3bc98a0114a00543bbe121d37f95bd5c130775abbf5e2ea38b2",
+      "role": "coordinator baseline; authors only selected K/P blocks in frozen packets",
+      "revision": "486eca9bab3b6ecc2412c25d72d7db6d807231b0",
+      "status": "LOADED_BY_COORDINATOR; invocation evidence separately bound after execution"
+    },
+    {
+      "locator": "research/synthesis/production-transfer-note.md",
+      "sha256": "9deacbedfed2258ef431c66d251527367daa900866f1b6214d768bbc9f29f471",
+      "role": "coordinator baseline; authors only selected K/P blocks in frozen packets",
+      "revision": "486eca9bab3b6ecc2412c25d72d7db6d807231b0",
+      "status": "LOADED_BY_COORDINATOR; invocation evidence separately bound after execution"
+    },
+    {
+      "locator": "research/phase-01.2/ai-text-round-01/creative-review/improvement-plan.md",
+      "sha256": "20b9114dd12ed613c17d8d156d98630793eb39a269a6aec119522d1782ce9028",
+      "role": "coordinator baseline; authors only selected K/P blocks in frozen packets",
+      "revision": "486eca9bab3b6ecc2412c25d72d7db6d807231b0",
+      "status": "LOADED_BY_COORDINATOR; invocation evidence separately bound after execution"
+    },
+    {
+      "locator": "research/phase-01.2/ai-text-round-01/creative-review/creative-review-rubric.md",
+      "sha256": "b037adc702ee2a27390c28922c0e26fb57e3b5e7877ba545bd588d7c5c96bf88",
+      "role": "coordinator baseline; authors only selected K/P blocks in frozen packets",
+      "revision": "486eca9bab3b6ecc2412c25d72d7db6d807231b0",
+      "status": "LOADED_BY_COORDINATOR; invocation evidence separately bound after execution"
+    },
+    {
+      "locator": "research/phase-01.2/ai-text-round-01/revision-v3/review-disposition.md",
+      "sha256": "dcf00f3132019338d86a3b9fb374a6a22d46b7b1fbc9cf2bb4d0102256b2bb10",
+      "role": "coordinator baseline; authors only selected K/P blocks in frozen packets",
+      "revision": "486eca9bab3b6ecc2412c25d72d7db6d807231b0",
+      "status": "LOADED_BY_COORDINATOR; invocation evidence separately bound after execution"
+    },
+    {
+      "locator": "research/phase-01.2/ai-text-round-01/revision-v3/reviews/V3-COMPARATIVE.md",
+      "sha256": "878bcc14c23774f5f3e1ee70f297fb9b8c692fef7af67a81a5e11f9cb30af9ce",
+      "role": "coordinator baseline; authors only selected K/P blocks in frozen packets",
+      "revision": "486eca9bab3b6ecc2412c25d72d7db6d807231b0",
+      "status": "LOADED_BY_COORDINATOR; invocation evidence separately bound after execution"
+    },
+    {
+      "locator": "GLOBAL/AGENTS.md",
+      "sha256": "fd7a934c251f005b4b2747f7b60f6aadca24751794f63ac23196d5ac4f0e79d1",
+      "purpose": "working agreement",
+      "status": "LOADED_APPLIED_COORDINATOR",
+      "revision": "content hash; version not asserted",
+      "dependency_scope": "Coordinator only; private contents not copied to repo or author/review packets",
+      "execution_verified": "UNKNOWN at preflight; receipts establish separate tasks, not compliance with every instruction"
+    },
+    {
+      "locator": "GLOBAL_SKILLS/expert-orchestration/SKILL.md",
+      "sha256": "64fb944abe0669b10c23fa05d485abc9b7f6226168650e173fe08b254a756f03",
+      "purpose": "routing/independence/resources",
+      "status": "INSTALLED_AVAILABLE_LOADED_INVOKED_COORDINATOR",
+      "revision": "content hash; version not asserted",
+      "dependency_scope": "Coordinator only; private contents not copied to repo or author/review packets",
+      "execution_verified": "UNKNOWN at preflight; receipts establish separate tasks, not compliance with every instruction"
+    },
+    {
+      "locator": "GLOBAL_SKILLS/expert-orchestration/references/roster.md",
+      "sha256": "d789280adcce397e7815c7fb74e1851384c1f51f889a2f55e2aa13d10e1f10ec",
+      "purpose": "configured role discovery",
+      "status": "LOADED",
+      "revision": "content hash; version not asserted",
+      "dependency_scope": "Coordinator only; private contents not copied to repo or author/review packets",
+      "execution_verified": "UNKNOWN at preflight; receipts establish separate tasks, not compliance with every instruction"
+    },
+    {
+      "locator": "GLOBAL_SKILLS/game-narrative-design/SKILL.md",
+      "sha256": "f73917202a1ed33844dbfb29cf7195184b1473c28fa98da6c15272e3b273ae86",
+      "purpose": "interactive narrative; out of linear prose scope",
+      "status": "INSTALLED_AVAILABLE_LOADED_FOR_ASSESSMENT_NOT_INVOKED",
+      "revision": "content hash; version not asserted",
+      "dependency_scope": "Coordinator only; private contents not copied to repo or author/review packets",
+      "execution_verified": "UNKNOWN at preflight; receipts establish separate tasks, not compliance with every instruction"
+    },
+    {
+      "locator": "GLOBAL_SKILLS/directing-stickman-videos/SKILL.md",
+      "sha256": "fcbab3e8ec1b96d7dff414f3847567baf2415952b5e5a289902bdf482c83bb18",
+      "purpose": "video pipeline; outside text benchmark",
+      "status": "INSTALLED_AVAILABLE_LOADED_FOR_ASSESSMENT_NOT_INVOKED",
+      "revision": "content hash; version not asserted",
+      "dependency_scope": "Coordinator only; private contents not copied to repo or author/review packets",
+      "execution_verified": "UNKNOWN at preflight; receipts establish separate tasks, not compliance with every instruction"
+    },
+    {
+      "locator": "GLOBAL_AGENTS/game_narrative_designer.toml",
+      "sha256": "6ee877b2119c0cd83bb415f8c7b1d3628866875427961ac06857fd1cdf2bb5f4",
+      "purpose": "game role; not linear children author",
+      "status": "INSTALLED_LOADED_NOT_INVOKED",
+      "revision": "content hash; version not asserted",
+      "dependency_scope": "Coordinator only; private contents not copied to repo or author/review packets",
+      "execution_verified": "UNKNOWN at preflight; receipts establish separate tasks, not compliance with every instruction"
+    },
+    {
+      "locator": "GLOBAL_AGENTS/character_animator.toml",
+      "sha256": "758195f4de37e06617f2cd4377dd3d5e80fa496863f1ae9698cdf258df1cb5e9",
+      "purpose": "Blender animation role; no animation work",
+      "status": "INSTALLED_LOADED_NOT_INVOKED",
+      "revision": "content hash; version not asserted",
+      "dependency_scope": "Coordinator only; private contents not copied to repo or author/review packets",
+      "execution_verified": "UNKNOWN at preflight; receipts establish separate tasks, not compliance with every instruction"
+    }
+  ],
+  "previous_skill_comparison": "NOT_APPLICABLE_BY_LATEST_USER_REQUEST",
+  "kids_specialised_skills": "PROPOSED_NOT_IMPLEMENTED",
+  "source_scope": "Content read for listed sources; no claim all installed skills invoked. Repository has no .agents/.codex skills directory."
+}

@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-02",
+  "frozen_utc": "2026-12-02T10:06:33.612265+00:00",
+  "baseline_head": "486eca9bab3b6ecc2412c25d72d7db6d807231b0",
+  "task_source_sha256": "c06e8d89c82b35ce62fdc12e47d2eddda8e538fae3f8f23471e69bc7dff7abb3",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "attested_model": null,
+  "completed_cap": 11,
+  "attempt_cap": 13,
+  "aggregate_packet_characters_cap": 600000,
+  "timeout_seconds": 900,
+  "maximum_parallel": 3,
+  "authoring_order": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06"
+  ],
+  "neutral_mapping": {
+    "N71": "C01",
+    "N24": "C02",
+    "N86": "C03",
+    "N13": "C04",
+    "N59": "C05",
+    "N42": "C06"
+  },
+  "review_order_1": [
+    "N13",
+    "N71",
+    "N42",
+    "N86",
+    "N24",
+    "N59"
+  ],
+  "review_order_2": [
+    "N59",
+    "N24",
+    "N86",
+    "N42",
+    "N71",
+    "N13"
+  ],
+  "mapping_method": "fixed prespecified permutation before text, reverse second order; not claimed random",
+  "artifacts": [
+    {
+      "path": "benchmark-protocol.md",
+      "sha256": "673c730076c9f6b7f31f230d29974ae723388956eaec5cafde0c144346b84772"
+    },
+    {
+      "path": "creative-briefs.md",
+      "sha256": "b4d48e26e1ead288cbc6f0ac16a4fab6f9c475654b2ea5bec756bec80fad5968"
+    },
+    {
+      "path": "evidence/input-inventory.json",
+      "sha256": "3f6337d067d9ed2ba09087c65d38c0db0edb93a3301abe7a83e5c255f104e6d0"
+    },
+    {
+      "path": "evidence/author-packets/C01.txt",
+      "sha256": "f41f0657e1d825c81a2e712859780c9241e9245dc620d2b9c98d7b8bb2e78d68"
+    },
+    {
+      "path": "evidence/author-packets/C02.txt",
+      "sha256": "ad9ff0f4dced77c5b076ebacc176a35c96c8e8399ccb7c8161929b02d8fd122c"
+    },
+    {
+      "path": "evidence/author-packets/C03.txt",
+      "sha256": "92acadb273edafa8166b8d44b96c6adfa0435aa19dc4ab7725c06e9674882ccb"
+    },
+    {
+      "path": "evidence/author-packets/C04.txt",
+      "sha256": "7e918610101f864d4fe47ce4c2783e2039d34e5053452743c9a53ac335dca885"
+    },
+    {
+      "path": "evidence/author-packets/C05.txt",
+      "sha256": "6c75ce5ec808e4268ed2c95b5eaa86df00a13c7613e8a84f09359b1e212b8f2f"
+    },
+    {
+      "path": "evidence/author-packets/C06.txt",
+      "sha256": "38a5fb15c441f9ee6a1135f8e12a7249929198027b8cf665bd2f52f1878394c9"
+    }
+  ]
+}
