@@ -1,0 +1,409 @@
+{
+  "checked_at_utc": "2026-12-02T03:36:46.529142+00:00",
+  "checked_date_ict": "2026-12-02",
+  "baseline_all_match": true,
+  "baseline_files": [
+    {
+      "file": "README.md",
+      "before": "c898fc03666f09cb03f09a571ebda986a8dcbdfd9795eb0af85a1351b69b8100",
+      "after": "c898fc03666f09cb03f09a571ebda986a8dcbdfd9795eb0af85a1351b69b8100",
+      "match": true
+    },
+    {
+      "file": "SHA256SUMS.txt",
+      "before": "b428e3a64c76b120fbfdd72e7a390ab0829a6e17926542d966985d818bb4b7ed",
+      "after": "b428e3a64c76b120fbfdd72e7a390ab0829a6e17926542d966985d818bb4b7ed",
+      "match": true
+    },
+    {
+      "file": "agent-catalog-proposal.md",
+      "before": "912416ee14da9bc0648ee0ef71744f956ac982c31e6eda117d44f485a00645b1",
+      "after": "912416ee14da9bc0648ee0ef71744f956ac982c31e6eda117d44f485a00645b1",
+      "match": true
+    },
+    {
+      "file": "animation-corpus-analysis.md",
+      "before": "bba6e4e3a51182559796d0f1304a57c9f52e87943761485f3acd9e8d4835a2e0",
+      "after": "bba6e4e3a51182559796d0f1304a57c9f52e87943761485f3acd9e8d4835a2e0",
+      "match": true
+    },
+    {
+      "file": "audience-segmentation.md",
+      "before": "0f0344e17e1219492e89cbc9ecb91c37aa407d22e4424cdfec8eda19ab403599",
+      "after": "0f0344e17e1219492e89cbc9ecb91c37aa407d22e4424cdfec8eda19ab403599",
+      "match": true
+    },
+    {
+      "file": "business-scenario-model.md",
+      "before": "c7897f344c7bb70ae319ec660a0eff0f051e1e18e6ffc37d2d4369d45bc7bc0c",
+      "after": "c7897f344c7bb70ae319ec660a0eff0f051e1e18e6ffc37d2d4369d45bc7bc0c",
+      "match": true
+    },
+    {
+      "file": "business-scenarios.csv",
+      "before": "b319b0cfa4a22b34fc692aa0b694ed0ea96abd985d6c7c8c57eb3778e7cd8af6",
+      "after": "b319b0cfa4a22b34fc692aa0b694ed0ea96abd985d6c7c8c57eb3778e7cd8af6",
+      "match": true
+    },
+    {
+      "file": "child-development-research.md",
+      "before": "0c659ba2174de8ea268c1b2b2bf8929801947924fb29716f9a113cc433bc2d1a",
+      "after": "0c659ba2174de8ea268c1b2b2bf8929801947924fb29716f9a113cc433bc2d1a",
+      "match": true
+    },
+    {
+      "file": "child-safety-framework.md",
+      "before": "680c7bca59e6e5767651b3da1fb98d0de576932f85509384cdd72777fac2c0a4",
+      "after": "680c7bca59e6e5767651b3da1fb98d0de576932f85509384cdd72777fac2c0a4",
+      "match": true
+    },
+    {
+      "file": "competitor-dataset.csv",
+      "before": "f75c6bfd04ed86635394b36886075e6bd737dd9b785cab0e8050e6f886ff6851",
+      "after": "f75c6bfd04ed86635394b36886075e6bd737dd9b785cab0e8050e6f886ff6851",
+      "match": true
+    },
+    {
+      "file": "content-opportunity-matrix.md",
+      "before": "502af6b892f9ae8cb77d7f3f27577caf88d488ab2285da545278f98d46fb7185",
+      "after": "502af6b892f9ae8cb77d7f3f27577caf88d488ab2285da545278f98d46fb7185",
+      "match": true
+    },
+    {
+      "file": "corpus-index.csv",
+      "before": "368d10e8623ae5fe9673257b1f64c14220cb46b8f4a3c28a1e243da3a99752b6",
+      "after": "368d10e8623ae5fe9673257b1f64c14220cb46b8f4a3c28a1e243da3a99752b6",
+      "match": true
+    },
+    {
+      "file": "decision-log.md",
+      "before": "864b28afa701f3338de7d6d8a23a7e39708757246a33d991065ae26bfec66094",
+      "after": "864b28afa701f3338de7d6d8a23a7e39708757246a33d991065ae26bfec66094",
+      "match": true
+    },
+    {
+      "file": "executive-summary.md",
+      "before": "bb053b1ed3c663dc6595c1d29e3c42a3ee66604b48fd8d8c563d9e2188b61309",
+      "after": "bb053b1ed3c663dc6595c1d29e3c42a3ee66604b48fd8d8c563d9e2188b61309",
+      "match": true
+    },
+    {
+      "file": "final-recommendation.md",
+      "before": "ed8c4924804662a672b0f5a7ce80d08c6f7ab702c92be35f8c3992ba6100190d",
+      "after": "ed8c4924804662a672b0f5a7ce80d08c6f7ab702c92be35f8c3992ba6100190d",
+      "match": true
+    },
+    {
+      "file": "global-market-research.md",
+      "before": "a06741fbbb8fb03fed9369c973514e7953b1fac499343f7d4328759b06fbb22f",
+      "after": "a06741fbbb8fb03fed9369c973514e7953b1fac499343f7d4328759b06fbb22f",
+      "match": true
+    },
+    {
+      "file": "implementation-roadmap.md",
+      "before": "dcb9cf36ff3199d7c7d7dfbc63ebc70b8f45047d9ca5112497be450fbc8979a7",
+      "after": "dcb9cf36ff3199d7c7d7dfbc63ebc70b8f45047d9ca5112497be450fbc8979a7",
+      "match": true
+    },
+    {
+      "file": "independent-red-team-review.md",
+      "before": "e211b40bcd973f797a1f3db5ea10b11d8097420d99eb2453131c26cac81b2f54",
+      "after": "e211b40bcd973f797a1f3db5ea10b11d8097420d99eb2453131c26cac81b2f54",
+      "match": true
+    },
+    {
+      "file": "narrative-pattern-catalog.md",
+      "before": "2d1e939ca17059f3daa5d30dcd54f21ec65e69f1325bd6fd57d5fb852565ed8d",
+      "after": "2d1e939ca17059f3daa5d30dcd54f21ec65e69f1325bd6fd57d5fb852565ed8d",
+      "match": true
+    },
+    {
+      "file": "papercraft-feasibility.md",
+      "before": "433b06c1b5919e2f9e9235637ca79161841b963400440c323636090a3cee7d09",
+      "after": "433b06c1b5919e2f9e9235637ca79161841b963400440c323636090a3cee7d09",
+      "match": true
+    },
+    {
+      "file": "papercraft-handoff-contract.md",
+      "before": "57395a850732ca47f5cbe09111e7259caf85df2c8db7fea1359d81f505a75d15",
+      "after": "57395a850732ca47f5cbe09111e7259caf85df2c8db7fea1359d81f505a75d15",
+      "match": true
+    },
+    {
+      "file": "production-economics.md",
+      "before": "798898513c70926688404e136d7fec45d96520084aeeff6453783f3b35469c31",
+      "after": "798898513c70926688404e136d7fec45d96520084aeeff6453783f3b35469c31",
+      "match": true
+    },
+    {
+      "file": "proposed-lab-architecture.md",
+      "before": "ed171683ef36cf2b5ab94b9a867ae867fe7c26cfef2fb72b996b827596ab6874",
+      "after": "ed171683ef36cf2b5ab94b9a867ae867fe7c26cfef2fb72b996b827596ab6874",
+      "match": true
+    },
+    {
+      "file": "quality-rubric-proposal.md",
+      "before": "153e5b32048ac19005498aa648b2321c9c66de30bda44a638c70c0936f3ad2aa",
+      "after": "153e5b32048ac19005498aa648b2321c9c66de30bda44a638c70c0936f3ad2aa",
+      "match": true
+    },
+    {
+      "file": "repository-audit.md",
+      "before": "74336afd98d51ed24e74f547ce9be3e0fc4375cebbc61668c44b3b5d623ad434",
+      "after": "74336afd98d51ed24e74f547ce9be3e0fc4375cebbc61668c44b3b5d623ad434",
+      "match": true
+    },
+    {
+      "file": "research-experiment-plan.md",
+      "before": "ca49544d6520338977af4e0e337ed4199e30133c42e3f8b3a4e803156f04ac3d",
+      "after": "ca49544d6520338977af4e0e337ed4199e30133c42e3f8b3a4e803156f04ac3d",
+      "match": true
+    },
+    {
+      "file": "research-status.json",
+      "before": "8235c98e55ce0b12ca8fa7a4f542ec72cb1defd4c182d371aaae7b094ec537b0",
+      "after": "8235c98e55ce0b12ca8fa7a4f542ec72cb1defd4c182d371aaae7b094ec537b0",
+      "match": true
+    },
+    {
+      "file": "reuse-matrix.md",
+      "before": "8b39662cfe394d520d7578df06090f9df70cef09b60597c4cd33e4998d2e5579",
+      "after": "8b39662cfe394d520d7578df06090f9df70cef09b60597c4cd33e4998d2e5579",
+      "match": true
+    },
+    {
+      "file": "risk-register.md",
+      "before": "ff3bb04c070238fe70a82eb0edf59d1466cc3db77fb8150f044b0c134afdafa7",
+      "after": "ff3bb04c070238fe70a82eb0edf59d1466cc3db77fb8150f044b0c134afdafa7",
+      "match": true
+    },
+    {
+      "file": "series-concept-catalog.md",
+      "before": "8ac7496a64e123697fb6b8874ce2e837c5107059c8d454b5c7e98a8062c49e28",
+      "after": "8ac7496a64e123697fb6b8874ce2e837c5107059c8d454b5c7e98a8062c49e28",
+      "match": true
+    },
+    {
+      "file": "series-development-system.md",
+      "before": "4ab7e073787f4562663f31757928e5d6155dbc56343d892639ff0764fc75cd28",
+      "after": "4ab7e073787f4562663f31757928e5d6155dbc56343d892639ff0764fc75cd28",
+      "match": true
+    },
+    {
+      "file": "shortlisted-series.md",
+      "before": "d81a90ddda075017aeb13c3ed18238131e075bb1485a0094bfe07cdc1e3fdc88",
+      "after": "d81a90ddda075017aeb13c3ed18238131e075bb1485a0094bfe07cdc1e3fdc88",
+      "match": true
+    },
+    {
+      "file": "skill-catalog-proposal.md",
+      "before": "74bcb12ed3a7f3bc98a0114a00543bbe121d37f95bd5c130775abbf5e2ea38b2",
+      "after": "74bcb12ed3a7f3bc98a0114a00543bbe121d37f95bd5c130775abbf5e2ea38b2",
+      "match": true
+    },
+    {
+      "file": "source-register.md",
+      "before": "f480ffb718be6ba235707a3d5a033073335a3600174319f7b28246b1a51a1bfe",
+      "after": "f480ffb718be6ba235707a3d5a033073335a3600174319f7b28246b1a51a1bfe",
+      "match": true
+    },
+    {
+      "file": "workflow-and-quality-gates.md",
+      "before": "90fa809a0e1a723fbe76dda4ae50d31310daf6be14e16cd627b74e2d22ef6e05",
+      "after": "90fa809a0e1a723fbe76dda4ae50d31310daf6be14e16cd627b74e2d22ef6e05",
+      "match": true
+    },
+    {
+      "file": "writing-standards-proposal.md",
+      "before": "10bd3bfc93e5cb60329c996bec1a29fd2299b0ad86ddaa053700f99ea050d39a",
+      "after": "10bd3bfc93e5cb60329c996bec1a29fd2299b0ad86ddaa053700f99ea050d39a",
+      "match": true
+    },
+    {
+      "file": "youtube-policy-and-compliance.md",
+      "before": "7e5cc8ca597168eaa428b23c27f9ca80c6008a553b993b4fbc9af64b3499fd04",
+      "after": "7e5cc8ca597168eaa428b23c27f9ca80c6008a553b993b4fbc9af64b3499fd04",
+      "match": true
+    }
+  ],
+  "upstream_repositories": [
+    {
+      "name": "narrative",
+      "snapshot_head": "7d08f37ee6c4121f1d829f4236dcea9bf447b2dc",
+      "final_head": "7d08f37ee6c4121f1d829f4236dcea9bf447b2dc",
+      "status": "",
+      "changed_since_snapshot": [],
+      "checked_existing_hashes": 923,
+      "note": "Read-only audit. External concurrent work observed; no global unchanged claim; ignored files not fully inventoried."
+    },
+    {
+      "name": "papercraft",
+      "snapshot_head": "97a85b3e0c28130b7054ed923765ed6cc5e88c26",
+      "final_head": "97a85b3e0c28130b7054ed923765ed6cc5e88c26",
+      "status": " M docs/flagship-014-pilot/evidence.json\n M docs/flagship-014-pilot/production-events.json\n M docs/flagship-014-pilot/revision-log.md\n M films/nguoi-viet-phan-tiep-theo/pilot/browser-checks.json\n M films/nguoi-viet-phan-tiep-theo/pilot/camera-timeline.json\n M films/nguoi-viet-phan-tiep-theo/pilot/input-manifest.json\n M films/nguoi-viet-phan-tiep-theo/pilot/keyframes/00179.jpg\n M films/nguoi-viet-phan-tiep-theo/pilot/keyframes/00230.jpg\n M films/nguoi-viet-phan-tiep-theo/pilot/keyframes/00281.jpg\n M films/nguoi-viet-phan-tiep-theo/pilot/keyframes/00500.jpg\n M films/nguoi-viet-phan-tiep-theo/pilot/keyframes/00512.jpg\n M films/nguoi-viet-phan-tiep-theo/pilot/keyframes/00524.jpg\n M films/nguoi-viet-phan-tiep-theo/pilot/motion.mjs\n M films/nguoi-viet-phan-tiep-theo/pilot/motion.test.mjs\n M films/nguoi-viet-phan-tiep-theo/pilot/paper-spec.md\n M films/nguoi-viet-phan-tiep-theo/pilot/pose-sequence.json\n M films/nguoi-viet-phan-tiep-theo/pilot/post-input-manifest.json\n M films/nguoi-viet-phan-tiep-theo/pilot/previews/environment.jpg\n M films/nguoi-viet-phan-tiep-theo/pilot/previews/frame-00230.jpg\n M films/nguoi-viet-phan-tiep-theo/pilot/previews/frame-00500.jpg\n M films/nguoi-viet-phan-tiep-theo/pilot/previews/frame-00512.jpg\n M films/nguoi-viet-phan-tiep-theo/pilot/previews/frame-00524.jpg\n M films/nguoi-viet-phan-tiep-theo/pilot/previews/frame-00580.jpg\n M films/nguoi-viet-phan-tiep-theo/pilot/previews/frame-00731.jpg\n M films/nguoi-viet-phan-tiep-theo/pilot/previews/frame-00929.jpg\n M films/nguoi-viet-phan-tiep-theo/pilot/previews/frame-01056.jpg\n M films/nguoi-viet-phan-tiep-theo/pilot/previews/preview-check.json\n M films/nguoi-viet-phan-tiep-theo/pilot/previews/preview-sheet.jpg\n M films/nguoi-viet-phan-tiep-theo/pilot/render-metrics.json\n M films/nguoi-viet-phan-tiep-theo/pilot/segment-receipts.json\n M films/nguoi-viet-phan-tiep-theo/pilot/storyboard.md\n?? docs/flagship-014-pilot/.evidence-e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd.lock\n?? docs/flagship-014-pilot/README.md\n?? docs/flagship-014-pilot/check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/112f22630a80476abbaaaabd43042227/\n?? docs/flagship-014-pilot/check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/877e6856d7c74d8399aa38ed4a6890d7/\n?? docs/flagship-014-pilot/check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/ad265e07fc104c548e71ce320d38feae/\n?? docs/flagship-014-pilot/check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/b209340850ef43c18c84e39b6748d484/\n?? docs/flagship-014-pilot/check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/c70082fe49c340fca692f21c4be7144e/\n?? docs/flagship-014-pilot/check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/cf162257c323476c8aaf2fb49c5fe4b8/\n?? docs/flagship-014-pilot/check-evidence/e7091f647c8cca02b61170c7ad8eee49ccda482ade4400072960e8f37713b7dd/d3cea5cf365e4bdb96ff4c90d803c69f/\n?? docs/flagship-014-pilot/delivery-manifest.json\n?? docs/flagship-014-pilot/execution-receipt-r1.json\n?? docs/flagship-014-pilot/findings-resolution.md\n?? docs/flagship-014-pilot/history-r1/\n?? docs/flagship-014-pilot/independent-review-r1.md\n?? docs/flagship-014-pilot/phase-02-recommendations.md\n?? docs/flagship-014-pilot/production-efficiency.md\n?? docs/flagship-014-pilot/production-metrics.json\n?? docs/flagship-014-pilot/recheck-task.txt\n?? docs/flagship-014-pilot/review-attempt-1.json\n?? docs/flagship-014-pilot/reviewer-events-retry.jsonl\n?? docs/flagship-014-pilot/reviewer-events.jsonl\n?? docs/flagship-014-pilot/reviewer-inputs-r1.json\n?? docs/flagship-014-pilot/reviewer-stderr-retry.txt\n?? docs/flagship-014-pilot/reviewer-stderr.txt\n?? docs/flagship-014-pilot/self-review.md\n?? docs/flagship-014-pilot/technical-verification.md\n?? docs/flagship-014-pilot/withdrawal-red.txt\n",
+      "changed_since_snapshot": [
+        {
+          "path": "docs/flagship-014-pilot/evidence.json",
+          "before": "412701c3cee4aa706c1e021360489b13eb805d18c177bd4b9fc17f73512144d6",
+          "after": "ecf4bc547cdaf2ce8cca6d695372b9a5e59e0c1c040b0e61712aefa24a7a62ab"
+        },
+        {
+          "path": "docs/flagship-014-pilot/production-events.json",
+          "before": "dacf2b48d3c86bc4a6671c92a72569e1dbf2a88889ef6184d02f5f3f3cf65bb1",
+          "after": "19f3e5f49a52a1b0662a4fc4e629e483f19a666e65b4b48c1e3a5ec7fb89efac"
+        },
+        {
+          "path": "docs/flagship-014-pilot/revision-log.md",
+          "before": "e025b0bdac5c871df212747972d52c929f5274ff8404a01cfd8a7f9ae2617b7f",
+          "after": "4b1c0ba41f2ca82f6f164bbf6bc55dd8d0741304a169c54587828db38868c77a"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/browser-checks.json",
+          "before": "a73e363e01c9c873e543063d5d55ec7fed71397b61b9e44f2569c8404635c790",
+          "after": "d25c790d49e1a34c0c3c89e488ab33e602960040dbfa54b8d97f938c94e0828b"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/camera-timeline.json",
+          "before": "1a71aca86764f1a52ff3dbfa98196451fa8289f53ccc4909696cfa34ec0ed2d0",
+          "after": "382abc45810fbd417908626ba1d27aa94546b81a522379bebb24ed2b098d7f9d"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/input-manifest.json",
+          "before": "bf16da2344e7909b973c355cee80388cd496fee36903827519d73489bfab86ee",
+          "after": "fd1b430aae1af0eb060dcc5c472381556b2d04903d1b7fb7fb2df779e93a8a8e"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/keyframes/00179.jpg",
+          "before": "66c908b83851739a9c17bd2b8cc7ee418c2d9847c468571a0b2b061e42ebd927",
+          "after": "23c9a9bd9e412bb345e0920abacd5077ab166d2c157abb33a9c64c8db79eabe0"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/keyframes/00230.jpg",
+          "before": "c2af86bb77d38d384610dadfe8bc2cd21cae59892c61d6e184e5d55104decff4",
+          "after": "1a899f28e626e360b7ab27782d557155b5a13d38bf47f02a97bf62e445680100"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/keyframes/00281.jpg",
+          "before": "02be561fd5992acd08e86933f1e7c43505b8ce844285bd3d39e7b7f2233a2785",
+          "after": "3118ddcbcd0d666f48da1a414f4c437a2689487c33259039561d6e5e8cb53bb9"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/keyframes/00500.jpg",
+          "before": "57971dc77a53c3484f05bda498765b1db0bd750eeac4b15fbfea8970948c41f3",
+          "after": "0f27c582bdbb04ed41fc7b6837e4080fe6ea3ab62003cfd8d60a5bcec2d6a236"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/keyframes/00512.jpg",
+          "before": "b03579522933c37a7c41dc7b9d77eb916b3cfdc49a9c698a28c544f45d390c6b",
+          "after": "ae67bf7b529772aa4caee7a617659ada0c9d1c8f8c33450cd355f32e4b34d060"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/keyframes/00524.jpg",
+          "before": "90a8323c68ff35f8fe6f1f0c22f5192903baccb39e0056e399019083d77e44e9",
+          "after": "26e1eeb0d4951e7dbcd9c3077974540cd9be2f1b6d7cbdccab3b8324529ee527"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/motion.mjs",
+          "before": "dbe46a9ad0c5cad783f31c5c9110e5fc7edd9c9fe1ee08679944f92c804bd42c",
+          "after": "6791bccf96328734a73da5826d921e54cf72ae83bb8bb08f113d83d6f402406f"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/motion.test.mjs",
+          "before": "99452eed1b0b430535d23fe273e04f012e0400b24c6ef303bed7a5fc4a0dc46f",
+          "after": "a7c3dffbadfa1052649b8bcf58e2eae61c6e693ac450b5b409208bdf2c25f70b"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/paper-spec.md",
+          "before": "75d1243bdf0fb1c056112e7fff29efa1343ec77a4132ea32ac3e689dc1d32a60",
+          "after": "34ff2e51a5a7020367d3c5d6cf90c6e8bcb2d757fc8b292778cdf7514fdf0f40"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/pose-sequence.json",
+          "before": "927ceaa945eca02b2c2be6e1c10af233339fd33fa28a6c7b54dc34cd61ab8a0b",
+          "after": "0e98387747daa43cee9ca3427d7b046238bc897843ed80e363765981d7cec26b"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/post-input-manifest.json",
+          "before": "8b69643e467e4cae0df1f6acf9d7a2f1ea3b71386a60e4ccd25cd80ec7517a83",
+          "after": "e7d76d86018722c76857d3dc3f66dba8191d2e38b9d8a520fb437798c15664ee"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/previews/environment.jpg",
+          "before": "e049d4bfe3bd74caf8f4f54cd5c57c19983d8d73fa33f46473c412202930ed60",
+          "after": "77adec9a61e8c0e3f1817ab394d45d8382210b3cc3a746b276afd9c6214d1334"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/previews/frame-00230.jpg",
+          "before": "e5dcc89305b5c8acba67dc224d3e9a943beb105a7563a344a007db88bc971c62",
+          "after": "a4a337dd33f34a6d76c52b014bc60f3d9c98d0a0668ca7a89171d8de69f17a8c"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/previews/frame-00500.jpg",
+          "before": "07c1cbeb983cbbdf631d4e2377ae9c4367dd669bd18536dfbd318e7fae15f1cb",
+          "after": "f7da7973a20a3dfcbb567bd3d3257719144c8abbd4d2c1151cc32e0ecf39baaa"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/previews/frame-00512.jpg",
+          "before": "bd2e884f0d0446d3fe8e59dcd1950317c0f739ea668db01abb1dbdacad02c3e0",
+          "after": "02d71f30e1f0d5d4895cb605a593aa9168b3eaa5bb7b421468d8dacd3b1b33cb"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/previews/frame-00524.jpg",
+          "before": "3d36f48183da8197e2c7f9d6e02c6e0ab05b2925019946ec83f8614758eab5fe",
+          "after": "7d178d33c6e413f9cd9daa0fc8697e543c6e7ab9ccbeb04d523800a2eb1d7936"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/previews/frame-00580.jpg",
+          "before": "6e6650d79b199ad8e12178bfbec59c0fc00c169a0012cb709518a416b77c6120",
+          "after": "0c8e73567931af499b903c382e3669757cf2b3c141c0299fc9fd3062f7fc943f"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/previews/frame-00731.jpg",
+          "before": "d9f7328ad170712f9c4a90f389e1d3428b7e77920f48a367bd067c3056f66ccd",
+          "after": "b40e9e41e7d707921e5ca4a99474d04a0f049672f9c1a75090a8d5191f842a32"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/previews/frame-00929.jpg",
+          "before": "41f7ed5287584803a1b6559291caea912f3dec3f876f908309e5cd488a31ba30",
+          "after": "d9fabad3452ca1360f085b91138608703a900055cd120799df780e36aacbdf45"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/previews/frame-01056.jpg",
+          "before": "c2a7db84ed22bc6ab41d98cb2678843bf65d3872e2771a69cd93ccdb7f6a1561",
+          "after": "3412d645ae90b2a5825bed8886b2cc43e1c6986e2b36965eff3c8ba1e98d4a41"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/previews/preview-check.json",
+          "before": "4dcbcf845cd6a843afbc4263a2c64c6d6589bca76727451c04edbe7f27e12f20",
+          "after": "a8b1832763a878d7a7eeee1f7724498ef16dc6d8be6535965847995d25eb9ddf"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/previews/preview-sheet.jpg",
+          "before": "fca2a783a4346753afe03e2de3ab7f46876fcb802ea2456482256b0cb1e5e572",
+          "after": "db5114eb32bc1bdf3769a81f0824f067529d04e390138fd78de06837deb3f362"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/render-metrics.json",
+          "before": "7efdfd73211164fe48c2a81a56bf75748d86cad11b53d1a98ca3f58c532b11a2",
+          "after": "1684b5ed67105c7964ba2cb2a20d78450d9e03938c32a116d822e69cd2b051ed"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/segment-receipts.json",
+          "before": "4e34f839630531c3704d3cd223032dbcedbcfd939da7907383fefee7f5db6d76",
+          "after": "578cd45dedc8a4ad78063acd5c861d6c5b2778db460a7707643c48aec35aedc7"
+        },
+        {
+          "path": "films/nguoi-viet-phan-tiep-theo/pilot/storyboard.md",
+          "before": "5519cdc824a0d20ca2a310ee68aa6c30b78677e31b1bf240276155d7bc62542f",
+          "after": "67d4e01e3b72e090c81f9338988da9e022a3823a4c8e5a324a862c943fbd8eac"
+        }
+      ],
+      "checked_existing_hashes": 868,
+      "note": "Read-only audit. External concurrent work observed; no global unchanged claim; ignored files not fully inventoried."
+    }
+  ],
+  "pilot_sha256": "c39683e870306bbaa6326838c7356b8b6ad3ab0c5d44d06ccd916e780a6d8070",
+  "pilot_bytes": 63947355,
+  "mutations_by_this_audit": "Only research/phase-00.1 supplemental artifacts; no upstream writes or commits",
+  "limits": "Snapshot reads are not an atomic filesystem freeze; external FLAGSHIP-014 source, media samples and evidence changed. No changed retail-r5/Phase01.8 files among previously hashed files."
+}

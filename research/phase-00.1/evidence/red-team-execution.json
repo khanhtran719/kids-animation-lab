@@ -1,0 +1,30 @@
+{
+  "checked_date": "2026-12-02",
+  "task": "phase001_red_team",
+  "role": "generic specialist with product_manager instructions",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "confirmed_runtime_model": null,
+  "model_limit": "CLI events do not attest model identity",
+  "thread_id": "01a234bc-c4ba-7943-8f74-4f02dc6891d0",
+  "execution": "fresh CLI context, ephemeral, read-only assignment",
+  "exit_code": 0,
+  "exit_evidence": "parent write_stdin session13768 returned exit_code0; retained JSONL turn.completed",
+  "turn_completed": true,
+  "usage_reported": {
+    "input_tokens": 1136171,
+    "cached_input_tokens": 1040640,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 12816,
+    "reasoning_output_tokens": 4070
+  },
+  "input_sha256": "edba6b5e66be8a236328710c6409f80196d67966969e307be7596b366381c2b6",
+  "raw_report_sha256": "17356742a8af754ce4f825220f5c787cc65774d6476fe1cf3fe7f73dea760ddc",
+  "initial_attempt": "sandbox initialization failure retained separately; escalated retry approved",
+  "limitations": [
+    "AI review, not human certification",
+    "reviewer assessed Phase00, not final Phase00.1 drafts",
+    "no runtime tests or audiovisual observation by reviewer",
+    "no cost inferred from tokens"
+  ]
+}

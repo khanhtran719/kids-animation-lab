@@ -1,0 +1,25 @@
+{
+  "checked_date_ict": "2026-12-02",
+  "review_type": "Coordinator transcription and consistency check; no independent recoding",
+  "definition_ids_match": true,
+  "active_criteria_count": 18,
+  "proposed_only_criteria_count": 12,
+  "mapped_works": 6,
+  "mapping_rows": 108,
+  "each_work_has_exactly_18_unique_ids": true,
+  "criterion_names_match": true,
+  "classes": {
+    "HYPOTHESIS": 6,
+    "UNKNOWN": 89,
+    "SUPPORTED": 13
+  },
+  "no_fabricated_av_or_scores": true,
+  "corpus_still30": true,
+  "fictional_example_excluded": true,
+  "source_images_intact": true,
+  "baseline37_unchanged": true,
+  "independent_raw_report_unchanged": true,
+  "extension30_adopted": false,
+  "phase01_started": false,
+  "status": "PASS"
+}

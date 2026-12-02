@@ -1,0 +1,30 @@
+{
+  "checked_date_ict": "2026-12-02",
+  "review_type": "coordinator self-review; not independent final-draft approval",
+  "required_reports": 11,
+  "missing_reports": [],
+  "broken_local_links": [],
+  "json_parse_errors": [],
+  "csv_data_rows": {
+    "corpus-validation.csv": 30,
+    "business-sensitivity.csv": 27,
+    "corpus-18-criterion-mapping.csv": 108,
+    "market-channel-validation.csv": 41
+  },
+  "baseline37_unchanged": true,
+  "checks_not_run": [
+    "full audiovisual corpus",
+    "child outcomes",
+    "full system regression",
+    "production render",
+    "commercial rights clearance",
+    "final human acceptance"
+  ],
+  "status": "PASS",
+  "source_text_delivery": "Web access metadata retained; no full policy page reproduction in web-policy1.json",
+  "final_manifest": "../SHA256SUMS.txt; all other supplemental files, excludes manifest itself",
+  "supplemental_markdown": [
+    "animation-corpus-analysis.md"
+  ],
+  "criteria_update": "criteria-update-validation.json"
+}

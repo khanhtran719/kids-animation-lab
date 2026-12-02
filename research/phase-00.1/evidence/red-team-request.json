@@ -1,0 +1,11 @@
+{
+  "task": "phase001_red_team",
+  "role_instructions": "product_manager",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "role_default_effort": "medium",
+  "context": "fresh CLI; ephemeral; read-only",
+  "input_sha256": "edba6b5e66be8a236328710c6409f80196d67966969e307be7596b366381c2b6",
+  "status": "PREPARED",
+  "preparation_failure": "Python tomllib unavailable; no install; parsed literal role instructions instead"
+}

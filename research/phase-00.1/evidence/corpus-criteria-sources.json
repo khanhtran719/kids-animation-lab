@@ -1,0 +1,63 @@
+{
+  "checked_date": "2026-12-02",
+  "provenance": "User-supplied screenshots, visually read from conversation; copied without modification",
+  "evidence_class": "VERIFIED as received text; not independent validation of method or historical authorship",
+  "images": [
+    {
+      "source_id": "USR-CRITERIA-01",
+      "supplied_date": "2026-12-02",
+      "source_path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/TemporaryItems/NSIRD_screencaptureui_Bp4OVa/Screenshot 2026-12-02 at 10.27.19.png",
+      "retained_path": "evidence/corpus-criteria-images/01-criteria-01-07.png",
+      "sha256": "cec4218ad93c055cafa0054f75d697e1fa33d82488d43d8a085362572c5b7405",
+      "bytes": 87641,
+      "scope": "18-criteria definition, group A"
+    },
+    {
+      "source_id": "USR-CRITERIA-02",
+      "supplied_date": "2026-12-02",
+      "source_path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/TemporaryItems/NSIRD_screencaptureui_LmqITM/Screenshot 2026-12-02 at 10.27.25.png",
+      "retained_path": "evidence/corpus-criteria-images/02-criteria-08-13.png",
+      "sha256": "eebf041c971296f1c27843056e6b4b40a7695368ec2b4f582d4f4aede22886da",
+      "bytes": 75881,
+      "scope": "18-criteria definition, group B"
+    },
+    {
+      "source_id": "USR-CRITERIA-03",
+      "supplied_date": "2026-12-02",
+      "source_path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/TemporaryItems/NSIRD_screencaptureui_wEqRqA/Screenshot 2026-12-02 at 10.27.31.png",
+      "retained_path": "evidence/corpus-criteria-images/03-criteria-14-18.png",
+      "sha256": "d9cb84e39e62bb00b605827fc0c7ef918ea855f761f7c5b1faef9713d6172ea7",
+      "bytes": 78008,
+      "scope": "18-criteria definition, groups C/D"
+    },
+    {
+      "source_id": "USR-CRITERIA-04",
+      "supplied_date": "2026-12-02",
+      "source_path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/TemporaryItems/NSIRD_screencaptureui_P7xEnu/Screenshot 2026-12-02 at 10.28.15.png",
+      "retained_path": "evidence/corpus-criteria-images/04-fictional-example.png",
+      "sha256": "5e5c299e20cdd53e31cf49f990189e908742b996e03031d4a553bce241dc0338",
+      "bytes": 674255,
+      "scope": "fictional illustration; excluded from corpus"
+    },
+    {
+      "source_id": "USR-CRITERIA-05",
+      "supplied_date": "2026-12-02",
+      "source_path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/TemporaryItems/NSIRD_screencaptureui_2GNklC/Screenshot 2026-12-02 at 10.28.20.png",
+      "retained_path": "evidence/corpus-criteria-images/05-fictional-example-analysis.png",
+      "sha256": "289134c3c370200d72a00313ccda802084fb8ddbf7766b240f6d84f49b9d130b",
+      "bytes": 104208,
+      "scope": "fictional example analysis; excluded from corpus"
+    },
+    {
+      "source_id": "USR-CRITERIA-06",
+      "supplied_date": "2026-12-02",
+      "source_path": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/TemporaryItems/NSIRD_screencaptureui_SzPEhp/Screenshot 2026-12-02 at 10.28.27.png",
+      "retained_path": "evidence/corpus-criteria-images/06-proposed-criteria-19-30.png",
+      "sha256": "e64f6d68bec0748fde0a2bc99479256fe93a6dfcc842f4c8ac86a8464bb95100",
+      "bytes": 128031,
+      "scope": "proposal only; no adoption instruction"
+    }
+  ],
+  "fictional_example_is_corpus": false,
+  "extension30_adopted": false
+}

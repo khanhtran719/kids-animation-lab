@@ -1,0 +1,35 @@
+{
+  "checked_date": "2026-12-02",
+  "scope": "metadata-only retained evidence; full retrieved web text omitted from delivery",
+  "original_capture_sha256": "9d779e006b56d7c8d7ce68387cef7be0e7f2bfc6fad79057c7e37c3a338e4fb9",
+  "sources": [
+    {
+      "batch": "policy1",
+      "checked_date": "2026-12-02",
+      "title": "YouTube channel monetization policies - YouTube Help (https://support.google.com/youtube/answer/1311392?hl=en)",
+      "retrieval_metadata": "【turn0view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://support.google.com/youtube/answer/1311392?hl=en\",\"lineno\":null}); Total lines: 304",
+      "error": null
+    },
+    {
+      "batch": "policy1",
+      "checked_date": "2026-12-02",
+      "title": "Set your channel or video’s audience - Computer - YouTube Help (https://support.google.com/youtube/answer/9527654?hl=en)",
+      "retrieval_metadata": "【turn0view1】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://support.google.com/youtube/answer/9527654?hl=en\",\"lineno\":null}); Total lines: 256",
+      "error": null
+    },
+    {
+      "batch": "policy1",
+      "checked_date": "2026-12-02",
+      "title": "pubmed.ncbi.nlm.nih.gov (https://pubmed.ncbi.nlm.nih.gov/27732719/)",
+      "retrieval_metadata": "【turn0view2】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://pubmed.ncbi.nlm.nih.gov/27732719/\",\"lineno\":null}); Total lines: 1",
+      "error": null
+    },
+    {
+      "batch": "policy1",
+      "checked_date": "2026-12-02",
+      "title": "News release: Privacy Commissioner of Canada launches Children’s Privacy Code to support strong online protections for youth - Office of the Privacy Commissioner of Canada (https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261020/)",
+      "retrieval_metadata": "【turn0view3】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261020/\",\"lineno\":null}); Total lines: 119",
+      "error": null
+    }
+  ]
+}

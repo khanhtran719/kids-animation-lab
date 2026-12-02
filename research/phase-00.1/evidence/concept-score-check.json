@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-02",
+  "method": "sum(weight * score / 5); arithmetic only",
+  "rows": [
+    {
+      "title": "S01 — Fold & Found (5–8) — 93/100",
+      "declared": 93,
+      "recomputed": 93.0,
+      "match": true
+    },
+    {
+      "title": "S02 — Pocket Post (5–8) — 88/100",
+      "declared": 88,
+      "recomputed": 88.0,
+      "match": true
+    },
+    {
+      "title": "S03 — The Puddle Observatory (6–9) — 83/100",
+      "declared": 83,
+      "recomputed": 83.0,
+      "match": true
+    },
+    {
+      "title": "S04 — Quiet Corner Club (5–8) — 84/100",
+      "declared": 84,
+      "recomputed": 84.0,
+      "match": true
+    },
+    {
+      "title": "S05 — The Lost-and-Found Map (7–10) — 80/100",
+      "declared": 80,
+      "recomputed": 80.0,
+      "match": true
+    },
+    {
+      "title": "S06 — Cloud Pocket (2–4) — 76/100",
+      "declared": 76,
+      "recomputed": 76.0,
+      "match": true
+    },
+    {
+      "title": "S07 — Button Street Band (5–8) — 75/100",
+      "declared": 75,
+      "recomputed": 75.0,
+      "match": true
+    },
+    {
+      "title": "S08 — Tiny Museum After Hours (7–10) — 72/100",
+      "declared": 72,
+      "recomputed": 72.0,
+      "match": true
+    },
+    {
+      "title": "S09 — The Garden Exchange (5–8) — 81/100",
+      "declared": 81,
+      "recomputed": 81.0,
+      "match": true
+    },
+    {
+      "title": "S10 — Milo Makes Room (2–4) — 72/100",
+      "declared": 72,
+      "recomputed": 72.0,
+      "match": true
+    },
+    {
+      "title": "S11 — The Lantern Letters (5–8) — 81/100",
+      "declared": 81,
+      "recomputed": 81.0,
+      "match": true
+    },
+    {
+      "title": "S12 — Two Left Feet (5–8) — 70/100",
+      "declared": 70,
+      "recomputed": 70.0,
+      "match": true
+    },
+    {
+      "title": "S13 — The Slow Little Library (5–8) — 79/100",
+      "declared": 79,
+      "recomputed": 79.0,
+      "match": true
+    },
+    {
+      "title": "S14 — Window Weather Watch (6–9) — 79/100",
+      "declared": 79,
+      "recomputed": 79.0,
+      "match": true
+    },
+    {
+      "title": "S15 — The Puzzle Picnic (7–10) — 76/100",
+      "declared": 76,
+      "recomputed": 76.0,
+      "match": true
+    }
+  ]
+}

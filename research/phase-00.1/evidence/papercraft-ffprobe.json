@@ -1,0 +1,10 @@
+{
+  "checked_date": "2026-12-02",
+  "result": {
+    "chunk_id": "f6638f",
+    "wall_time_seconds": 7.822996916,
+    "exit_code": 0,
+    "original_token_count": 167,
+    "output": "{\n    \"programs\": [\n\n    ],\n    \"stream_groups\": [\n\n    ],\n    \"streams\": [\n        {\n            \"codec_name\": \"h264\",\n            \"width\": 1920,\n            \"height\": 1080,\n            \"r_frame_rate\": \"30/1\",\n            \"nb_read_frames\": \"1422\"\n        },\n        {\n            \"codec_name\": \"aac\",\n            \"sample_rate\": \"48000\",\n            \"channels\": 2,\n            \"r_frame_rate\": \"0/0\",\n            \"nb_read_frames\": \"2222\"\n        },\n        {\n            \"codec_name\": \"mov_text\",\n            \"r_frame_rate\": \"0/0\",\n            \"nb_read_frames\": \"17\"\n        }\n    ],\n    \"format\": {\n        \"duration\": \"47.400000\",\n        \"size\": \"63947355\"\n    }\n}\n"
+  }
+}

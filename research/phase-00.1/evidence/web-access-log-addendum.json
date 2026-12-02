@@ -1,0 +1,359 @@
+[
+  {
+    "batch": "policy-detail",
+    "checked_date": "2026-12-02",
+    "title": "Understand ad revenue analytics - YouTube Help (https://support.google.com/youtube/answer/9314357?hl=en)",
+    "retrieval_metadata": "【turn19view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://support.google.com/youtube/answer/9314357?hl=en\",\"lineno\":null}); Total lines: 179",
+    "error": null
+  },
+  {
+    "batch": "policy-detail",
+    "checked_date": "2026-12-02",
+    "title": "FTC Finalizes Changes to Children’s Privacy Rule Limiting Companies’ Ability to Monetize Kids’ Data | Federal Trade Commission (https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-finalizes-changes-childrens-privacy-rule-limiting-companies-ability-monetize-kids-data)",
+    "retrieval_metadata": "【turn19view1】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-finalizes-changes-childrens-privacy-rule-limiting-companies-ability-monetize-kids-data\",\"lineno\":null}); Total lines: 40",
+    "error": null
+  },
+  {
+    "batch": "policy-detail",
+    "checked_date": "2026-12-02",
+    "title": "Children’s Online Privacy Code | OAIC (https://www.oaic.gov.au/privacy/privacy-registers/privacy-codes/childrens-online-privacy-code)",
+    "retrieval_metadata": "【turn19view2】 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({\"ref_id\":\"turn17view4\",\"pattern\":\"2026\"}); Total lines: 297",
+    "error": null
+  },
+  {
+    "batch": "policy-detail",
+    "checked_date": "2026-12-02",
+    "title": "Federal trademark searching | USPTO (https://www.uspto.gov/trademarks/search/federal-trademark-searching)",
+    "retrieval_metadata": "【turn19view3】 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({\"ref_id\":\"turn17view6\",\"pattern\":\"comprehensive\"}); Total lines: 596",
+    "error": null
+  },
+  {
+    "batch": "policy-detail",
+    "checked_date": "2026-12-02",
+    "title": "The Paper Girls Show (https://www.papergirls.com/)",
+    "retrieval_metadata": "【turn19view4】 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({\"ref_id\":\"turn16view4\",\"pattern\":\"paper\"}); Total lines: 216",
+    "error": null
+  },
+  {
+    "batch": "policy-detail",
+    "checked_date": "2026-12-02",
+    "title": "Daniel Tiger's Neighborhood | Daniel Finds Something to Do/Daniel’s Royal Good Time | Season 4 | Episode 1 | PBS (https://www.pbs.org/video/daniel-finds-something-to-dodaniels-royal-good-time-mvl8lp/)",
+    "retrieval_metadata": "【turn19view5】 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({\"ref_id\":\"turn16view0\",\"pattern\":\"Season 4 Episode\"}); Total lines: 1014",
+    "error": null
+  },
+  {
+    "batch": "policy-detail",
+    "checked_date": "2026-12-02",
+    "title": "Daniel Tiger's Neighborhood | Daniel Gets Frustrated/Frustration at School | Season 1 | Episode 36 | PBS (https://www.pbs.org/video/daniel-tigers-neighborhood-daniel-gets-frustratedfrustration-school/)",
+    "retrieval_metadata": "【turn19view6】 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({\"ref_id\":\"turn16view2\",\"pattern\":\"Season 1 Episode\"}); Total lines: 1083",
+    "error": null
+  },
+  {
+    "batch": "policy-detail",
+    "checked_date": "2026-12-02",
+    "title": "Daniel Tiger's Neighborhood | Someone Else's Feelings/Empathy at School | Season 1 | Episode 40 | PBS (https://www.pbs.org/video/daniel-tigers-neighborhood-someone-elses-feelingsempathy-school/)",
+    "retrieval_metadata": "【turn19view7】 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({\"ref_id\":\"turn16view3\",\"pattern\":\"Season 1 Episode\"}); Total lines: 1148",
+    "error": null
+  },
+  {
+    "batch": "development-final",
+    "checked_date": "2026-12-02",
+    "title": "pubmed.ncbi.nlm.nih.gov (https://pubmed.ncbi.nlm.nih.gov/27732719/)",
+    "retrieval_metadata": "【turn22view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"turn18search1\",\"lineno\":230}); Total lines: 1",
+    "error": null
+  },
+  {
+    "batch": "development-final",
+    "checked_date": "2026-12-02",
+    "title": "Further examination of the immediate impact of television on children's executive function - PubMed (https://pubmed.ncbi.nlm.nih.gov/25822897/)",
+    "retrieval_metadata": "【turn22view1】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"turn18search4\",\"lineno\":230}); Total lines: 374",
+    "error": null
+  },
+  {
+    "batch": "development-final",
+    "checked_date": "2026-12-02",
+    "title": "Internal Error ()",
+    "retrieval_metadata": "【turn22view2】 [wordlim: 200] Source: open({\"ref_id\":\"turn18search5\",\"lineno\":null}); ",
+    "error": "Failed to fetch https://eric.ed.gov/?id=EJ1002752: (400) Timeout fetching"
+  },
+  {
+    "batch": "development-final",
+    "checked_date": "2026-12-02",
+    "title": "Internal Error ()",
+    "retrieval_metadata": "【turn22view3】 [wordlim: 200] Source: open({\"ref_id\":\"turn18search2\",\"lineno\":null}); ",
+    "error": "Failed to fetch https://www.tandfonline.com/doi/abs/10.1080/17482798.2024.2356958: (403) Forbidden"
+  },
+  {
+    "batch": "development-final",
+    "checked_date": "2026-12-02",
+    "title": "Younger phone owners, the rise of AI, and consumption over creation – our latest look at UK children’s media lives (https://www.ofcom.org.uk/online-safety/protecting-children/younger-phone-owners-the-rise-of-ai-and-consumption-over-creation-our-latest-look-at-uk-childrens-media-lives)",
+    "retrieval_metadata": "【turn22view4】 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({\"ref_id\":\"turn20view1\",\"pattern\":\"Published\"}); Total lines: 185",
+    "error": null
+  },
+  {
+    "batch": "development-final",
+    "checked_date": "2026-12-02",
+    "title": "From apps to AI search: how the UK goes online in 2025 (https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/from-apps-to-ai-search-how-the-uk-goes-online-in-2025)",
+    "retrieval_metadata": "【turn22view5】 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({\"ref_id\":\"turn20view2\",\"pattern\":\"96%\"}); Total lines: 209",
+    "error": null
+  },
+  {
+    "batch": "development-final",
+    "checked_date": "2026-12-02",
+    "title": "eSafety report shows widespread underage use of social media and minimal measures to prevent kids signing up | eSafety Commissioner (https://www.esafety.gov.au/newsroom/media-releases/esafety-report-shows-widespread-underage-use-of-social-media-and-minimal-measures-to-prevent-kids-signing-up)",
+    "retrieval_metadata": "【turn22view6】 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({\"ref_id\":\"turn20view3\",\"pattern\":\"8 to 12\"}); Total lines: 297",
+    "error": null
+  },
+  {
+    "batch": "market-context",
+    "checked_date": "2026-12-02",
+    "title": "The 2025 Common Sense Census: Media Use by Kids Zero to Eight | Common Sense Media (https://about.commonsensemedia.org/research/reports/2025-common-sense-census-media-use-kids-zero-eight)",
+    "retrieval_metadata": "【turn20view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://about.commonsensemedia.org/research/reports/2025-common-sense-census-media-use-kids-zero-eight\",\"lineno\":null}); Total lines: 91",
+    "error": null
+  },
+  {
+    "batch": "market-context",
+    "checked_date": "2026-12-02",
+    "title": "Younger phone owners, the rise of AI, and consumption over creation – our latest look at UK children’s media lives (https://www.ofcom.org.uk/online-safety/protecting-children/younger-phone-owners-the-rise-of-ai-and-consumption-over-creation-our-latest-look-at-uk-childrens-media-lives)",
+    "retrieval_metadata": "【turn20view1】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.ofcom.org.uk/online-safety/protecting-children/younger-phone-owners-the-rise-of-ai-and-consumption-over-creation-our-latest-look-at-uk-childrens-media-lives\",\"lineno\":null}); Total lines: 185",
+    "error": null
+  },
+  {
+    "batch": "market-context",
+    "checked_date": "2026-12-02",
+    "title": "From apps to AI search: how the UK goes online in 2025 (https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/from-apps-to-ai-search-how-the-uk-goes-online-in-2025)",
+    "retrieval_metadata": "【turn20view2】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/from-apps-to-ai-search-how-the-uk-goes-online-in-2025\",\"lineno\":null}); Total lines: 209",
+    "error": null
+  },
+  {
+    "batch": "market-context",
+    "checked_date": "2026-12-02",
+    "title": "eSafety report shows widespread underage use of social media and minimal measures to prevent kids signing up | eSafety Commissioner (https://www.esafety.gov.au/newsroom/media-releases/esafety-report-shows-widespread-underage-use-of-social-media-and-minimal-measures-to-prevent-kids-signing-up)",
+    "retrieval_metadata": "【turn20view3】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.esafety.gov.au/newsroom/media-releases/esafety-report-shows-widespread-underage-use-of-social-media-and-minimal-measures-to-prevent-kids-signing-up\",\"lineno\":null}); Total lines: 297",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "The Paper Girls Show (https://www.papergirls.com/)",
+    "retrieval_metadata": "【turn23search0】 [wordlim: 200] Crawled: today; # About The Paper Girls Show ... Caily, Reese and their friends find inspiration for their inventions in the “real world” and in Confetti, a secret “paper world” where imagination and creativity run wild – with sometimes hilarious results.",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "Newest LINE creators' stickers | LINE STORE (https://store.line.me/stickershop/showcase/new_creators?page=12)",
+    "retrieval_metadata": "【turn23search1】 [wordlim: 200] Crawled: 6 days ago;   * Animation only icon Axolotl & Hermit Crab: Pocket Post",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "The Paper Girls Show (https://olivia-levenson-6cz4.squarespace.com/)",
+    "retrieval_metadata": "【turn23search2】 [wordlim: 200] Crawled: 3 months ago; # About The Paper Girls Show ... Caily, Reese and their friends find inspiration for their inventions in the “real world” and in Confetti, a secret “paper world” where imagination and creativity run wild – with sometimes hilarious results.",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "Home - Paper Girl's World (https://papergirlsworld.com/)",
+    "retrieval_metadata": "【turn23search3】 [wordlim: 200] Crawled: 3 weeks ago; Judy Williamson’s Paper Girl’s World offers a captivating journey back in time, chronicling the author’s globe-trotting adventures while on assignment for Texas’ two largest newspapers, The Dallas Morning News and the Houston Chronicle. ... Cultural and geopolitical updates throughout the narrative seamlessly connect the past with the present, making Paper Girls’ World not just a trip down memory lane but a vibrant exploration of how travel has evolved over the decades. ... Not only is she a graceful guide, but her writing is smart and insightful, leaving readers entertained and smarter about the world.\"",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "Producers — The Paper Girls Show (https://www.papergirls.com/producers)",
+    "retrieval_metadata": "【turn23search4】 [wordlim: 200] Crawled: 4 weeks ago; Welcome to The Paper Girls Show, a new, MIPTV- and Kidscreen-award-winning YouTube animated series designed to inspire girls ages 6-8 to think critically about their own everyday problems and create innovative solutions. ... Set in unique locations such as the local makerspace/bookstore, The Paper Girls Show tells the story of pals Caily and Reese, who find ideas for their inventions in the “real world” and in Confetti, a secret world where everything and everyone is made of paper and imagination runs wild.",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "About (https://paperwrld.com/pages/about-us)",
+    "retrieval_metadata": "【turn23search5】 [wordlim: 200] Crawled: 3 weeks ago; In 2020, during a time when the world was searching for connection and comfort, PaperWrld was born from a deep love for journaling, scrapbooking, and bullet journaling. ... The founders of PaperWrld were just like you—passionate about the tactile joy of putting pen to paper.",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "ANZ Street Portraits - Jenny Munro 60 | Videos & Movies on Vimeo (https://vimeo.com/181146249)",
+    "retrieval_metadata": "【turn23search6】 [wordlim: 200] Crawled: last week; Animation: Dirty Puppet",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "Meet Sep Riahi and The Paper Girls Show - Love Paper (https://lovepaperna.org/2026/10/07/meet-sep-riahi-and-the-paper-girls-show/)",
+    "retrieval_metadata": "【turn23search7】 [wordlim: 200] Published: last month; Crawled: last month; Our ambition is to build the world’s first truly global children’s media franchise built around paper, creativity, and making. ... ##### About The Paper Girls",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "Family Day at the Paper Museum | Robert C. Williams Museum of Papermaking (https://paper.gatech.edu/family-day-paper-museum)",
+    "retrieval_metadata": "【turn23search8】 [wordlim: 200] Crawled: last month; Image: Family Day at the Paper Museum, young girl making paper, red tulip origami, Paper Girls Show characters, and stop- motion animation shooting star example ...  Learn more about the Paper Girls Show book here https://www.papergirls.com/book",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "Papers WORLD Official: TikTok, Instagram, X, Twitter | Linktree (https://linktr.ee/papersworld)",
+    "retrieval_metadata": "【turn23search9】 [wordlim: 200] Crawled: 2 weeks ago; ## paper touch life ... To help keep our community authentic, we're showing information about accounts on Linktree. ... The social media accounts linked to from Papers WORLD are: • Instagram • TikTok • YouTube • X Besides social media accounts, papersworld has populated their site with: • Twitter",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "Let's Chat! – The Paper Girls (https://thepapergirls.com/pages/email-contact)",
+    "retrieval_metadata": "【turn23search10】 [wordlim: 200] Crawled: last month; #### About ... Located in California's Central Valley, where farmers are feeding the world. ... Email: hello@thepapergirls.com",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "The Paper Girls - Stationery & Notepads (https://thepapergirls.com/)",
+    "retrieval_metadata": "【turn23search11】 [wordlim: 200] Crawled: last month;   *   *   * Custom stationery, proudly made & sourced in the U.S.A.... pretty paper makes the world go 'round! ... Let's talk about paper and all the things. ... Rest assured that the whites will match, the print will line up and the font that you love will be the star of the show. ... Email: hello@thepapergirls.com",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "Copyright Policy — The Paper Girls Show (https://www.papergirls.com/copyright-policy)",
+    "retrieval_metadata": "【turn23search12】 [wordlim: 200] Crawled: last month; These Terms apply to all users of our affiliated websites, including, without limitation: www.globaltinker.com, www.papergirls.com, and www.styleengineersworldwide.com (the “Websites”), the Company Instagram, the Company YouTube, and any other platform or related platform where the Company offers its Services or Products (as defined below) related to S.T.E.A.M. fields, or other services accessible therefrom (referred to collectively as the “Platform” or “Platforms”). ... Identification of the copyrighted work claimed to have been infringed, or, if multiple copyrighted works at a single online site are covered by a single notification, a representative list of such works at that site.",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "Remove means it’s a tag you have already that should be removed. Add means you should add (https://fiverr-res.cloudinary.com/image/upload/f_pdf%2Cq_auto/v1/attachments/delivery/asset/f745e49f9396af33457515a6ad2f6b9b-1602679087/The%20Paper%20Girls%20Show%20Tags%20and%20Descriptions%20%28All%20Episodes%29%20.pdf#page=12)",
+    "retrieval_metadata": "【turn23search48】 [wordlim: 200] Published: 6 months ago; If inspired by the song or curious about the topic, please feel free to read our Educational ... Show\"​ ​https://www.papergirls.com/education ... Twitter: ​https://twitter.com/PaperGirlsTV",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "Home - Paper Girl (https://www.papergirlnow.com/)",
+    "retrieval_metadata": "【turn23search13】 [wordlim: 200] Published: 1.6 years ago; Crawled: 3 weeks ago; ## Dive into the Vibrant Universe of Paper Girls Zines ... Discover what our readers and collectors love about Paper Girl. ... The art and zines here have completely changed how I see the world—absolutely stunning!",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "‎Pocket-Post App - App Store (https://apps.apple.com/ng/app/pocket-post/id6786199759)",
+    "retrieval_metadata": "【turn23search14】 [wordlim: 200] Crawled: last month; Pocket-Post ... Description: Pocket Post is a cozy arcade sorting game set inside a warm little post office.",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "Fold 'Em Review: Rules, RTP and Butterfly Press (https://bonustiime.com/casino-games/all-games/fold-em/)",
+    "retrieval_metadata": "【turn23search15】 [wordlim: 200] Published: yesterday; Crawled: today; Fold ‘Em is an instant game by Munin Games that reveals each round through an animation of paper folding into a stack. ... Fold ‘Em uses its paper folding animation to show an outcome already decided when the bet was placed.",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "James McMurdock (https://publications.parliament.uk/pa/cm5902/cmselect/cmstandards/752/report.html)",
+    "retrieval_metadata": "【turn23search16】 [wordlim: 200] Published: 4 weeks ago; Crawled: last week; He believed that the most likely cause of the error was either a “pocket post” from the Samsung or one of his children accidentally posting on his iPhone, but that “I do not state the error is limited to only these scenarios”; and^{61}",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "Issue 4  27 March 2025 (https://www.yangebupps.wa.edu.au/_files/ugd/ccc952_b6e7353c068a4e71a026674f5fdf6ec2.pdf#page=3)",
+    "retrieval_metadata": "【turn23search49】 [wordlim: 200] Published: 7 months ago; to Quiet Corner Club in the Library on Mondays.",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "A 'Wide' Galaxy Z Fold animation seems to be on the loose in Samsung's software | Android Central (https://www.androidcentral.com/phones/samsung-galaxy/a-wide-galaxy-z-fold-animation-seems-to-be-on-the-loose-in-samsungs-software)",
+    "retrieval_metadata": "【turn23search17】 [wordlim: 200] Published: 9 months ago; Crawled: today; Image: An alleged animation of the &quot;Wide&quot; Galaxy Z Fold, which shows off its wider cover and internal displays. ... It lines up with what was reportedly found for the Flip 8 and Fold 8, though slightly modified.",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "mirui — no_std UI framework for embedded, desktop, and WebAssembly (https://mirui.rs/)",
+    "retrieval_metadata": "【turn23search18】 [wordlim: 200] Crawled: last week; Pocket Post13 / 13 Image Twin Beacons02 / 13 Image",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "James McMurdock (https://committees.parliament.uk/publications/55624/standard/pdf#page=19)",
+    "retrieval_metadata": "【turn23search50】 [wordlim: 200] Published: 4 weeks ago; Crawled: 4 weeks ago; He believed that the most likely cause of the error was either a “pocket post” from the Samsung or one of his children accidentally posting on his iPhone, but that “I do not state the error is limited to only these scenarios”; and⁶¹",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "Browse December 14, 2001 Trademarks by Filing Date :: Trademark Resources :: Justia Trademarks (https://trademarks.justia.com/browse-by-date/2001/december/14/11.html)",
+    "retrieval_metadata": "【turn23search19】 [wordlim: 200] Published: 25.0 years ago; Crawled: 6 days ago; Owned by: DREAMWORKS ANIMATION L.L.C. ... #### POCKET POST",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "## Page 194 (https://www.inicreation.com/PDF/Paperness.pdf#page=98)",
+    "retrieval_metadata": "【turn23search51】 [wordlim: 200] Published: 17.1 years ago; Crawled: 4 weeks ago; On its inner surface, the words **“Paper World”** are formed from light-blue paper-string-like decorative lettering, resembling stitched or embroidered thread.",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "NEWS | 09",
+    "retrieval_metadata": "【turn23search52】 [wordlim: 200] Published: 4 months ago; Crawled: 2 days ago; What do you think about paper’s sustainability story? ... McKinsey, Goldman Sachs, and the World Economic Forum all point to the same conclusion: in an AI-driven world, the skills that matter most are the ones machines can’t easily replicate—critical thinking, creativity, collaboration, and curiosity. ... Promotional illustration titled “The Paper Girls Show.” ... Instagram: @PaperGirlsTV",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "# Children's (https://static1.squarespace.com/static/664f29ac5808db570178a0e9/t/69a978a38f38774a29bba06f/1772714147629/Rights%2BBacklist%2BCatalogue%2BLBF26_LR.pdf#page=30)",
+    "retrieval_metadata": "【turn23search53】 [wordlim: 200] Published: 9 months ago; Crawled: 2 weeks ago; - **Centre – The Paper Girls Show: Origami Craft Book:** Landscape-format cover with a turquoise background, colorful origami creations (including paper animals and folded shapes), and illustrations of two children. ... - **Right – World of Pollinators:** Portrait-format cover with a predominantly yellow background, a large orange-and-black monarch butterfly, smaller circular nature photographs, and insect and plant imagery. ... *Fun Projects, Over 600 Amazing Facts About Plants, Bees, Beetles, Birds, and Butterflies*",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "quiet corner club | DISBOARD: Discord Server List (https://disboard.org/server/948245485968302110)",
+    "retrieval_metadata": "【turn23search20】 [wordlim: 200] Crawled: 4 months ago; Image: quiet corner club",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "ANIMATED DOCS (https://animateddocs.com/)",
+    "retrieval_metadata": "【turn23search21】 [wordlim: 200] Crawled: today; We interviewed Fountain-Jardim about her 2026 film Doug + Me, an autoethnographic animated documentary short centered around the story of her uncle Doug, a victim of the 1990s AIDS epidemic. ... James Pollitt is an artist and facilitator whose animation practice focuses on the use of restricted or repurposed materials. ... I found their stylised shape, exaggerated movements and personalities a constant inspiration. ... I wanted to use a few visual styles; Origami being folded, dog movement, paper shapes and illustration formed by fold lines on the page. ... Another related project idea is another origami animation. ... I’d like to do a grey whale folding process video followed by an effect of the model splashing in and out of water.",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "Pocket Post Office OTPlan Activity Idea (https://otplan.com/activity/pocket-post-office/)",
+    "retrieval_metadata": "【turn23search22】 [wordlim: 200] Crawled: 2 months ago; # Pocket Post Office ... Maintain constant adult supervision during this activity, as these materials pose a choking hazard for children under five.",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "Post Office Stamps | TPT (https://www.teacherspayteachers.com/browse/elementary/preschool/programs?search=post+office+stamps)",
+    "retrieval_metadata": "【turn23search23】 [wordlim: 200] Crawled: 5 days ago; The Pocket Post Office | Pre-K & Kindergarten Activity Book Make early learning fun with a playful post office adventure!The Pocket Post Office is a 10-page printable activity book designed for preschool, Pre-K, and Kindergarten learners. ... These companion playdough mats give younger siblings a purposeful, hands-on seat at the table while older children complete their main Post Office unit study.",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "Cozy Corner Storytime — Once Upon a Pod (https://www.onceuponapod.com/podcast/cozy-corner-storytime/?order=newest)",
+    "retrieval_metadata": "【turn23search24】 [wordlim: 200] Crawled: today; ✨ Affirmations Included: • I am calm • I am safe • I am loved 🌙 Story Themes: • Friendship • Confidence • Courage • Emotional regulation • Mindfulness • Self-worth • Curiosity and exploration • Kindness 🎧 Perfect For: • Bedtime stories for kids • Calm-down time • Preschool and kindergarten children • Highly sensitive children • Rest time and quiet time • Family wind-down routines • Classroom calming corners • Mindfulness and relaxation ❤️ About Cozy Corner Storytime Cozy Corner Storytime was created by Tia to help children feel calm, capable, and loved through gentle storytelling, breathing exercises, mindfulness moments, and positive affirmations. ... ⏾ Ideal for Bedtime routines Quiet time Calm classroom moments Long car rides Wind-down time before sleep Mindfulness for kids Relaxing bedtime stories for children Cozy Corner Storytime is created and narrated by Tia, a children's mindfulness practitioner and mom of two. ... This calming story is part of the Cozy Corner Club - a gentle space filled with stories, sounds, and stillness to help little listeners feel safe, calm, and strong.",
+    "error": null
+  },
+  {
+    "batch": "concept-search",
+    "checked_date": "2026-12-02",
+    "title": "List of animated television series of 2018 (https://en.wikipedia.org/wiki/List_of_animated_television_series_of_2018)",
+    "retrieval_metadata": "【turn23search54】 [wordlim: 200] Crawled: last week; Cartoon Network  | Flash ...  Anatane: Saving the Children of Okura  | 1  | 26  | Canada ...  Polly Pocket  | 6  | 155  | Canada",
+    "error": null
+  }
+]

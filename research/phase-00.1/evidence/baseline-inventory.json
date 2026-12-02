@@ -1,0 +1,227 @@
+{
+  "checked_date": "2026-12-02",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 670,
+      "sha256": "c898fc03666f09cb03f09a571ebda986a8dcbdfd9795eb0af85a1351b69b8100",
+      "manifest_match": true
+    },
+    {
+      "file": "SHA256SUMS.txt",
+      "bytes": 3269,
+      "sha256": "b428e3a64c76b120fbfdd72e7a390ab0829a6e17926542d966985d818bb4b7ed",
+      "manifest_match": null
+    },
+    {
+      "file": "agent-catalog-proposal.md",
+      "bytes": 1238,
+      "sha256": "912416ee14da9bc0648ee0ef71744f956ac982c31e6eda117d44f485a00645b1",
+      "manifest_match": true
+    },
+    {
+      "file": "animation-corpus-analysis.md",
+      "bytes": 1193,
+      "sha256": "bba6e4e3a51182559796d0f1304a57c9f52e87943761485f3acd9e8d4835a2e0",
+      "manifest_match": true
+    },
+    {
+      "file": "audience-segmentation.md",
+      "bytes": 1672,
+      "sha256": "0f0344e17e1219492e89cbc9ecb91c37aa407d22e4424cdfec8eda19ab403599",
+      "manifest_match": true
+    },
+    {
+      "file": "business-scenario-model.md",
+      "bytes": 1002,
+      "sha256": "c7897f344c7bb70ae319ec660a0eff0f051e1e18e6ffc37d2d4369d45bc7bc0c",
+      "manifest_match": true
+    },
+    {
+      "file": "business-scenarios.csv",
+      "bytes": 427,
+      "sha256": "b319b0cfa4a22b34fc692aa0b694ed0ea96abd985d6c7c8c57eb3778e7cd8af6",
+      "manifest_match": true
+    },
+    {
+      "file": "child-development-research.md",
+      "bytes": 1533,
+      "sha256": "0c659ba2174de8ea268c1b2b2bf8929801947924fb29716f9a113cc433bc2d1a",
+      "manifest_match": true
+    },
+    {
+      "file": "child-safety-framework.md",
+      "bytes": 1614,
+      "sha256": "680c7bca59e6e5767651b3da1fb98d0de576932f85509384cdd72777fac2c0a4",
+      "manifest_match": true
+    },
+    {
+      "file": "competitor-dataset.csv",
+      "bytes": 11943,
+      "sha256": "f75c6bfd04ed86635394b36886075e6bd737dd9b785cab0e8050e6f886ff6851",
+      "manifest_match": true
+    },
+    {
+      "file": "content-opportunity-matrix.md",
+      "bytes": 1099,
+      "sha256": "502af6b892f9ae8cb77d7f3f27577caf88d488ab2285da545278f98d46fb7185",
+      "manifest_match": true
+    },
+    {
+      "file": "corpus-index.csv",
+      "bytes": 3383,
+      "sha256": "368d10e8623ae5fe9673257b1f64c14220cb46b8f4a3c28a1e243da3a99752b6",
+      "manifest_match": true
+    },
+    {
+      "file": "decision-log.md",
+      "bytes": 887,
+      "sha256": "864b28afa701f3338de7d6d8a23a7e39708757246a33d991065ae26bfec66094",
+      "manifest_match": true
+    },
+    {
+      "file": "executive-summary.md",
+      "bytes": 1456,
+      "sha256": "bb053b1ed3c663dc6595c1d29e3c42a3ee66604b48fd8d8c563d9e2188b61309",
+      "manifest_match": true
+    },
+    {
+      "file": "final-recommendation.md",
+      "bytes": 1739,
+      "sha256": "ed8c4924804662a672b0f5a7ce80d08c6f7ab702c92be35f8c3992ba6100190d",
+      "manifest_match": true
+    },
+    {
+      "file": "global-market-research.md",
+      "bytes": 2956,
+      "sha256": "a06741fbbb8fb03fed9369c973514e7953b1fac499343f7d4328759b06fbb22f",
+      "manifest_match": true
+    },
+    {
+      "file": "implementation-roadmap.md",
+      "bytes": 1705,
+      "sha256": "dcb9cf36ff3199d7c7d7dfbc63ebc70b8f45047d9ca5112497be450fbc8979a7",
+      "manifest_match": true
+    },
+    {
+      "file": "independent-red-team-review.md",
+      "bytes": 1666,
+      "sha256": "e211b40bcd973f797a1f3db5ea10b11d8097420d99eb2453131c26cac81b2f54",
+      "manifest_match": true
+    },
+    {
+      "file": "narrative-pattern-catalog.md",
+      "bytes": 1142,
+      "sha256": "2d1e939ca17059f3daa5d30dcd54f21ec65e69f1325bd6fd57d5fb852565ed8d",
+      "manifest_match": true
+    },
+    {
+      "file": "papercraft-feasibility.md",
+      "bytes": 2712,
+      "sha256": "433b06c1b5919e2f9e9235637ca79161841b963400440c323636090a3cee7d09",
+      "manifest_match": true
+    },
+    {
+      "file": "papercraft-handoff-contract.md",
+      "bytes": 1368,
+      "sha256": "57395a850732ca47f5cbe09111e7259caf85df2c8db7fea1359d81f505a75d15",
+      "manifest_match": true
+    },
+    {
+      "file": "production-economics.md",
+      "bytes": 1480,
+      "sha256": "798898513c70926688404e136d7fec45d96520084aeeff6453783f3b35469c31",
+      "manifest_match": true
+    },
+    {
+      "file": "proposed-lab-architecture.md",
+      "bytes": 2070,
+      "sha256": "ed171683ef36cf2b5ab94b9a867ae867fe7c26cfef2fb72b996b827596ab6874",
+      "manifest_match": true
+    },
+    {
+      "file": "quality-rubric-proposal.md",
+      "bytes": 1743,
+      "sha256": "153e5b32048ac19005498aa648b2321c9c66de30bda44a638c70c0936f3ad2aa",
+      "manifest_match": true
+    },
+    {
+      "file": "repository-audit.md",
+      "bytes": 2653,
+      "sha256": "74336afd98d51ed24e74f547ce9be3e0fc4375cebbc61668c44b3b5d623ad434",
+      "manifest_match": true
+    },
+    {
+      "file": "research-experiment-plan.md",
+      "bytes": 2467,
+      "sha256": "ca49544d6520338977af4e0e337ed4199e30133c42e3f8b3a4e803156f04ac3d",
+      "manifest_match": true
+    },
+    {
+      "file": "research-status.json",
+      "bytes": 2097,
+      "sha256": "8235c98e55ce0b12ca8fa7a4f542ec72cb1defd4c182d371aaae7b094ec537b0",
+      "manifest_match": true
+    },
+    {
+      "file": "reuse-matrix.md",
+      "bytes": 1658,
+      "sha256": "8b39662cfe394d520d7578df06090f9df70cef09b60597c4cd33e4998d2e5579",
+      "manifest_match": true
+    },
+    {
+      "file": "risk-register.md",
+      "bytes": 1337,
+      "sha256": "ff3bb04c070238fe70a82eb0edf59d1466cc3db77fb8150f044b0c134afdafa7",
+      "manifest_match": true
+    },
+    {
+      "file": "series-concept-catalog.md",
+      "bytes": 15123,
+      "sha256": "8ac7496a64e123697fb6b8874ce2e837c5107059c8d454b5c7e98a8062c49e28",
+      "manifest_match": true
+    },
+    {
+      "file": "series-development-system.md",
+      "bytes": 1359,
+      "sha256": "4ab7e073787f4562663f31757928e5d6155dbc56343d892639ff0764fc75cd28",
+      "manifest_match": true
+    },
+    {
+      "file": "shortlisted-series.md",
+      "bytes": 2214,
+      "sha256": "d81a90ddda075017aeb13c3ed18238131e075bb1485a0094bfe07cdc1e3fdc88",
+      "manifest_match": true
+    },
+    {
+      "file": "skill-catalog-proposal.md",
+      "bytes": 1007,
+      "sha256": "74bcb12ed3a7f3bc98a0114a00543bbe121d37f95bd5c130775abbf5e2ea38b2",
+      "manifest_match": true
+    },
+    {
+      "file": "source-register.md",
+      "bytes": 17016,
+      "sha256": "f480ffb718be6ba235707a3d5a033073335a3600174319f7b28246b1a51a1bfe",
+      "manifest_match": true
+    },
+    {
+      "file": "workflow-and-quality-gates.md",
+      "bytes": 1527,
+      "sha256": "90fa809a0e1a723fbe76dda4ae50d31310daf6be14e16cd627b74e2d22ef6e05",
+      "manifest_match": true
+    },
+    {
+      "file": "writing-standards-proposal.md",
+      "bytes": 1559,
+      "sha256": "10bd3bfc93e5cb60329c996bec1a29fd2299b0ad86ddaa053700f99ea050d39a",
+      "manifest_match": true
+    },
+    {
+      "file": "youtube-policy-and-compliance.md",
+      "bytes": 2808,
+      "sha256": "7e5cc8ca597168eaa428b23c27f9ca80c6008a553b993b4fbc9af64b3499fd04",
+      "manifest_match": true
+    }
+  ]
+}

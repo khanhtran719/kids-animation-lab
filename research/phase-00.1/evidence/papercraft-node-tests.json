@@ -1,0 +1,10 @@
+{
+  "checked_date": "2026-12-02",
+  "result": {
+    "chunk_id": "2427fa",
+    "wall_time_seconds": 0.124960875,
+    "exit_code": 0,
+    "original_token_count": 292,
+    "output": "✔ continuous 2356-frame world, no reset at camera cuts (46.14475ms)\n✔ bag single owner, contact points match the absolute action run (18.897042ms)\n✔ reverse seek yields same poses and camera (0.431208ms)\n✔ cue text and order reproduce all four frozen source paragraphs (1.396583ms)\n✔ final call has a settled questioning pose distinct from opening pride (0.221667ms)\n✔ customer faces the shelf while collecting detergent, not the viewer (1.561917ms)\n✔ An outside looks into shop toward Huyen; staff face stocked shelves (0.224125ms)\n✔ reaction camera sees An face without rotating him away from the shop or crossing the axis (0.349125ms)\n✔ absolute orientation is finite, continuous and seek independent (42.4415ms)\n✔ rotated shoulders can reach every authored hand target (18.371375ms)\n✔ measured cues preserve source order and clock anchors (1.831792ms)\n✔ all delivery frames retain contacts, reachable hands and continuous state (35.637584ms)\n✔ r4 facing and visible final concern survive narration retime (0.271083ms)\nℹ tests 13\nℹ suites 0\nℹ pass 13\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 285.848625\n"
+  }
+}

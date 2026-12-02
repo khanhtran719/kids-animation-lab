@@ -1,0 +1,12 @@
+# Pre-registered experiment proposals — NOT RUN
+Common: freeze brief, age 5–7, cast, 4–5 min target, evidence and asset budget; one author per variant or counterbalanced order, blinded reviewer labels, same rubric, safety hard gate, record actual time/tokens, preserve all outputs. 2 matched story briefs minimum per comparison; exploratory sample cannot establish child outcomes. Reviewer judges artifact only; no fabricated children responses. Budget below is proposed per experiment, not spent; stop on missing reviewer or overrun. Controls compared to variant with same plot/content where applicable.
+|ID|Question / hypothesis|Control → variant|Metric & pass/fail|Cap (USD cash / active hours)|
+|---|---|---|---|---|
+|EXP-001|Visual story may reduce narration burden|Narrator-led → visual-first hybrid|Adult blind retell identifies goal/choice/consequence; no lower narrative by >1/5; less exposition; else inconclusive|15 / 4|
+|EXP-002|Age-aligned dialogue improves legibility|Same mixed-age dialogue → age-profile-specific versions|Independent language/age rubric + read-aloud, no meaning loss; do not infer actual child comprehension|15 / 4|
+|EXP-003|Story-linked knowledge is less didactic|Direct explanation → fact needed for choice|Verified claim retention in script + story cohesion; failure if false claim or weaker causal path|20 / 5|
+|EXP-004|Character motive improves engagement proxy|Lesson-first plot → character-first|Blind narrative/voice score on two briefs; not retention; fail if no gain or safety issue|15 / 4|
+|EXP-005|Fingerprint flags meaningful repetition|Unassisted 10 loglines → diverse-engine 10|Blind duplicate pair labels; report false positives/negatives, aim detect all seeded obvious duplicates without flagging all distinct plots|15 / 4|
+|EXP-006|Hybrid format fits current rig at lower cost|Same 60–90s scene in narration/dialogue/nonverbal/hybrid|Measure active hours, tokens, render time, continuity, English clarity, visual goal comprehension; hard gate safety; choose tradeoff, no fabricated costs|70 / 12|
+|EXP-007 optional|Review reliability|Two blind reviews with frozen rubric, seeded safety/rights failures|Both identify all critical fixtures; >1 score disagreement adjudicated; failure triggers rubric revision|15 / 4|
+No aggregate pass based on one lucky sample. No children involved until ethical safeguards and guardian consent. If adult reviews unavailable, record PENDING; no independent claim.

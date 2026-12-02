@@ -1,0 +1,52 @@
+{
+  "checked_date": "2026-12-02",
+  "channel_rows": 41,
+  "locator_rows": 40,
+  "subscriber_rows": 24,
+  "triplet_rows": 16,
+  "six_channel_ratio_median": 5481250.9154524,
+  "six_channel_ratios": {
+    "K01": 6562455.674090168,
+    "K02": 6188119.246010187,
+    "K03": 4774382.584894613,
+    "K06": 1267076.3281092013,
+    "K36": 14492292.51252791,
+    "K37": 2675255.0604781997
+  },
+  "business_arithmetic": [
+    {
+      "scenario": "Conservative",
+      "loaded": 580.0,
+      "revenue": 5.0,
+      "margin": -2315.0,
+      "break_even": 9280000.0,
+      "all_match": true
+    },
+    {
+      "scenario": "Base",
+      "loaded": 220.0,
+      "revenue": 100.0,
+      "margin": -780.0,
+      "break_even": 880000.0,
+      "all_match": true
+    },
+    {
+      "scenario": "Optimistic",
+      "loaded": 80.0,
+      "revenue": 1000.0,
+      "margin": 680.0,
+      "break_even": 160000.0,
+      "all_match": true
+    }
+  ],
+  "concept_checks": "concept-score-check.json",
+  "exp001_005": {
+    "cash": 80,
+    "hours": 21
+  },
+  "exp001_007": {
+    "cash": 165,
+    "hours": 37
+  },
+  "interpretation": "Arithmetic verified, inputs hypothetical; no market forecast"
+}
