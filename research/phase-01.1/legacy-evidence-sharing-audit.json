@@ -1,0 +1,116 @@
+{
+  "checked_date": "2026-12-02",
+  "history_scope": "only existing commit at current HEAD; initial repository has one commit",
+  "findings": [
+    {
+      "path": "research/phase-00/source-register.md",
+      "categories": [
+        "possible_secret_pattern_requires_triage"
+      ]
+    },
+    {
+      "path": "research/phase-00.1/corpus-validation.csv",
+      "categories": [
+        "possible_secret_pattern_requires_triage"
+      ]
+    },
+    {
+      "path": "research/phase-00.1/evidence/corpus-criteria-sources.json",
+      "categories": [
+        "personal_absolute_paths"
+      ]
+    },
+    {
+      "path": "research/phase-00.1/evidence/red-team-events-retry.jsonl",
+      "categories": [
+        "personal_absolute_paths",
+        "global_role_or_environment_metadata",
+        "possible_secret_pattern_requires_triage"
+      ]
+    },
+    {
+      "path": "research/phase-00.1/evidence/red-team-input.txt",
+      "categories": [
+        "personal_absolute_paths"
+      ]
+    },
+    {
+      "path": "research/phase-00.1/evidence/red-team-raw.md",
+      "categories": [
+        "personal_absolute_paths"
+      ]
+    },
+    {
+      "path": "research/phase-00.1/evidence/red-team-stderr-retry.txt",
+      "categories": [
+        "personal_absolute_paths"
+      ]
+    },
+    {
+      "path": "research/phase-00.1/evidence/red-team-stderr.txt",
+      "categories": [
+        "personal_absolute_paths"
+      ]
+    },
+    {
+      "path": "research/phase-00.1/evidence/repository-snapshots.json",
+      "categories": [
+        "personal_absolute_paths",
+        "global_role_or_environment_metadata"
+      ]
+    },
+    {
+      "path": "research/phase-00.1/evidence/web-access-log.json",
+      "categories": [
+        "possible_secret_pattern_requires_triage"
+      ]
+    },
+    {
+      "path": "research/phase-00.1/papercraft-validation.md",
+      "categories": [
+        "personal_absolute_paths"
+      ]
+    }
+  ],
+  "method": "Read all historical text files; heuristic secret signature and personal path/config checks. Does not prove absence of all secrets.",
+  "action": "Preserve legacy files/history; do not push or redistribute raw logs; report separate remediation decision.",
+  "secret_triage": [
+    {
+      "path": "research/phase-00/source-register.md",
+      "line": 55,
+      "match_sha256": "1a84ebe8dc9bc60bbc50d0f0962559584012f21404a82c32908f24a37e4d8fa5",
+      "triage": "episode_url_slug_false_positive",
+      "url_host": "www.pbs.org"
+    },
+    {
+      "path": "research/phase-00.1/corpus-validation.csv",
+      "line": 14,
+      "match_sha256": "1a84ebe8dc9bc60bbc50d0f0962559584012f21404a82c32908f24a37e4d8fa5",
+      "triage": "episode_url_slug_false_positive",
+      "url_host": "www.pbs.org"
+    },
+    {
+      "path": "research/phase-00.1/evidence/red-team-events-retry.jsonl",
+      "line": 20,
+      "match_sha256": "1a84ebe8dc9bc60bbc50d0f0962559584012f21404a82c32908f24a37e4d8fa5",
+      "triage": "episode_url_slug_false_positive",
+      "url_host": "www.pbs.org"
+    },
+    {
+      "path": "research/phase-00.1/evidence/web-access-log.json",
+      "line": 1538,
+      "match_sha256": "1a84ebe8dc9bc60bbc50d0f0962559584012f21404a82c32908f24a37e4d8fa5",
+      "triage": "episode_url_slug_false_positive",
+      "url_host": "www.pbs.org"
+    },
+    {
+      "path": "research/phase-00.1/evidence/web-access-log.json",
+      "line": 1539,
+      "match_sha256": "1a84ebe8dc9bc60bbc50d0f0962559584012f21404a82c32908f24a37e4d8fa5",
+      "triage": "episode_url_slug_false_positive",
+      "url_host": "www.pbs.org"
+    }
+  ],
+  "secret_scan_limit": "Heuristic scan only; not a secret-free certification. Personal paths and environment metadata remain in immutable history.",
+  "triage_reason": "Five identical sk- substring matches are part of the public PBS episode slug daniel-learns-to-ask-...; verified source-register line55 and identical match SHA256. No credential value established. Absolute personal paths/environment metadata remain."
+}
