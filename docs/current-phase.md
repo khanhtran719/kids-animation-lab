@@ -27,3 +27,13 @@ Người dùng xác nhận tiếp tục nghiên cứu và yêu cầu tư liệu 
 [Bản tổng hợp chuyển giao](../research/synthesis/reference-to-original-creative-transfer.md) đối chiếu năm case theo đúng scope, nối năm giả thuyết vào knowledge/patterns cũ và minh họa bằng ba micro-examples hư cấu tự viết. Các hướng là thương lượng không gian, hiểu nhu cầu của bạn và lựa chọn dưới ràng buộc vật liệu; không phải series selection, pilot scripts hoặc experiments đã chạy. Phần mới chỉ coordinator self-review; Phase 01.1 vẫn PARTIAL, Phase 01.2 chưa bắt đầu.
 
 Intake clip v1 và evidence record giữ nguyên tại snapshot `ec83e4f`; hash của current-phase bên trong record ấy ràng buộc phiên bản cũ. Hai addenda mới và entrypoint hiện tại nằm ngoài các manifest lịch sử; không sửa lại checksum để làm lịch sử khớp bản mới.
+
+## Phản biện hướng sáng tác và proposal v2 — 02/12/2026
+
+[Critique và language review](../research/synthesis/creative-direction-challenge-and-language-review.md) nêu điểm yếu của E01–E03, điều kiện sửa và căn cứ phân công thông tin cho hình/lời/tiếng. Đã đọc ba webpage chính thức của Bluey: một published quote của Library chỉ cho phép phân tích wording; quote ở trang Camping có attribution chưa chắc nên không dùng cho kết luận ngôn ngữ của tập. Không có lần nghe/xem AV mới, không thêm deep corpus cases.
+
+[Phase 01.2 proposal v2](../research/phase-01.1/phase-01.2-execution-proposal-v2.md) là **bản đề xuất hiện hành để review**, giữ v1 nguyên trạng. Khuyến nghị vòng text EXP004 rồi EXP002, hai matched pairs mỗi experiment, tổng tám variants dự kiến trên B/D; một author, hai adult readers độc lập, tối thiểu một người có năng lực English editorial. Cap mới đề xuất 12 giờ active effort cộng gộp; chưa duyệt, chưa measured, chưa xác nhận staffing hoặc incremental cash cap. Không viết stimuli trong phần chuẩn bị.
+
+V2 dùng audience decision 5–7 tuổi/hiểu English sinh hoạt, calibration coverage 30/30 IDs trong 31 synthetic fixtures và review QA01–QA03 đã RESOLVED_IN_TEXT của v1. Không nâng các kết quả đó thành audience/AV validation hoặc independent review của v2. Critique, proposal và kiểm package mới chỉ do coordinator thực hiện.
+
+**Phần chuẩn bị đã hoàn tất; Phase 01.1 vẫn PARTIAL, human acceptance PENDING, Phase 01.2 NOT STARTED.** Còn cần người dùng chốt phạm vi/cap và xác nhận readers trước execution. Không cần gửi lại clip hay xác nhận lại đã xem. Các historical packages, frozen inputs, manifests và upstream repositories giữ nguyên; [kiểm bàn giao v2](../research/phase-01.1/proposal-v2-validation.json) ghi phạm vi kiểm của coordinator.

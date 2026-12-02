@@ -1,0 +1,84 @@
+{
+  "checked_date": "2026-12-02",
+  "baseline": "44e831f6888143b82be0ca4828105002c12dd569",
+  "verification_owner": "Coordinator static checks and self-review; no independent review of v2",
+  "scope": "Authorized proposal preparation only; Phase01.1 PARTIAL; Phase01.2 NOT_STARTED; acceptance PENDING",
+  "preservation": {
+    "before_inventory_files": 191,
+    "inventory_verified_against_baseline_commit": true,
+    "unchanged_tracked_files": 190,
+    "intentional_tracked_changes": [
+      "docs/current-phase.md"
+    ],
+    "historical_files_checked": 82,
+    "historical_mismatches": [],
+    "frozen_inputs_checked": 7,
+    "frozen_mismatches": [],
+    "prior_qa_bound_inputs_checked": 6,
+    "prior_qa_bound_input_mismatches": [],
+    "original_proposal_sha256": "3a9c3dbe94238fd8e1a814dd5edcd19ed0cca625edab1bf38d8c671fddc2f0e2",
+    "historical_manifests": "Preserved byte-for-byte as historical snapshots; not rewritten to bind updated entrypoint"
+  },
+  "delivery_files": [
+    {
+      "path": "docs/current-phase.md",
+      "bytes": 7123,
+      "sha256": "40144a2e3d2f0cca015aaec85dec419bcfed956d3f892e5775d37dd9763f006a"
+    },
+    {
+      "path": "research/synthesis/creative-direction-challenge-and-language-review.md",
+      "bytes": 16910,
+      "sha256": "930933ff8b57b46f09b40bb8ba9de45a63c1c862559b94fb1839ab981c2c8d09"
+    },
+    {
+      "path": "research/phase-01.1/phase-01.2-execution-proposal-v2.md",
+      "bytes": 24608,
+      "sha256": "ed50e36fab269276384707f8e2a201b23e48e062a5397cddb3bcc0c80428165b"
+    }
+  ],
+  "record_exclusion": "This record excludes its own hash; Git commit binds its final content.",
+  "local_markdown_links": {
+    "files_checked": 3,
+    "file_targets_checked": 46,
+    "missing_targets": [],
+    "limits": "File targets only; fragments not validated. External sources checked separately via web tool."
+  },
+  "whitespace": {
+    "new_or_updated_documents_checked": 3,
+    "trailing_whitespace_issues": []
+  },
+  "privacy": {
+    "files_checked": 4,
+    "marker_matches": [],
+    "limits": "Heuristic scan of new/updated artifacts only; not a secret-free certification or history audit."
+  },
+  "source_access": {
+    "checked_date": "2026-12-02",
+    "method": "Coordinator opened publisher webpages with web tool; text only, no audio/video playback",
+    "urls": [
+      "https://www.bluey.tv/watch/season-2/library/",
+      "https://www.bluey.tv/watch/season-1/camping/",
+      "https://www.bluey.tv/watch/season-2/mr-monkey-jocks/"
+    ],
+    "claim_locators": "Critique LR01-LR04; Camping catchphrase attribution remains UNKNOWN"
+  },
+  "self_review": [
+    "Prior experiment ordering separated from hypothetical misreadings; no fabricated historical claims",
+    "EXP002 compares equal-effort edits from shared drafts; no extra revision advantage for variant",
+    "Eight compared outcomes across four pairs; two shared drafts are inputs, not extra outcomes",
+    "Twelve active hours includes both readers and all author attempts; proposed, not measured or approved",
+    "Human reader availability unconfirmed; AI not counted as adult human reader",
+    "Old QA conclusion attributed only to exact v1 packet; v2 not independently reviewed"
+  ],
+  "not_run": [
+    "Phase01.2 experiments or stimulus generation",
+    "Pilot scripts or production",
+    "New independent review",
+    "Continuous audiovisual observation or listening",
+    "Child/audience research",
+    "Upstream audit, modifications or tests",
+    "Software behavior tests: static-document changes only"
+  ],
+  "upstream_scope": "No commands edited or committed Narrative Lab or Papercraft Studio; no fresh upstream state audit",
+  "publication": "No push requested or performed"
+}
