@@ -1,0 +1,30 @@
+{
+  "task_id": "R02-AUTHOR-C02",
+  "attempt": 1,
+  "start_utc": "2026-12-02T10:08:51.464240+00:00",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "attested_model": null,
+  "packet_path": "evidence/author-packets/C02.txt",
+  "packet_sha256": "ad9ff0f4dced77c5b076ebacc176a35c96c8e8399ccb7c8161929b02d8fd122c",
+  "packet_characters": 6799,
+  "timeout_seconds": 900,
+  "execution": "fresh ephemeral CLI, packet stdin, inner read-only sandbox, empty task directory; no tools instructed",
+  "exit_code": 1,
+  "end_utc": "2026-12-02T10:24:22.564052+00:00",
+  "elapsed_seconds": 634.276,
+  "completion_event": false,
+  "event_types": [
+    "thread.started",
+    "turn.started",
+    "error",
+    "turn.failed"
+  ],
+  "thread_ids": [
+    "01a2363a-797c-7b91-80af-030d3fa6c4b7"
+  ],
+  "usage": [],
+  "item_types": [],
+  "raw_event_sha256": "3b63de8a1c574f0ba91a0123b5d6e30a1037f31a8f0bae6676e0ac1d836d228c",
+  "raw_stderr_sha256": "b14becf71053835ce6d1ec86707ed88b9e4fe8d4bf5a85ff19c975c26fce14d1"
+}

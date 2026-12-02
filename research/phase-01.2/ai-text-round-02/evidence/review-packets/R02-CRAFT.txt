@@ -1,0 +1,324 @@
+TASK R02-CRAFT
+Emphasise creative direction, story/character choices, entertainment, visual comedy and distinct narrative engines, but complete every rubric dimension and flag English/safety/production uncertainty.
+
+You are an independent AI editorial reviewer of six complete original English short stories. Audience brief: ages 5–7, understands everyday English, entertainment first; not validated child suitability. You receive neutral IDs, each story's creative direction, and full text only. You do not receive author rationale, prior reviews, methods used, rankings or peer results. No tools/files/web/edits/delegation. Vietnamese research commentary; quoted excerpts/creative alternatives English. Assess each work on its own promise, not a mandatory formula. Do not penalise gentle stakes, wordless/solo stories, absence of a lesson, or an emotional story lacking comedy. Major observations need exact story/Pxx and a plausible alternative reading. Do not manufacture flaws or praise.
+
+Return a single JSON object, no code fence, with keys reviewer, scope_limits, stories, cross_story_diversity, ranking_with_ties, overall_findings. stories is an array of six objects: {id, retell, creative_promise_fit, hook_and_interest, strongest_memorable_moment, weakest_or_unclear_moment, memorable_character, surprise_and_ending, value_without_moral, animation_readability, dialogue_and_voice, distinctiveness, audience_concerns, scores, findings, tests, gates}. Use concise locators in all material assessments. scores is an object with E,I,O,A,V,H,M,L,U,P, each {score:integer1to5 or null,status:SCORED/UNKNOWN/NA,reason,locators:[Pxx]}. U and P must remain UNKNOWN/null: audience concerns/production estimates are separate editorial proxies. NA requires genuine inapplicability; cannot hide weakness. No numeric total from you; coordinator calculates frozen formulas. findings array items {finding_id,severity:CRITICAL/MAJOR/MINOR/OPPORTUNITY,paragraphs,observation,alternative_reading,minimum_change_if_needed,tradeoff}. gates covers child_safety,serious_fact,originality_integrity,severe_continuity,research_integrity with status and locator/reason; absence of flagged risk is not clearance.
+
+Tests, when applicable: character_swap (what specifically changes), speaker_identification (include a short exchange stripped of speaker labels, tentative assignment and whether wording vs situational context distinguishes; you already read source, so no blind accuracy claim), silent_story (visible sequence and meaning lost if words removed; not AV), world_replacement, moral_removal, memorable_moment. Do not use a test where not applicable; say why. Memorable is in-context editorial salience, not measured memory. cross_story_diversity must compare engines, choices, resolutions and recurring constraints, not genre/prop labels. ranking_with_ties is editorial preference, allow ties and disagreements with scores. UNKNOWN child response, real acting/timing/audio, rights clearance, actual production cost. You have not watched, listened, read aloud or tested animation. Requested output <=12000 tokens soft; timeout900s. Stop after report.
+
+FROZEN SCORING AND EVIDENCE CONTRACT
+## Rubric và ngưỡng freeze
+
+Giữ framework 30 criteria như research lenses, không tổng 30 mục. Supplemental scale integer 1–5 theo từng dimension dưới. Không phạt emotional story thiếu hài, solo thiếu chemistry, gentle story thiếu villain. V: đánh giá voice hoặc reciprocal behavior khi có; nếu cả hai không applicable thì N/A có lý do. H: visual storytelling applicable; humor chỉ khi thuộc promise. U/P = UNKNOWN (null) trong scoring vòng này; concerns và production estimates báo riêng, không biến text proxy thành actual fit/capability.
+
+Weighted subtotal S = Σ(weight×score/5) trên scored dimensions. Applicable weight A = 100 − trọng số N/A; known weight K = A − trọng số UNKNOWN. Normalized = 100×S/K, coverage = K/A. Luôn báo S/K, K/A và A; không xem normalized thấp coverage như đầy đủ. Eligible target: coverage ≥85%, E/I/O/A đều scored, không critical gate hoặc major coherence unresolved. Scores là editorial judgment, không đo response trẻ. Mỗi reviewer độc lập; báo từng profile, mean chỉ descriptive. Story GOOD = eligible mean normalized≥80, có memorable moment theo ít nhất một reviewer và không unresolved major coherence/critical integrity. EXCELLENT≥90 cùng điều kiện; ACCEPTABLE≥65; dưới65 NEEDS IMPROVEMENT; thiếu eligible coverage INSUFFICIENT. Không dùng ties/gap nhỏ như measured superiority. Nếu hai reviewers lệch≥1 điểm/dimension hoặc ≥8 normalized points, ghi dissent; không ép calibration sau khi thấy điểm.
+
+Target first drafts: median eligible story means≥80; ít nhất 4/6 GOOD trở lên; memorable moments và no unresolved critical integrity; sáu directions khác narrative engine. Báo số eligible/6 và cả exclusions; không bỏ truyện yếu để nâng median. Thiếu eligible story giữ UNKNOWN cho target đầy đủ, không tự PASS. Edited assessment là một reviewer comparative riêng, không lấy score delta giữa reviewers làm improvement effect; within-pair preference và regressions là bằng chứng chính. Freeze targets trước viết, thất bại vẫn là kết quả hữu ích.
+
+|Code / dimension / weight|1|2|3|4|5|
+|---|---|---|---|---|---|
+|E — Entertainment & Curiosity — 15|Không có sức hút trong promise|Một ý nhưng phát triển nhạt|Có lý do theo dõi và payoff đủ dùng|Curiosity/play/emotional pull có moment cụ thể nổi bật|Nhiều moment kinh tế và đáng nhớ, payoff có sức sống; không cần ồn hoặc stakes lớn|
+|I — Character Identity & Agency — 15|Nhân vật không có hành động có nghĩa|Lựa chọn chủ yếu tiện cho plot, traits generic|Goal/choice có hệ quả và vài phản ứng riêng|Preference hoặc limitation làm thay diễn biến rõ|Các lựa chọn độc đáo, có biến đổi mà vẫn nhất quán; không cần character bible|
+|O — Originality & Imagination — 12|Sao mẫu/đổi tên gần như toàn bộ trong evidence scope|Gimmick ít đổi trải nghiệm|Có triển khai riêng ngoài nhãn/đạo cụ|Ý tưởng hoặc tổ hợp hình ảnh có logic riêng|Tưởng tượng đặc sắc xuyên từ premise tới consequence và payoff; không legal novelty proof|
+|A — Story Architecture & Coherence — 12|Không hiểu cause/goal/ending|Causal gap hoặc unearned resolution lớn|Beginning–development–ending mạch lạc|Setup/choice/payoff chặt, ít thừa|Kinh tế, rõ, bất ngờ/earned hoặc gentle closure đặc biệt hiệu quả|
+|V — Character Voice & Chemistry — 10|Lời/phản ứng hoán đổi mất rất ít|Chủ yếu phân biệt nhờ vai trò cảnh|Một số wording/reactions có nét riêng|Voice có intent và phản ứng qua lại riêng|Ngôn ngữ và ứng xử tạo identity/chemistry nổi bật; không cần catchphrase|
+|H — Visual Storytelling & Humor — 10|Thông tin quyết định chỉ được giải thích hoặc action mâu thuẫn|Có action nhưng spatial/prop logic khó theo|Hành động mang cause và payoff đọc được trên giấy|Chuỗi hình/action giàu biến đổi, visual emotional/comic payoff rõ|Visible setup–transformation–payoff đặc sắc và tiết kiệm; timing thật chưa kiểm|
+|M — Emotional Quality — 8|Emotion bị áp đặt hoặc vô cớ|Chủ yếu narrator gọi tên, ít earned response|Cảm xúc/niềm vui có trigger và choice hợp lý|Hành động/quan hệ cho emotional payoff có sắc thái|Subtext hoặc playful/tender response tinh tế, agency và kết thúc cộng hưởng|
+|L — English Language Quality — 8|Lỗi/referents làm khó hiểu nghiêm trọng|Nhiều câu gượng hoặc register lệch|English tự nhiên và rõ đủ dùng|Câu chính xác, idiomatic, phục vụ giọng nhân vật|Prose/thoại tự nhiên, sống động, ít giải thích thừa; chưa nghe spoken performance|
+|U — Audience Suitability — 5|Chỉ chấm nếu có evidence phù hợp|Chỉ chấm nếu có evidence phù hợp|UNKNOWN: vòng text không đủ audience validation|UNKNOWN: ghi editorial concerns riêng|UNKNOWN, không cấp chứng nhận phù hợp trẻ|
+|P — Production Feasibility — 5|Chỉ chấm nếu có scene/capability evidence|Chỉ chấm nếu có scene/capability evidence|UNKNOWN: chưa probe scene|UNKNOWN: demand estimate không tested feasibility|UNKNOWN, không coi ít assets là production-ready|
+
+## Hard gates, tests và evidence
+
+Safety, serious factual errors, copyright/originality integrity, severe continuity, inappropriate content và research integrity riêng. Concrete critical finding → HOLD, không bù bằng score. Không thấy flag = NO_CRITICAL_TEXT_FLAG_IDENTIFIED; rights clearance và render safety vẫn UNKNOWN. Fictional rule không scientific fact; factual assertions quan trọng cần kiểm nguồn thích hợp trước acceptance.
+
+Mỗi material finding có neutral Story/Pxx, observation, interpretation/alternative, severity và limitation. VERIFIED chỉ checkable text/execution; SUPPORTED là grounded judgment; HYPOTHESIS cho expected benefit; UNKNOWN thiếu outcome; REJECTED khi claim bị evidence bác. Date 02/12/2026, scope exact version text.
+
+Tests: character swap; label-stripped dialogue excerpt attribution (reviewer đã đọc truyện, không blind accuracy); silent-story proxy (không đã mute/watch); moral removal khi applicable; world replacement; memorable moment (salience trong context, không delayed memory); narrative fingerprints (goal/motive/conflict/dynamics/escalation/choice/consequence/humor/world/resolution/ending). N/A có lý do; không test quota mọi truyện. Không coi common trope là plagiarism.
+
+
+
+FULL STORY TEXTS
+
+## N13 — The Marble Thief
+Creative direction: MINI MYSTERY
+
+**P01** Ada’s cardboard castle had two towers, a tunnel and a gate just big enough for a marble. She put a blue marble beside it. The first royal visitor was ready.
+
+**P02** Grandad came in from the rain and left his wet yellow umbrella behind her table. ‘I’ll make some tea,’ he said. ‘Then may I visit the castle?’
+
+**P03** ‘You’ll have to be very small.’ Ada glued a flag onto a tower. Then she reached for the blue marble. It had gone.
+
+**P04** She peered through the castle gate. She looked inside both towers and under her chair. No blue marble. ‘Visitors are supposed to use the entrance,’ she told the castle.
+
+**P05** Ada took a green marble from her bag and set it beside the castle. She turned to fetch a biscuit. Tick. When she turned back, the green marble had gone too.
+
+**P06** ‘Grandad! Something is taking my marbles!’ Grandad looked into his cup. ‘Well, it isn’t putting them in my tea.’
+
+**P07** Ada studied the table. There were no holes. She moved the glue pot to check beneath it. Her round pencil began to roll. She caught it with one finger.
+
+**P08** The pencil had rolled towards the castle—and the far edge of the table, hidden behind it. Ada bent down. The old tabletop sloped a little that way. She took a striped marble from her bag. This visitor would have someone watching.
+
+**P09** She went round to the far side, reached across and put the striped marble where the others had been. It rolled past the glue pot, disappeared behind a tower and dropped over the edge. Tick.
+
+**P10** Below the table sat Grandad’s umbrella, open and upside down like a great yellow bowl. The striped marble circled inside it. The blue and green marbles lay together beside a spoke. Ada lifted them out. ‘I’ve found the thief. It has a handle.’
+
+**P11** Grandad came to look. ‘Shall I move it?’ Ada glanced from the umbrella to the castle gate. ‘Wait. I think it can help.’
+
+**P12** She fetched a long strip of cardboard and folded up its sides. One end went beneath the castle gate. The other pointed down into the umbrella. She moved her bag of marbles into a cup so they would stay put.
+
+**P13** ‘Now you can visit,’ she told Grandad. He chose the green marble and sent it through the tunnel. It emerged at the gate, rattled down the new slide and spun round the yellow bowl.
+
+**P14** ‘A castle with a lake!’ said Grandad. Ada sent the blue marble after it. ‘A lake where you can’t get wet.’
+
+**P15** They tried every marble in the bag. When the tea was ready, Grandad stood up. ‘Where’s my biscuit?’ Ada checked the umbrella. ‘Not this time,’ she said. It was in his other hand.
+
+## N71 — The Table Was Hungry
+Creative direction: PURE VISUAL COMEDY
+
+**P01** Clover had everything for a picnic except a table. Then she found something round and low beside the garden path. It had a smooth, brown top. It was just the right size.
+
+**P02** She spread her yellow cloth over it. On went two cups, a plate of little sandwiches and a blue jug of daisies. Her basket hung over one arm, with a big bunch of lettuce sticking out.
+
+**P03** Under the cloth, a small green head appeared. Two nostrils twitched. Clover was busy straightening a daisy.
+
+**P04** She stepped back to admire her picnic. The table shuffled after her. One cup bumped her tummy.
+
+**P05** Clover blinked. She moved her stool further along the path. The table followed. She moved the stool back again. The table followed again. The daisies nodded at her.
+
+**P06** She walked round the stool. Round came the table. Clover stopped. The table stopped. She narrowed her eyes. Beneath the cloth, two other eyes narrowed back.
+
+**P07** Clover tucked the basket behind her back. The table came closer. She turned to look at it. It came round behind her. Now Clover was turning in a little circle, trying to look at a table that kept bumping her bottom.
+
+**P08** At last she planted the basket right in the middle of the cloth. A good, heavy basket. That would keep everything in place.
+
+**P09** The table stopped. Clover folded her arms and gave it a firm nod.
+
+**P10** A green nose poked up beside the basket. The lettuce was just out of reach. The nose stretched upwards. It stretched round the side. The table began to turn.
+
+**P11** Slowly, the cups went past Clover. Then the sandwiches. Then the daisies. She reached for a sandwich, but it sailed away. Here came the daisies again. Clover found herself walking round her picnic with one paw stretched out.
+
+**P12** Something wrinkly stepped on her foot. Clover looked down. Four little legs stood beneath the cloth. She crouched. A tortoise peered back at her, with a lettuce leaf dangling from his mouth.
+
+**P13** Clover looked at the tortoise. She looked at the cups on his back. Her ears slowly folded over her face.
+
+**P14** Then she lifted the basket onto the grass. The tortoise turned towards it at once. While he crunched, Clover took down the cups, the sandwiches and the daisies. Last came the yellow cloth.
+
+**P15** She spread the cloth on the grass and arranged the picnic again. This time she put a large plate of lettuce at one end. The tortoise settled behind it. Clover tucked a napkin beneath his chin.
+
+**P16** Before sitting down, she inspected her stool. She tapped the seat. She peered underneath. Four wooden legs. No nose. She sat.
+
+**P17** Across the picnic cloth, her former table was growing a splendid green moustache. Clover held her napkin to her face and shook with giggles. The tortoise crunched another leaf. His moustache grew sideways.
+
+## N42 — The Dragon in the Freezer
+Creative direction: EMOTIONAL STORYTELLING THROUGH ACTION
+
+**P01** On the snowy afternoon, Em made two dragons. Hers had a long tail. The one for Kit had a crooked horn and a mouth wide enough to swallow a mountain.
+
+**P02** But Kit was away. Em played with her dragon until its tail broke off and its head became a snowball. Then she put Kit’s dragon in a box and carried him indoors.
+
+**P03** Mum found a place for him in the freezer, beside the peas.
+
+**P04** Every day, Em lifted the lid. There was his crooked horn. There was his enormous mouth. She shut the box quickly.
+
+**P05** By Saturday, the snow in the garden had gone. Kit came through the gate carrying a pine cone. Em met him before he reached the door. ‘I saved you something.’
+
+**P06** At the kitchen table, she opened the box. Kit bent so low that his nose almost touched the dragon’s. ‘He needs a mountain,’ he said.
+
+**P07** Em fetched an upside-down bowl. Kit put his pine cone beside it. ‘This is mine. She’s got spikes all over.’ He walked her up the bowl, but she slipped off. Through the window, he spotted the heap of earth beside Mum’s new flower bed. ‘That mountain!’
+
+**P08** Em put the lid back on. ‘He has to stay cold.’
+
+**P09** ‘We could play out there for a bit.’ Kit waited, holding his cone. Em pressed each corner of the lid until it clicked. ‘He’ll melt.’
+
+**P10** Kit looked at the box, then out at the garden. ‘I’m going to try mine.’ He pulled on his boots. Em carried the box back to the freezer.
+
+**P11** Outside, Kit made a path up the earth heap. His dragon climbed it backwards. She tumbled down, bounced off his boot and disappeared into a tuft of grass. Kit lay flat to find her.
+
+**P12** Em stood with her hand on the freezer door. Then she opened it again.
+
+**P13** She fetched an old baking tray and a clean tea towel. She tucked the towel around the snow dragon, leaving his head poking out. At the back door, she stopped to look at his horn. Then she carried him outside.
+
+**P14** Kit scrambled up. ‘Where does he want to go?’ Em pointed to the very top.
+
+**P15** They leaned the tray against the heap. Em unwrapped the dragon and set him on it. ‘Ready?’ Kit cupped his hands at the bottom. Em let go. The dragon shot down the tray, straight into Kit’s muddy palms.
+
+**P16** They gave him another go. Then Kit’s dragon raced him. They dug a cave and made a twig bridge. Water dripped from the snow dragon’s tail. Em moved him into the shade while they finished the bridge.
+
+**P17** By the time the shadows reached the flower bed, his crooked horn was gone. His wide mouth had closed. Em held the last small lump on the tea towel. Kit sat beside her without touching it.
+
+**P18** ‘One more slide,’ Em said.
+
+**P19** She tipped the tray a little steeper. The lump slid all the way down, leaving a wet line behind it. This time, when Em reached for him, there was only a thin piece of ice. She laid it at the cave entrance.
+
+**P20** Kit put his pine cone at the top of the tray. He kept one finger against her spikes. ‘Your go.’ Em wiped her hands on her trousers and reached up. Kit hurried to the bottom, ready to catch.
+
+## N86 — The Road That Rolled Home
+Creative direction: WORLD-BASED ADVENTURE
+
+**P01** In Curling Dale, the roads were enormous green leaves. Rain unrolled them across streams and between hills. Sunshine curled them back towards their stems. On dry days, Orla played inside the hollow curls.
+
+**P02** One rainy morning, a road stretched out from her doorstep, crossed the stream and climbed a hill she had never visited. At the top stood a white rock with a hole through its middle. The wind blew through it. Hooooo. Then: wheeeeee!
+
+**P03** Orla put a bun and a flask of water in her basket. ‘I'm going to hear that up close,’ she told her dad. ‘Back for lunch,’ he said. She pulled on her boots and followed the shining road.
+
+**P04** The leaf felt springy underfoot. Water gathered in its grooves, and each step sent little streams racing ahead of her. Halfway across the brook, Orla stamped hard enough to splash her own chin.
+
+**P05** At the hilltop, she put her ear beside the hole. HOOOOOO! Her hair flew straight out. Orla laughed so hard that she had to sit down. She ate her bun beside the rock, listening to its whistles and rumbles.
+
+**P06** Then a warm patch of sunshine landed on her knee. The rain had stopped. Below her, the far end of the road lifted off the grass. Its tip bent over, making a small green curl.
+
+**P07** ‘Wait! I'm still here!’ Orla hurried down to it. She poured a little water onto the curling tip. It relaxed and lay flat. But the sunshine soon drank up the wet patch. The tip lifted again.
+
+**P08** Orla looked at the water left in her flask, then at the long road home. She could wet perhaps two more footsteps. The rest of the road stretched all the way down the hill and over the stream.
+
+**P09** The curl grew taller than her basket. Through its open side, she could see a hollow just like the ones she played in. She had sat inside a curled road hundreds of times. She had never sat inside a curling one.
+
+**P10** Orla put her basket into the hollow. The leaf turned. The basket slid to the bottom and stayed there while the green wall moved around it. Slowly, the whole curl rolled a little way towards home.
+
+**P11** ‘Room for me?’ Orla stepped inside. As the road rolled, she shuffled her boots to stay at the bottom. Swish, step. Swish, step. More leaf wound around the outside. Through the round opening, she watched the white rock grow smaller.
+
+**P12** Over the stream she went, tucked inside her green wheel. Water dripped from the leaf onto her nose. She wiped it with her sleeve and kept stepping. Swish, step. Swish, step. At last the curl gave one gentle wobble and stopped beside its stem, right outside her house.
+
+**P13** Dad looked out. ‘How was your walk?’ Orla climbed through the round opening with her basket. ‘The hill whistles,’ she said. ‘And I came home inside the road.’
+
+**P14** After lunch, they sat together in the cool green curl. Orla showed Dad how to make the hill's noise. Hooooo. Wheeeeee! A drop of water fell from the ceiling into his ear. Orla laughed. Dad moved over.
+
+## N24 — Bess's Little Surprise
+Creative direction: CHARACTER-DRIVEN COMEDY
+
+**P01** Bess put a bicycle bell on Gil's kitchen table. ‘It's for Rufus,’ she said. ‘But you mustn't tell him. It's a surprise.’
+
+**P02** ‘Didn't he ask for a bicycle bell?’ said Gil.
+
+‘Exactly. He'll be expecting one. So we need excellent wrapping.’
+
+**P03** Gil offered her a small square of blue paper. Bess held it round the bell. You could still see the round bell and the little lever.
+
+‘That wrapping is telling everybody,’ she said.
+
+**P04** She fetched an empty biscuit tin, put the bell inside and wrapped the tin. Then she tucked it into a cushion cover. Gil reached for the ribbon.
+
+‘Wait,’ said Bess. ‘Rufus knows I own cushions.’
+
+**P05** By lunchtime, the present included two cushions, a laundry basket and Bess's thick winter quilt. Bess tied a splendid red bow on top. The parcel was bigger than she was.
+
+**P06** ‘Now,’ she said, ‘he'll never guess.’
+
+Gil looked at the parcel. Then he looked at the door.
+
+‘Neither will the door.’
+
+**P07** They squeezed it through sideways. Bess pushed. Gil pulled. The bow came through last with a soft pop, and Gil sat down in a flowerpot.
+
+**P08** Bess brushed soil from his tail.
+
+‘Do you think that damaged the surprise?’
+
+‘Only my radishes,’ said Gil.
+
+**P09** They heaved the parcel onto Gil's handcart. He lifted the handles.
+
+DING.
+
+Bess froze.
+
+‘Perhaps Rufus won't hear,’ said Gil.
+
+DING-DING.
+
+**P10** Bess untied the bow and burrowed through the quilt. She opened the biscuit tin and held the bell's little lever still.
+
+Gil waited.
+
+‘Bess?’
+
+‘I have solved it,’ said the parcel.
+
+**P11** Her nose poked out between the cushions.
+
+‘Put the quilt over me. Loosely. I need to breathe.’
+
+‘You could carry the bell in your pocket.’
+
+‘And spoil all this wrapping?’
+
+**P12** Gil wheeled the parcel down the lane. It passed the bakery without a ding. It passed the pond without a ding.
+
+‘Mind the puddle,’ said the parcel.
+
+Gil steered round it.
+
+**P13** Rufus was waiting beside his bicycle.
+
+‘What a huge present!’ he said. ‘Can I open it?’
+
+‘Please,’ said Gil. ‘My arms would like that.’
+
+**P14** Rufus untied the bow. He lifted a corner of the quilt. Something sneezed.
+
+He lifted another corner.
+
+‘Bess?’
+
+**P15** Bess sat up, holding the bell. A cushion slid off her head.
+
+‘You weren't supposed to guess that part.’
+
+**P16** Rufus laughed so hard that Bess began to laugh too. Gil sat on the empty cart.
+
+‘A bicycle bell!’ said Rufus. ‘And you delivered it yourself!’
+
+‘Very thoroughly,’ said Gil.
+
+**P17** Rufus fixed the bell to his handlebars and rang it.
+
+DING-DING!
+
+Bess beamed. It sounded much better now that it was allowed.
+
+**P18** ‘Stay there,’ said Rufus. He went inside and returned with a plate beneath a tea towel.
+
+Bess leaned forward.
+
+‘What's under that?’
+
+Rufus lifted the towel. Three fat buns gleamed with icing.
+
+‘Oh!’ said Bess.
+
+She stared at the little tea towel.
+
+‘That was excellent wrapping.’
+
+## N59 — A Long Way in Blue
+Creative direction: DISCOVERY & IMAGINATION
+
+**P01** Etta was hunting for a matching sock when something splashed inside the sock she already had.
+
+**P02** She held it by the toe. A tiny whale was swimming round its blue stripe. Whenever it reached the heel, it disappeared behind the sock and came round again.
+
+**P03** Etta spread the sock flat on the floor. The whale stopped. It looked at her with one shiny eye. ‘Excuse me,’ it said. ‘Is there any more sea?’
+
+**P04** ‘That’s my sock,’ said Etta. The whale looked down. ‘Oh. That explains the heel.’ It swam another circle. Etta watched its little tail pass the same loose thread twice. There wasn’t much exploring to do in a sock.
+
+**P05** She knew where there was a sea. In her biggest picture book, a blue ocean stretched across two whole pages. There were cliffs at one end and a ship far away. She opened the book on the floor. ‘How about that?’
+
+**P06** The whale lifted its head. ‘Oh,’ it whispered. Then it splashed so hard that Etta’s thumb got wet.
+
+**P07** But the book was across the room. Etta fetched a red ribbon and laid one end against the stripe. ‘You could swim along this.’ The whale nudged the ribbon. Its nose made a tiny bumping sound. It tried again, sideways. Bump.
+
+**P08** Etta studied the sock. The whale could pass the heel and the loose thread, but it never crossed the white wool above the stripe. ‘Perhaps you need blue.’ Under the table lay her long blue scarf. Yesterday it had been a dragon’s tail.
+
+**P09** She tucked one end against the stripe. The whale’s nose slipped into the scarf. Then its fins. Then—swish!—its whole body followed. It raced down the blue wool, leaving a trail of little dark spots.
+
+**P10** Etta hurried ahead and spread the scarf towards the book. At the edge of the page, the whale stopped again. Between its nose and the ocean lay a strip of white paper.
+
+**P11** ‘Wait.’ Etta slid the scarf over the white edge until its woolly tip touched a painted wave. The whale wriggled forward. For a moment, its tail was wool-blue and its nose was ocean-blue. Then it dived.
+
+**P12** The flat painted sea puckered into waves. The distant ship rocked. Far beneath it, a small dark shape turned a wonderful, enormous circle.
+
+**P13** Etta reached for her scarf. Then she left it where it was. She fetched a cushion instead and lay beside the open book. After a while, the whale returned to the edge of the page. It blew a tiny fountain, just for her.
+
+**P14** A little wave ran down the scarf and tickled Etta’s toes. She tucked her feet closer. She had never been to the seaside in her slippers before.

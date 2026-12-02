@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-02",
+  "stage": "ALL_SIX_FIRST_DRAFTS_FROZEN_BEFORE_REVIEW",
+  "stories": [
+    {
+      "story_id": "C01",
+      "title": "The Table Was Hungry",
+      "version": "first-draft-v1",
+      "path": "first-drafts/C01.md",
+      "sha256": "97ae92739ed716e1dd138e8867289792e0b83f8f6768637ac3dce565ecf1782d",
+      "author_output_path": "evidence/C01-author-delivery.json",
+      "author_output_sha256": "1f1dd54864ca1fddadf14d29f92c93b5c7fe68b39563ad8d1627e0fdb2ad41ab",
+      "packet_path": "evidence/author-packets/C01.txt",
+      "packet_sha256": "f41f0657e1d825c81a2e712859780c9241e9245dc620d2b9c98d7b8bb2e78d68",
+      "receipt_path": "evidence/execution-receipts/R02-AUTHOR-C01-attempt-2.json",
+      "frozen_utc": "2026-12-02T11:57:11.219831+00:00",
+      "paragraph_count": 17,
+      "word_count_whitespace": 475,
+      "usage_evidence": "Input delivery + author self-report + output locators; not causal proof of knowledge effectiveness",
+      "known_limitations": [
+        "Chưa có đọc thử với trẻ 5–7 tuổi hoặc kiểm chứng mức độ gây cười và khả năng hiểu của trẻ dùng tiếng Anh như ngoại ngữ."
+      ]
+    },
+    {
+      "story_id": "C02",
+      "title": "Bess's Little Surprise",
+      "version": "first-draft-v1",
+      "path": "first-drafts/C02.md",
+      "sha256": "afcc1b18efc9c3aa22cad6e7159243d84e9b39114d0aa8f0ff71d0d8d05b0e47",
+      "author_output_path": "evidence/C02-author-delivery.json",
+      "author_output_sha256": "9c79454357fc425c9714e10d9961699fac916a9c1bb6c3671fb0ceb4903a8231",
+      "packet_path": "evidence/author-packets/C02.txt",
+      "packet_sha256": "ad9ff0f4dced77c5b076ebacc176a35c96c8e8399ccb7c8161929b02d8fd122c",
+      "receipt_path": "evidence/execution-receipts/R02-AUTHOR-C02-attempt-2.json",
+      "frozen_utc": "2026-12-02T12:16:23.861864+00:00",
+      "paragraph_count": 18,
+      "word_count_whitespace": 475,
+      "usage_evidence": "Input delivery + author self-report + output locators; not causal proof of knowledge effectiveness",
+      "known_limitations": [
+        "Mức độ hài hước và độ dễ hiểu với trẻ 5–7 tuổi chưa được kiểm chứng; chưa đo thời lượng đọc thành tiếng."
+      ]
+    },
+    {
+      "story_id": "C03",
+      "title": "The Road That Rolled Home",
+      "version": "first-draft-v1",
+      "path": "first-drafts/C03.md",
+      "sha256": "06a36b8c21519e229f6cf81ad1679cfee05a75b56d172b4aee0bfd86a0e331d3",
+      "author_output_path": "evidence/C03-author-delivery.json",
+      "author_output_sha256": "6751943ebe48e00cf99b878fa0c8873c2fc562d365a51475a25f3ddc4843cce6",
+      "packet_path": "evidence/author-packets/C03.txt",
+      "packet_sha256": "92acadb273edafa8166b8d44b96c6adfa0435aa19dc4ab7725c06e9674882ccb",
+      "receipt_path": "evidence/execution-receipts/R02-AUTHOR-C03-attempt-2.json",
+      "frozen_utc": "2026-12-02T12:19:00.529143+00:00",
+      "paragraph_count": 14,
+      "word_count_whitespace": 524,
+      "usage_evidence": "Input delivery + author self-report + output locators; not causal proof of knowledge effectiveness",
+      "known_limitations": [
+        "Chưa đọc thử với trẻ 5–7 tuổi hoặc kiểm chứng thời lượng đọc thành tiếng."
+      ]
+    },
+    {
+      "story_id": "C04",
+      "title": "The Marble Thief",
+      "version": "first-draft-v1",
+      "path": "first-drafts/C04.md",
+      "sha256": "a8c10db7faba1232d144611d30ab013c939b83a2cb1bdc475093f1c438fe859b",
+      "author_output_path": "evidence/C04-author-delivery.json",
+      "author_output_sha256": "399d488192adde7d77fba0150cd4168d21f749e8393d8f4adba4b06202dadf4d",
+      "packet_path": "evidence/author-packets/C04.txt",
+      "packet_sha256": "7e918610101f864d4fe47ce4c2783e2039d34e5053452743c9a53ac335dca885",
+      "receipt_path": "evidence/execution-receipts/R02-AUTHOR-C04-attempt-1.json",
+      "frozen_utc": "2026-12-02T12:42:04.204370+00:00",
+      "paragraph_count": 15,
+      "word_count_whitespace": 458,
+      "usage_evidence": "Input delivery + author self-report + output locators; not causal proof of knowledge effectiveness",
+      "known_limitations": [
+        "Chưa được đọc thử với trẻ 5–7 tuổi hoặc người đọc đại diện; mức độ dễ hiểu và sức hấp dẫn chưa được kiểm chứng.",
+        "Chưa đo thời lượng đọc thành tiếng."
+      ]
+    },
+    {
+      "story_id": "C05",
+      "title": "A Long Way in Blue",
+      "version": "first-draft-v1",
+      "path": "first-drafts/C05.md",
+      "sha256": "57ae89a7fe9916be817f780dc271e63ea4bd5430c57bc7ed48a9290af033c385",
+      "author_output_path": "evidence/C05-author-delivery.json",
+      "author_output_sha256": "b7405d54785c2c2d8dec9a7d8639a330b9a750a48e66517aa866e41dac246150",
+      "packet_path": "evidence/author-packets/C05.txt",
+      "packet_sha256": "6c75ce5ec808e4268ed2c95b5eaa86df00a13c7613e8a84f09359b1e212b8f2f",
+      "receipt_path": "evidence/execution-receipts/R02-AUTHOR-C05-attempt-1.json",
+      "frozen_utc": "2026-12-02T14:52:14.047620+00:00",
+      "paragraph_count": 14,
+      "word_count_whitespace": 449,
+      "usage_evidence": "Input delivery + author self-report + output locators; not causal proof of knowledge effectiveness",
+      "known_limitations": [
+        "Chưa đọc thử với trẻ 5–7 tuổi; mức độ hiểu và sức hấp dẫn đối với nhóm độc giả này chưa được kiểm chứng."
+      ]
+    },
+    {
+      "story_id": "C06",
+      "title": "The Dragon in the Freezer",
+      "version": "first-draft-v1",
+      "path": "first-drafts/C06.md",
+      "sha256": "524e9498f80501d5c1aa492d7fe11a48171fd42a1597e2a3f400de0908bf8747",
+      "author_output_path": "evidence/C06-author-delivery.json",
+      "author_output_sha256": "a0a825a1a313ae6b5a31366919ad0f7d7030d4590ebb2c8d2dbe497270dfbd49",
+      "packet_path": "evidence/author-packets/C06.txt",
+      "packet_sha256": "38a5fb15c441f9ee6a1135f8e12a7249929198027b8cf665bd2f52f1878394c9",
+      "receipt_path": "evidence/execution-receipts/R02-AUTHOR-C06-attempt-1.json",
+      "frozen_utc": "2026-12-02T14:52:14.197264+00:00",
+      "paragraph_count": 20,
+      "word_count_whitespace": 559,
+      "usage_evidence": "Input delivery + author self-report + output locators; not causal proof of knowledge effectiveness",
+      "known_limitations": [
+        "Chưa đọc thử với trẻ 5–7 tuổi hoặc kiểm chứng mức độ hiểu và sức hấp dẫn với nhóm khán giả quốc tế."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "frozen_utc": "2026-12-02T14:52:14.341193+00:00",
+  "draft_manifest_sha256": "268c2c0d838b6ae68f2535730f3988c57ad5941f581d25d05215cff2a402098b",
+  "packets": [
+    {
+      "task_id": "R02-CRAFT",
+      "packet_path": "evidence/review-packets/R02-CRAFT.txt",
+      "packet_sha256": "1b7c3c162a2577bbbe76e4607290787f40a3b26b1041a160b820c6317ede8e82",
+      "instruction_sha256": "52a3a0a24609105517e5e9e495110d99b3e05a202bcbceb7b80c2c9e76d6d4a4",
+      "characters": 26551,
+      "order": [
+        "N13",
+        "N71",
+        "N42",
+        "N86",
+        "N24",
+        "N59"
+      ]
+    },
+    {
+      "task_id": "R02-LANGUAGE",
+      "packet_path": "evidence/review-packets/R02-LANGUAGE.txt",
+      "packet_sha256": "03706060b0efd9415779c78c669ae864a4cb4f6614b7355b92e3c3ef2836019e",
+      "instruction_sha256": "53694d90dbb159b08d4ca240a20b07a7e35678e4fe5fcfb3271f7e49340465d7",
+      "characters": 26580,
+      "order": [
+        "N59",
+        "N24",
+        "N86",
+        "N42",
+        "N71",
+        "N13"
+      ]
+    }
+  ],
+  "not_given": [
+    "mapping",
+    "author metadata",
+    "previous reviews or scores",
+    "expected winner"
+  ]
+}
